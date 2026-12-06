@@ -5,6 +5,15 @@
 > ⚠️ **私人备份仓库，请保持 Private，不要公开或分享。**
 > 包内的贴图、场景数据和过场视频由游戏原版素材修改而来。
 
+> 🚧 **这一版仍存在部分文字错位、图标重叠、个别文本未翻译等问题，后续版本会陆续修复。**
+
+## 🖼️ 截图
+
+| | |
+| --- | --- |
+| ![主菜单](screenshots/01_主菜单.jpg) | ![开场来信](screenshots/02_开场来信.jpg) |
+| ![抽选房间](screenshots/03_抽选房间.jpg) | ![会客厅信件](screenshots/04_会客厅信件.jpg) |
+
 ---
 
 ## 📦 包含内容
@@ -73,6 +82,7 @@ apply.ps1 / restore.ps1     实际执行的脚本（common.ps1 为共用函数�
 manifest.json               补丁清单（文件、位置、长度、SHA-256；level2 为整文件替换）
 data/*.bin                  补丁数据（只在 Releases 的 zip 里）：tex_* 贴图、assets_* 资源、level2_* 场景、video_* 视频
 game_files/                 文字汉化：BepInEx、插件、翻译表、字体
+screenshots/                README 用的截图（不在 zip 里）
 source/                     源码与工具：翻译表构建（tools/fix_tsv.py + v6_fixes.py）、场景补丁、贴图、
                             回归测试（tests/）、视频字幕脚本（video/）、ToggleFix 插件源码（plugins/）、文档（docs/）
 ```
