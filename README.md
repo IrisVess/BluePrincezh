@@ -88,7 +88,6 @@ source/                     源码与工具：翻译表构建（tools/fix_tsv.py
 
 ## 🙏 致谢
 
-- 汉化：Iris
 - 加载插件：BluePrinceJP（日文汉化作者）
 - 框架：BepInEx
 - 字体：Noto Sans CJK SC / Noto Serif CJK SC（SIL Open Font License 1.1）
