@@ -1,0 +1,53 @@
+{
+  "_description": "Player-typed English passwords, admin keys, and terminal/safe input words. Translations MUST preserve the original English word so players can type it on the in-game English keyboard.",
+  "words": [
+    {
+      "word": "SWANSONG",
+      "case_sensitive": false,
+      "category": "terminal_network_password",
+      "note": "Primary terminal network login password (Randolph's Lab Letter 2 & terminal). Must keep SWANSONG in translation."
+    },
+    {
+      "word": "MoorR",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "Randolph Moore admin key for Blackbridge Grotto terminal."
+    },
+    {
+      "word": "ThomK",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "Kimberly Thompson admin key for Blackbridge Grotto terminal."
+    },
+    {
+      "word": "BabbA",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "Anne Babbage personnel/admin key for Blackbridge Grotto terminal."
+    },
+    {
+      "word": "RuotH",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "Hartley Ruota expired admin key for Blackbridge Grotto terminal."
+    },
+    {
+      "word": "LeeB",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "LeeB admin key referenced in Blackbridge admin logs."
+    },
+    {
+      "word": "ProvC",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "ProvC admin key referenced in Blackbridge admin logs."
+    },
+    {
+      "word": "RevaD",
+      "case_sensitive": true,
+      "category": "blackbridge_admin_key",
+      "note": "Denny Revane admin key clue."
+    }
+  ]
+}

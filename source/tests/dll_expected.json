@@ -1,0 +1,18 @@
+{
+ "_description": "v6 (2026-12-06, user decision): BluePrinceJP.dll stays the ORIGINAL (orig_md5) in game and private package; no ClaimTicketZH plugin; Claim Ticket mesh must equal .bak. v5.4 values kept below for history only.",
+ "orig_md5": "0b4f8750ad24bf7cbe667cf700feb024",
+ "patched_md5": "759ed1e7abf40dece283d331a370ac42",
+ "claimticket_plugin_md5": "40a9e91115de9df651f8d049e54ade89",
+ "claimticket_png_md5": "3c9070ae5b5152603d1196eaaa806b13",
+ "claimticket_vb_offset": 183839660,
+ "claimticket_vb_size": 36024,
+ "claimticket_vb_orig_md5": "4e2d6d55b4d94ce56877e169b9879a31",
+ "sharedassets2_size": 423787344,
+ "smoke_markers": {
+  "blueprincejp_load": "BluePrinceJP C1v5.4 — ",
+  "claimticket_load": "[ClaimTicketZH] Loaded v5.4",
+  "claimticket_patched": "[ClaimTicketZH] Patched claimticket Material+Mesh",
+  "ctrl_toggle": "[TOGGLE] ShowOriginal="
+ },
+ "policy": "original_dll"
+}

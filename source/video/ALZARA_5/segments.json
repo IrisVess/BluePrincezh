@@ -1,0 +1,22 @@
+[
+  {"id": 1,  "start": 30,   "end": 102,  "en": "And, as it was foretold,", "zh": "正如预言所述，"},
+  {"id": 2,  "start": 128,  "end": 241,  "en": "I am awakened at the sound of a dropping coin.", "zh": "硬币落下的清响，将我自沉睡中唤醒。"},
+  {"id": 3,  "start": 263,  "end": 298,  "en": "You find yourself", "zh": "此刻，你正身处"},
+  {"id": 4,  "start": 315,  "end": 409,  "en": "face to face with the great Alzara.", "zh": "伟大的阿尔扎拉面前。"},
+  {"id": 5,  "start": 443,  "end": 520,  "en": "And... I suspect you wish me", "zh": "而我猜……你希望我"},
+  {"id": 6,  "start": 538,  "end": 587,  "en": "to look into your future.", "zh": "为你窥探未来的命运。"},
+  {"id": 7,  "start": 689,  "end": 751,  "en": "Faintly in the mist...", "zh": "迷雾深处，隐约之间……"},
+  {"id": 8,  "start": 758,  "end": 820,  "en": "I see a figure.", "zh": "我看见一道身影。"},
+  {"id": 9,  "start": 875,  "end": 1030, "en": "A statue cradled in a courtyard of sentinel stone.", "zh": "一尊雕像，伫立在守望之石环抱的庭院中。"},
+  {"id": 10, "start": 1088, "end": 1238, "en": "You will find yourself one day wandering these paths.", "zh": "终有一天，你会发觉自己正徘徊在这些小径之上。"},
+  {"id": 11, "start": 1300, "end": 1380, "en": "Walking in the footsteps of the past,", "zh": "踏着昔日的足迹前行，"},
+  {"id": 12, "start": 1416, "end": 1479, "en": "wandering...", "zh": "徘徊不前……"},
+  {"id": 13, "start": 1533, "end": 1574, "en": "...and waiting.", "zh": "……静静守候。"},
+  {"id": 14, "start": 1602, "end": 1728, "en": "Searching for a shadow that will never be cast.", "zh": "追寻着一道永不会投下的影子。"},
+  {"id": 15, "start": 1760, "end": 1855, "en": "Longing for the day to end...", "zh": "期盼着白昼落幕……"},
+  {"id": 16, "start": 1882, "end": 1972, "en": "...the hours to pass.", "zh": "……光阴流逝。"},
+  {"id": 17, "start": 2081, "end": 2165, "en": "What you have heard here has been foreseen", "zh": "你在此听闻的一切，皆已被预见，"},
+  {"id": 18, "start": 2214, "end": 2274, "en": "by the great Alzara.", "zh": "为伟大的阿尔扎拉所洞见。"},
+  {"id": 19, "start": 2316, "end": 2397, "en": "Until the dawn of the following day,", "zh": "直至明日破晓之前，"},
+  {"id": 20, "start": 2412, "end": 2498, "en": "I will have nothing more to say...", "zh": "我将不再多言……"}
+]

@@ -1,0 +1,326 @@
+{
+ "1820modern SDF": {
+  "pt": 67.0,
+  "lh_em": 1.4244402985074627,
+  "asc_em": 1.1007462686567164,
+  "bold_sp": 7.0
+ },
+ "angltrr SDF": {
+  "pt": 67.0,
+  "lh_em": 1.2099608955223882,
+  "asc_em": 0.9609374626865672,
+  "bold_sp": 7.0
+ },
+ "Arial Black SDF white": {
+  "pt": 49.0,
+  "lh_em": 1.4107142857142858,
+  "asc_em": 1.100765306122449,
+  "bold_sp": 7.0
+ },
+ "Arial Black SDF with numbers": {
+  "pt": 63.0,
+  "lh_em": 1.4101561269841272,
+  "asc_em": 1.100585873015873,
+  "bold_sp": 7.0
+ },
+ "Arial Black SDF": {
+  "pt": 49.0,
+  "lh_em": 1.4107142857142858,
+  "asc_em": 1.100765306122449,
+  "bold_sp": 7.0
+ },
+ "CharcuterieBlock SDF Gamertag": {
+  "pt": 43.0,
+  "lh_em": 1.239825581395349,
+  "asc_em": 0.9905523255813954,
+  "bold_sp": 7.0
+ },
+ "CharcuterieBlock SDF": {
+  "pt": 43.0,
+  "lh_em": 1.239825581395349,
+  "asc_em": 0.9905523255813954,
+  "bold_sp": 7.0
+ },
+ "DarchitechtFALLBACK": {
+  "pt": 113.0,
+  "lh_em": 0.9999999115044248,
+  "asc_em": 0.9106194690265488,
+  "bold_sp": 7.0
+ },
+ "dArchitect SDF 1": {
+  "pt": 81.0,
+  "lh_em": 1.0,
+  "asc_em": 0.8001543209876543,
+  "bold_sp": 7.0
+ },
+ "dArchitect SDF dark shadow": {
+  "pt": 81.0,
+  "lh_em": 1.0,
+  "asc_em": 0.8001543209876543,
+  "bold_sp": 7.0
+ },
+ "dArchitect SDF": {
+  "pt": 81.0,
+  "lh_em": 1.0,
+  "asc_em": 0.8001543209876543,
+  "bold_sp": 7.0
+ },
+ "Frames SDF": {
+  "pt": 50.0,
+  "lh_em": 1.45,
+  "asc_em": 0.975,
+  "bold_sp": 7.0
+ },
+ "Hand Script BOLD": {
+  "pt": 73.0,
+  "lh_em": 1.75,
+  "asc_em": 1.050085616438356,
+  "bold_sp": 7.0
+ },
+ "Hand Script SDF - clara": {
+  "pt": 86.0,
+  "lh_em": 1.75,
+  "asc_em": 1.0501453488372092,
+  "bold_sp": 7.0
+ },
+ "Hand Script tiny": {
+  "pt": 52.0,
+  "lh_em": 1.7499998076923076,
+  "asc_em": 1.05,
+  "bold_sp": 5.0
+ },
+ "HandAssistant SDF - DANIEL": {
+  "pt": 47.0,
+  "lh_em": 1.2534179787234043,
+  "asc_em": 0.8183593617021276,
+  "bold_sp": 7.0
+ },
+ "HandAVG SDF - nogula": {
+  "pt": 42.0,
+  "lh_em": 2.188999904761905,
+  "asc_em": 1.2259999285714285,
+  "bold_sp": 7.0
+ },
+ "HandCAVE SDF - GENERIC": {
+  "pt": 33.0,
+  "lh_em": 1.677,
+  "asc_em": 1.202,
+  "bold_sp": 7.0
+ },
+ "HandCURSE SDF - bridgette": {
+  "pt": 40.0,
+  "lh_em": 1.076,
+  "asc_em": 0.5780000000000001,
+  "bold_sp": 7.0
+ },
+ "Handdraft SDF -  Simon P": {
+  "pt": 37.0,
+  "lh_em": 1.2,
+  "asc_em": 0.64,
+  "bold_sp": 7.0
+ },
+ "HandFLARE SDF - Caleb": {
+  "pt": 43.0,
+  "lh_em": 1.71,
+  "asc_em": 0.9600000000000001,
+  "bold_sp": 7.0
+ },
+ "HandGem SDF - GENERIC fancy": {
+  "pt": 39.0,
+  "lh_em": 1.29,
+  "asc_em": 0.8679999999999999,
+  "bold_sp": 7.0
+ },
+ "HandROTE SDF - marion": {
+  "pt": 42.0,
+  "lh_em": 1.801,
+  "asc_em": 1.0319999523809524,
+  "bold_sp": 7.0
+ },
+ "HandSigning SDF - Mrs": {
+  "pt": 44.0,
+  "lh_em": 1.122,
+  "asc_em": 0.6730000227272727,
+  "bold_sp": 7.0
+ },
+ "HandSLANT SDF - babbage": {
+  "pt": 30.0,
+  "lh_em": 2.1890002,
+  "asc_em": 1.2260001,
+  "bold_sp": 7.0
+ },
+ "HandSloppy SDF - Denny": {
+  "pt": 36.0,
+  "lh_em": 1.7059999166666666,
+  "asc_em": 1.072,
+  "bold_sp": 7.0
+ },
+ "Hand_Soft SDF - Kimberly": {
+  "pt": 42.0,
+  "lh_em": 2.188999904761905,
+  "asc_em": 1.2259999285714285,
+  "bold_sp": 7.0
+ },
+ "inventory numbers SDF": {
+  "pt": 96.0,
+  "lh_em": 1.369140625,
+  "asc_em": 0.8815104166666666,
+  "bold_sp": 7.0
+ },
+ "LD-remington SDF": {
+  "pt": 84.0,
+  "lh_em": 1.0,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "Margo Serif SDF": {
+  "pt": 44.0,
+  "lh_em": 1.2997159090909092,
+  "asc_em": 1.0,
+  "bold_sp": 7.0
+ },
+ "Nonna-child-SDF": {
+  "pt": 86.0,
+  "lh_em": 1.0910000465116279,
+  "asc_em": 0.7999999999999999,
+  "bold_sp": 7.0
+ },
+ "NotoNaskhArabic-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.703,
+  "asc_em": 1.0690001111111112,
+  "bold_sp": 7.0
+ },
+ "NotoSans-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.3619999999999999,
+  "asc_em": 1.0690001111111112,
+  "bold_sp": 7.0
+ },
+ "NotoSansBengali-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.3250001111111112,
+  "asc_em": 0.9170001111111111,
+  "bold_sp": 7.0
+ },
+ "NotoSansDevanagari-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.3040001111111112,
+  "asc_em": 0.896,
+  "bold_sp": 7.0
+ },
+ "NotoSansJP-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.448,
+  "asc_em": 1.1600000000000001,
+  "bold_sp": 7.0
+ },
+ "NotoSansKR-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.448,
+  "asc_em": 1.1600000000000001,
+  "bold_sp": 7.0
+ },
+ "NotoSansSC-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.448,
+  "asc_em": 1.1600000000000001,
+  "bold_sp": 7.0
+ },
+ "NotoSerifHebrew-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.1860000555555554,
+  "asc_em": 0.896,
+  "bold_sp": 7.0
+ },
+ "NotoSerifThai-Medium SDF": {
+  "pt": 90.0,
+  "lh_em": 1.5979999999999999,
+  "asc_em": 1.064,
+  "bold_sp": 7.0
+ },
+ "Ornaments SDF": {
+  "pt": 93.0,
+  "lh_em": 1.0201612903225807,
+  "asc_em": 0.7600806451612904,
+  "bold_sp": 7.0
+ },
+ "rasteroids SDF": {
+  "pt": 30.0,
+  "lh_em": 0.8895833333333333,
+  "asc_em": 0.6916666666666667,
+  "bold_sp": 7.0
+ },
+ "TypeNeat SDF": {
+  "pt": 38.0,
+  "lh_em": 1.45,
+  "asc_em": 1.045,
+  "bold_sp": 7.0
+ },
+ "Versica SDF dark outline": {
+  "pt": 85.0,
+  "lh_em": 1.0088235294117647,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "Versica SDF NO Shadow": {
+  "pt": 85.0,
+  "lh_em": 1.0088235294117647,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "Versica SDF outline": {
+  "pt": 85.0,
+  "lh_em": 1.0088235294117647,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "Versica SDF": {
+  "pt": 85.0,
+  "lh_em": 1.0088235294117647,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "VersicaSerif SDF darkoutline": {
+  "pt": 49.0,
+  "lh_em": 1.0089285714285714,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "VersicaSerif SDF": {
+  "pt": 49.0,
+  "lh_em": 1.0089285714285714,
+  "asc_em": 0.75,
+  "bold_sp": 7.0
+ },
+ "Formosa - herbert": {
+  "pt": 76.0,
+  "lh_em": 1.6792763157894737,
+  "asc_em": 1.1842105263157894,
+  "bold_sp": 7.0
+ },
+ "Rank Font": {
+  "pt": 84.0,
+  "lh_em": 1.1495535714285714,
+  "asc_em": 0.8913690476190477,
+  "bold_sp": 7.0
+ },
+ "Grandpa-child- Herbie": {
+  "pt": 106.0,
+  "lh_em": 1.0790000943396225,
+  "asc_em": 0.7930000943396226,
+  "bold_sp": 7.0
+ },
+ "TypeMessy - sinclair": {
+  "pt": 32.0,
+  "lh_em": 1.733,
+  "asc_em": 1.385,
+  "bold_sp": 7.0
+ },
+ "White Te - custom color": {
+  "pt": 63.0,
+  "lh_em": 1.4101561269841272,
+  "asc_em": 1.100585873015873,
+  "bold_sp": 7.0
+ }
+}

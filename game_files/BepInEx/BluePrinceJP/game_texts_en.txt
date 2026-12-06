@@ -1,0 +1,4733 @@
+﻿<size=80%>.</size>
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+( Day 2)
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+( Day 2)
+8888888888888888888888888888888
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+BEQUEST
+CURSE
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+____
+VOLUME
+Blue Prince
+MOTION ASSIST
+REMAPPING
+|||||
+Look sensitivity
+SMOOTH LOOK
+_________________
+|
+|
+|
+|
+|
+|
+|
+|
+|
+1.0
+0.0
+_________________________________
+STAIRS SKIP
+||||
+Field of view
+12.0
+0.7
+0.5
+2.0
+8.0
+120
+SWITCH MONITORS
+FULLSCREEN
+5120×2880
+RESOLUTION
+BRIGHTNESS
+FPS LIMIT
+2560×1440
+2048×1152
+1920×1080
+800×600
+640×480
+|||||||
+||||||
+_________________________
+Field of View
+Smooth Look
+Mouse Sensitivity
+Invert Look X
+Invert Look Y
++0.0
++12.0
++8.0
+REMAP INPUTS
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+PROFILES
+888888888888
+ELECT    LUEPRINT    ILE
+8888
+888888888888888888888888
+8888888888888888888888888888888
+25h 35m
+S       B           F
+0h 1m
+2026/11/26 22:31:06
+The last save file backup was made on
+RESTORATION
+79
+
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+1.0
+SLIDER
+___________________________
+0.0
+|||||||
+||||||
+0.7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+_________________________
+Field of View
+Blue Prince
+Invert Look Y
+Smooth Look
+Mouse Sensitivity
+Invert Look X
+0.5
+2.0
++0.0
++12.0
++8.0
+REMAP INPUTS
+FPS LIMIT
+RESOLUTION
+SWITCH MONITORS
+120
+2560×1440
+2048×1152
+1920×1080
+800×600
+640×480
+REMAPPING
+MOTION ASSIST
+Label size
+||||
+|||||
+Color labels
+color patterns
+_________________
+Calibrate
+Assign Controller
+Restore Defaults
+Label
+Keyboard
+Move Forward
+Move Backward
+Move Right
+Move Left
+Special Item
+vJoy - Virtual Joystick
+OrayVHID
+default cursor seen during moving and exploration while not hovering over items, doors, etc.
+SUBTLE CURSOR
+THICKER CURSOR
+ACTIVE CURSOR
+RETICAL BRACKET
+CURSOR SCALE
+WHITE CURSOR
+default cursor seen during UI navigation like control panels and menus while stationary 
+WHITE DOT
+INVERT STROLL
+_________________________________
+STAIRS SKIP
+Field of view
+Look sensitivity
+SMOOTH LOOK
+12.0
+8.0
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+____
+1.1
+1.2
+1.3
+Selectssssssssssssss
+Selectssssssssss
+.
+.
+.
+LUEPRINT
+OIN
+URSE
+eddington
+THE TRUNK IS
+K.L
++10
+A SPARE SET OF
+EYS
+IND   UP
+A RATHER CURIOUS
+OOT
+UCKY
+ABBIT'S
+OUPON
+OOK
+1111111111111
+<nobr>Humble Bungalow 
+( Day 2)
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+Day 2
+<nobr>Day 2
+   1
+Selectssssssssssssss
+Selectssssssssss
+.
+.
+.
+IND   UP
+TTE,
+____
+____________________________________
+___________
+
+___________
+AUG 22 - '85
+JAN 27 - 86
+NOV 11 - '86
+_______________________________
+__________________________
+________________________________
+<size=13><color=#5E5E5E>?</color>
+999
+Heating and cooling curves
+Randolph  M.
+2
+2
+2
+2
+2
+2
+2
+2
+2111111111111111111
+ice
+Complete Thaw  
+cooler is unaffected
+3
+	
+
+	     8        12
+                                                                                            
+
+	     
+                                                                                                                                                                                                               2
+
+									        
+
+	     
+                                                                                                                                                                                                               
+
+                                                                                                                                                                                                                                                                                 9          11
+			      
+
+	     
+                                                                                                                                                                                                               
+
+                                                                                                                                                                                                                                                                               
+                                                                                                            5                                                                                                                                                                                                 10
+                                                                                  6
+
+
+             4          7                                     1
+ H                                                                                                                                                                                         H e
+                                                                                                                                                                                     
+Li   Be                                                                         B    C    N    O    F    Ne
+                                                                                                                                                                                     
+
+Na  Mg                                                                         Al    Si    P     S    Cl   Ar
+                                                                                                                                                                                     
+
+
+K   Ca  Sc   Ti   V   Cr  Mn  Fe  Co  Ni  Cu  Zn  Ga  Ge  As   Se  Br  Kr
+                                                                                                                                                                                     
+
+
+
+Rb  Sr    Y    Zr  Nb  Mo  Tc  Ru  Rh  Pd   Ag  Cd   In   Sn   Sb  Te    I    Xe
+                                                                                                                                                                                     
+
+
+
+
+Cs   Ba         Hf   Ta   W   Re   Os   Ir   Pt   Au  Hg  Tl   Pb   Bi   Po  At   Rn
+                                                                                                                                                                                     
+
+
+
+
+
+Fr   Ra          Rf   Db   Sg  Bh  Hs  Mt   Ds  Rg
+                                                                                                                                                                                     
+
+
+
+
+
+
+
+                         La   Ce   Pr   Nd Pm  Sm  Eu  Gd  Tb   Dy  Ho  Er   Tm  Yb  Lu
+                                                                                                                                                                                     
+
+
+
+
+
+
+
+                         
+                         Ac   Th  Pa    U    Np  Pu  Am Cm  Bk   Cf   Es   Fm Md  No   Lr
+Wel
+Welc
+Welcom
+Welcome t
+Welcome to
+M
+Welcome to
+Mt
+Welcome to
+Mt.
+Welcome to
+Mt. 
+Welcome to
+Mt. H
+Welcome to
+Mt. HO
+Welcome to
+Mt. HOLL
+Welcome to
+Mt. HOLLY
+Welcome to
+Mt. HOLLY 
+Welcome to
+Mt. HOLLY L
+Welcome to
+Mt. HOLLY LA
+Welcome to
+Mt. HOLLY LAB
+Welcome to
+Mt. HOLLY LABO
+Welcome to
+Mt. HOLLY LABOR
+Welcome to
+Mt. HOLLY LABORA
+Welcome to
+Mt. HOLLY LABORAT
+Welcome to
+Mt. HOLLY LABORATO
+Welcome to
+Mt. HOLLY LABORATOR
+pre
+pres
+press
+press 
+press [
+press [e
+press [en
+press [ente
+press [enter
+....
+___
+LABO
+LABOR
+LABORA
+LABORAT
+LABORATO
+LABORATOR
+Exp
+Exper
+Experi
+Experim
+Experime
+Experimen
+Experiment S
+Experiment Se
+Experiment Set
+Experiment Setu
+Experiment Setup
+Experiment Setup
+
+Experiment Setup
+
+
+Experiment Setup
+
+R
+Experiment Setup
+
+Re
+Experiment Setup
+
+Res
+Experiment Setup
+
+Rese
+Experiment Setup
+
+Resea
+Experiment Setup
+
+Resear
+Experiment Setup
+
+Researc
+Experiment Setup
+
+Research
+Experiment Setup
+
+Research L
+Experiment Setup
+
+Research Lo
+Experiment Setup
+
+Research Log
+Experiment Setup
+
+Research Logs
+Experiment Setup
+
+Research Logs
+
+Experiment Setup
+
+Research Logs
+
+
+Experiment Setup
+
+Research Logs
+
+P
+Experiment Setup
+
+Research Logs
+
+Pa
+Experiment Setup
+
+Research Logs
+
+Pau
+Experiment Setup
+
+Research Logs
+
+Paus
+Experiment Setup
+
+Research Logs
+
+Pause
+Experiment Setup
+
+Research Logs
+
+Pause 
+Experiment Setup
+
+Research Logs
+
+Pause E
+Experiment Setup
+
+Research Logs
+
+Pause Ex
+Experiment Setup
+
+Research Logs
+
+Pause Exp
+Experiment Setup
+
+Research Logs
+
+Pause Expe
+Experiment Setup
+
+Research Logs
+
+Pause Exper
+Experiment Setup
+
+Research Logs
+
+Pause Experi
+Experiment Setup
+
+Research Logs
+
+Pause Experim
+Experiment Setup
+
+Research Logs
+
+Pause Experime
+Experiment Setup
+
+Research Logs
+
+Pause Experimen
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+L
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Lo
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Log
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Logi
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login 
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login t
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to 
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to N
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Ne
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Net
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Netw
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Netwo
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Networ
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+
+
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+
+E
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+
+Ex
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+Login to Network
+
+Exi
+.......
+EXPE
+In t
+EXPER
+In th
+EXPERI
+In the
+EXPERIM
+In the 
+EXPERIME
+In the L
+EXPERIMEN
+In the La
+EXPERIMENT
+In the Lab
+EXPERIMENTAL
+In the Labor
+EXPERIMENTAL 
+In the Labora
+EXPERIMENTAL H
+In the Laborat
+EXPERIMENTAL HO
+In the Laborato
+EXPERIMENTAL HOU
+In the Laborator
+EXPERIMENTAL HOUS
+In the Laboratory
+EXPERIMENTAL HOUSE
+In the Laboratory,
+EXPERIMENTAL HOUSE F
+In the Laboratory, y
+EXPERIMENTAL HOUSE FE
+In the Laboratory, yo
+EXPERIMENTAL HOUSE FEA
+In the Laboratory, you
+EXPERIMENTAL HOUSE FEAT
+In the Laboratory, you 
+EXPERIMENTAL HOUSE FEATU
+In the Laboratory, you a
+EXPERIMENTAL HOUSE FEATUR
+In the Laboratory, you ar
+EXPERIMENTAL HOUSE FEATURE
+In the Laboratory, you are
+In the Laboratory, you are 
+In the Laboratory, you are f
+In the Laboratory, you are fr
+In the Laboratory, you are fre
+Con
+In the Laboratory, you are free
+Cont
+In the Laboratory, you are free
+
+Conti
+In the Laboratory, you are free
+t
+In the Laboratory, you are free
+to
+Contin
+In the Laboratory, you are free
+to 
+Continu
+Continue
+In the Laboratory, you are free
+to e
+In the Laboratory, you are free
+to ex
+Continue 
+In the Laboratory, you are free
+to exp
+Continue w
+Continue wi
+In the Laboratory, you are free
+to expe
+In the Laboratory, you are free
+to exper
+Continue wit
+In the Laboratory, you are free
+to experi
+Continue with
+Continue with 
+In the Laboratory, you are free
+to experim
+In the Laboratory, you are free
+to experime
+Continue with E
+In the Laboratory, you are free
+to experimen
+Continue with Ex
+Continue with Exp
+In the Laboratory, you are free
+to experiment
+In the Laboratory, you are free
+to experiment 
+Continue with Expe
+In the Laboratory, you are free
+to experiment b
+Continue with Exper
+Continue with Experi
+In the Laboratory, you are free
+to experiment by
+In the Laboratory, you are free
+to experiment by 
+Continue with Experim
+In the Laboratory, you are free
+to experiment by t
+Continue with Experime
+Continue with Experimen
+In the Laboratory, you are free
+to experiment by te
+In the Laboratory, you are free
+to experiment by tes
+Continue with Experiment
+In the Laboratory, you are free
+to experiment by test
+Continue with Experiment
+
+Continue with Experiment
+
+
+In the Laboratory, you are free
+to experiment by testi
+In the Laboratory, you are free
+to experiment by testin
+Continue with Experiment
+
+B
+In the Laboratory, you are free
+to experiment by testing
+Continue with Experiment
+
+Ba
+Continue with Experiment
+
+Bac
+In the Laboratory, you are free
+to experiment by testing 
+In the Laboratory, you are free
+to experiment by testing a
+Continue with Experiment
+
+Back
+In the Laboratory, you are free
+to experiment by testing an
+Continue with Experiment
+
+Back 
+Continue with Experiment
+
+Back t
+In the Laboratory, you are free
+to experiment by testing and
+Continue with Experiment
+
+Back to
+In the Laboratory, you are free
+to experiment by testing and
+
+Continue with Experiment
+
+Back to 
+In the Laboratory, you are free
+to experiment by testing and
+co
+Continue with Experiment
+
+Back to M
+Continue with Experiment
+
+Back to Ma
+In the Laboratory, you are free
+to experiment by testing and
+com
+In the Laboratory, you are free
+to experiment by testing and
+comb
+Continue with Experiment
+
+Back to Mai
+In the Laboratory, you are free
+to experiment by testing and
+combi
+Continue with Experiment
+
+Back to Main
+Continue with Experiment
+
+Back to Main 
+In the Laboratory, you are free
+to experiment by testing and
+combin
+In the Laboratory, you are free
+to experiment by testing and
+combini
+Continue with Experiment
+
+Back to Main M
+In the Laboratory, you are free
+to experiment by testing and
+combinin
+Continue with Experiment
+
+Back to Main Me
+Continue with Experiment
+
+Back to Main Men
+In the Laboratory, you are free
+to experiment by testing and
+combining
+In the Laboratory, you are free
+to experiment by testing and
+combining 
+In the Laboratory, you are free
+to experiment by testing and
+combining d
+In the Laboratory, you are free
+to experiment by testing and
+combining di
+In the Laboratory, you are free
+to experiment by testing and
+combining dif
+In the Laboratory, you are free
+to experiment by testing and
+combining diff
+In the Laboratory, you are free
+to experiment by testing and
+combining diffe
+In the Laboratory, you are free
+to experiment by testing and
+combining differ
+In the Laboratory, you are free
+to experiment by testing and
+combining differe
+In the Laboratory, you are free
+to experiment by testing and
+combining differen
+In the Laboratory, you are free
+to experiment by testing and
+combining different
+In the Laboratory, you are free
+to experiment by testing and
+combining different 
+In the Laboratory, you are free
+to experiment by testing and
+combining different m
+In the Laboratory, you are free
+to experiment by testing and
+combining different me
+In the Laboratory, you are free
+to experiment by testing and
+combining different mec
+In the Laboratory, you are free
+to experiment by testing and
+combining different mech
+In the Laboratory, you are free
+to experiment by testing and
+combining different mecha
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechan
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechani
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanic
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+t
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to c
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to cr
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to cre
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to crea
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to creat
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create a
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an o
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an or
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an ori
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an orig
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an origi
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an origin
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an origina
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original a
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original an
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and u
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and un
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and uni
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and uniq
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and uniqu
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>H</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>Ho</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>Hou</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>Hous</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House </b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House F</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Fe</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feat</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Featu</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Featur</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b>
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> t
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> th
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> tha
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that w
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that wi
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that wil
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will l
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will la
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will las
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+u
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+un
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+unt
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+unti
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until t
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until th
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the e
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the en
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end o
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of t
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of th
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of the
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of the 
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of the d
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of the da
+In the Laboratory, you are free
+to experiment by testing and
+combining different mechanics
+to create an original and unique
+<b>House Feature</b> that will last 
+until the end of the day
+2                                                   2
+
+111111111111111111111
+
+111111111111111111111
+
+[ s e l e c t  A ]                                [ s e l e c t  B ]
+For
+For 
+For e
+For ea
+For eac
+For each
+For each 
+For each B
+For each Be
+For each Bed
+For each Bedr
+For each Bedro
+For each Bedroo
+For each Bedroom
+For each Bedroom 
+For each Bedroom y
+For each Bedroom yo
+For each Bedroom you
+For each Bedroom you 
+For each Bedroom you d
+For each Bedroom you dr
+For each Bedroom you dra
+For each Bedroom you draf
+For each Bedroom you draft
+For each Bedroom you draft
+
+For each Bedroom you draft
+a
+For each Bedroom you draft
+af
+For each Bedroom you draft
+aft
+Cho
+For each Bedroom you draft
+afte
+Choo
+For each Bedroom you draft
+after
+Choos
+Choose
+For each Bedroom you draft
+after 
+For each Bedroom you draft
+after y
+Choose 
+For each Bedroom you draft
+after yo
+Choose a
+Choose a 
+For each Bedroom you draft
+after you
+For each Bedroom you draft
+after your
+Choose a "
+For each Bedroom you draft
+after your 
+Choose a "c
+Choose a "ca
+For each Bedroom you draft
+after your se
+Choose a "cau
+Choose a "caus
+For each Bedroom you draft
+after your sec
+For each Bedroom you draft
+after your seco
+Choose a "cause
+For each Bedroom you draft
+after your secon
+Choose a "cause"
+Choose a "cause" 
+For each Bedroom you draft
+after your second
+Choose a "cause" f
+Choose a "cause" fr
+Choose a "cause" fro
+Choose a "cause" from
+Whe
+Choose a "cause" from 
+Choose a "cause" from c
+When
+Whene
+Choose a "cause" from co
+Whenev
+Choose a "cause" from col
+Choose a "cause" from colu
+Wheneve
+Whenever
+Choose a "cause" from colum
+Whenever 
+Choose a "cause" from column
+Choose a "cause" from column 
+Whenever y
+Whenever yo
+Choose a "cause" from column A
+Whenever you
+Choose a "cause" from column A
+
+Choose a "cause" from column A
+a
+Whenever you 
+Whenever you d
+Choose a "cause" from column A
+an
+Whenever you dr
+Choose a "cause" from column A
+and
+Choose a "cause" from column A
+and 
+Whenever you dra
+Whenever you draf
+Choose a "cause" from column A
+and a
+Whenever you draft
+Choose a "cause" from column A
+and an
+Choose a "cause" from column A
+and an 
+Whenever you draft
+
+Whenever you draft
+a
+Choose a "cause" from column A
+and an "
+Whenever you draft
+a 
+Choose a "cause" from column A
+and an "e
+Choose a "cause" from column A
+and an "ef
+Whenever you draft
+a S
+Whenever you draft
+a Sh
+Choose a "cause" from column A
+and an "eff
+Whenever you draft
+a Sho
+Choose a "cause" from column A
+and an "effe
+Choose a "cause" from column A
+and an "effec
+Whenever you draft
+a Shop
+Whenever you draft
+a Shop 
+Choose a "cause" from column A
+and an "effect
+Whenever you draft
+a Shop r
+Choose a "cause" from column A
+and an "effect"
+Choose a "cause" from column A
+and an "effect" 
+Whenever you draft
+a Shop ro
+Whenever you draft
+a Shop roo
+Choose a "cause" from column A
+and an "effect" f
+Whenever you draft
+a Shop room
+Choose a "cause" from column A
+and an "effect" fro
+Choose a "cause" from column A
+and an "effect" from
+Choose a "cause" from column A
+and an "effect" from 
+Choose a "cause" from column A
+and an "effect" from c
+Choose a "cause" from column A
+and an "effect" from co
+The
+The 
+Choose a "cause" from column A
+and an "effect" from col
+The n
+Choose a "cause" from column A
+and an "effect" from colu
+Choose a "cause" from column A
+and an "effect" from colum
+The ne
+The nex
+Choose a "cause" from column A
+and an "effect" from column
+The next
+Choose a "cause" from column A
+and an "effect" from column 
+The next 
+The next 3
+The next 3 
+The next 3 t
+The next 3 ti
+The next 3 tim
+The next 3 time
+The next 3 times
+The next 3 times 
+The next 3 times y
+The next 3 times yo
+The next 3 times you
+The next 3 times you
+
+The next 3 times you
+o
+The next 3 times you
+op
+The next 3 times you
+ope
+The next 3 times you
+open
+The next 3 times you
+open 
+The next 3 times you
+open a
+The next 3 times you
+open a 
+The next 3 times you
+open a l
+The next 3 times you
+open a lo
+The next 3 times you
+open a loc
+The next 3 times you
+open a lock
+The next 3 times you
+open a locke
+The next 3 times you
+open a locked
+The next 3 times you
+open a locked 
+The next 3 times you
+open a locked t
+The next 3 times you
+open a locked tr
+The next 3 times you
+open a locked tru
+The next 3 times you
+open a locked trun
+The next 3 times you
+open a locked trunk
+los
+lose 1
+lose 10
+lose 10 
+lose 10 s
+lose 10 st
+lose 10 ste
+lose 10 step
+lose 10 steps
+lose 10 steps 
+lose 10 steps a
+lose 10 steps an
+lose 10 steps and
+lose 10 steps and 
+lose 10 steps and g
+lose 10 steps and ga
+lose 10 steps and gai
+lose 10 steps and gain
+lose 10 steps and gain 
+lose 10 steps and gain 2
+lose 10 steps and gain 20
+lose 10 steps and gain 20 
+lose 10 steps and gain 20 g
+lose 10 steps and gain 20 go
+lose 10 steps and gain 20 gol
+lose 10 steps and gain 20 gold
+lose 10 steps and gain 20 gold.
+add
+add 
+add 3
+add 3 
+add 3 A
+add 3 Aq
+add 3 Aqu
+add 3 Aqua
+add 3 Aquar
+add 3 Aquari
+add 3 Aquariu
+add 3 Aquarium
+add 3 Aquariums
+add 3 Aquariums 
+add 3 Aquariums t
+add 3 Aquariums to
+add 3 Aquariums to
+
+add 3 Aquariums to
+ 
+add 3 Aquariums to
+  
+add 3 Aquariums to
+   
+add 3 Aquariums to
+    
+add 3 Aquariums to
+     
+add 3 Aquariums to
+      
+add 3 Aquariums to
+       
+add 3 Aquariums to
+        
+add 3 Aquariums to
+        t
+add 3 Aquariums to
+        to
+add 3 Aquariums to
+        tod
+add 3 Aquariums to
+        toda
+add 3 Aquariums to
+        today
+add 3 Aquariums to
+        today'
+add 3 Aquariums to
+        today's
+add 3 Aquariums to
+        today's 
+add 3 Aquariums to
+        today's d
+add 3 Aquariums to
+        today's dr
+add 3 Aquariums to
+        today's dra
+add 3 Aquariums to
+        today's draf
+add 3 Aquariums to
+        today's draft
+add 3 Aquariums to
+        today's draft 
+add 3 Aquariums to
+        today's draft p
+add 3 Aquariums to
+        today's draft po
+add 3 Aquariums to
+        today's draft poo
+add 3 Aquariums to
+        today's draft pool
+add a
+add a 
+add a s
+add a sm
+add a sma
+add a smal
+add a small
+add a small 
+add a small c
+add a small ch
+add a small che
+add a small ches
+add a small chest
+add a small chest 
+add a small chest t
+add a small chest to
+add a small chest to 
+add a small chest to t
+add a small chest to th
+add a small chest to the
+add a small chest to the
+
+add a small chest to the
+ 
+add a small chest to the
+  
+add a small chest to the
+   
+add a small chest to the
+    
+add a small chest to the
+     
+add a small chest to the
+      
+add a small chest to the
+       
+add a small chest to the
+        
+add a small chest to the
+         
+add a small chest to the
+          
+add a small chest to the
+           
+add a small chest to the
+            
+add a small chest to the
+             
+add a small chest to the
+              
+add a small chest to the
+               
+add a small chest to the
+                
+add a small chest to the
+                 
+add a small chest to the
+                  
+add a small chest to the
+                  E
+add a small chest to the
+                  En
+add a small chest to the
+                  Ent
+add a small chest to the
+                  Entr
+add a small chest to the
+                  Entra
+add a small chest to the
+                  Entran
+add a small chest to the
+                  Entranc
+add a small chest to the
+                  Entrance
+add a small chest to the
+                  Entrance 
+add a small chest to the
+                  Entrance H
+add a small chest to the
+                  Entrance Ha
+add a small chest to the
+                  Entrance Hal
+add a small chest to the
+                  Entrance Hall
+CAN
+CANC
+CANCE
+...
+COMBINE
+Do y
+Afte
+Do yo
+After
+Do you
+After 
+Do you wa
+After app
+Do you wan
+After appr
+Do you want
+After appro
+Do you want 
+After approv
+Do you want to
+After approval
+Do you want to 
+After approval,
+Do you want to c
+After approval, 
+Do you want to cr
+After approval, t
+Do you want to cre
+After approval, th
+Do you want to crea
+After approval, thi
+Do you want to creat
+After approval, this
+Do you want to create
+After approval, this 
+Do you want to create 
+After approval, this e
+Do you want to create a
+After approval, this ex
+Do you want to create an
+After approval, this exp
+Do you want to create and
+After approval, this expe
+Do you want to create and 
+After approval, this exper
+Do you want to create and a
+After approval, this experi
+Do you want to create and ac
+After approval, this experim
+Do you want to create and act
+After approval, this experime
+Do you want to create and acti
+After approval, this experimen
+Do you want to create and activ
+After approval, this experiment
+Do you want to create and activa
+After approval, this experimenta
+Do you want to create and activat
+After approval, this experimental 
+Do you want to create and activate
+Do you want to create and activate 
+After approval, this experimental f
+After approval, this experimental fe
+Do you want to create and activate t
+After approval, this experimental fea
+Do you want to create and activate th
+Do you want to create and activate thi
+After approval, this experimental feat
+After approval, this experimental featu
+Do you want to create and activate this
+After approval, this experimental featur
+Do you want to create and activate this
+
+Do you want to create and activate this
+E
+After approval, this experimental feature
+After approval, this experimental feature 
+Do you want to create and activate this
+Ex
+After approval, this experimental feature w
+Do you want to create and activate this
+Exp
+Do you want to create and activate this
+Expe
+After approval, this experimental feature wi
+After approval, this experimental feature wil
+Do you want to create and activate this
+Exper
+After approval, this experimental feature will
+Do you want to create and activate this
+Experi
+Do you want to create and activate this
+Experim
+After approval, this experimental feature will 
+After approval, this experimental feature will 
+
+Do you want to create and activate this
+Experime
+After approval, this experimental feature will 
+r
+Do you want to create and activate this
+Experimen
+Do you want to create and activate this
+Experiment
+After approval, this experimental feature will 
+re
+Do you want to create and activate this
+Experimenta
+After approval, this experimental feature will 
+rem
+Do you want to create and activate this
+Experimental
+After approval, this experimental feature will 
+rema
+Do you want to create and activate this
+Experimental 
+After approval, this experimental feature will 
+remai
+Do you want to create and activate this
+Experimental H
+After approval, this experimental feature will 
+remain
+Do you want to create and activate this
+Experimental Ho
+After approval, this experimental feature will 
+remain 
+Do you want to create and activate this
+Experimental Hou
+After approval, this experimental feature will 
+remain a
+Do you want to create and activate this
+Experimental Hous
+After approval, this experimental feature will 
+remain ac
+Do you want to create and activate this
+Experimental House
+After approval, this experimental feature will 
+remain act
+Do you want to create and activate this
+Experimental House 
+After approval, this experimental feature will 
+remain acti
+Do you want to create and activate this
+Experimental House F
+After approval, this experimental feature will 
+remain activ
+Do you want to create and activate this
+Experimental House Fe
+After approval, this experimental feature will 
+remain active
+Do you want to create and activate this
+Experimental House Fea
+After approval, this experimental feature will 
+remain active 
+Do you want to create and activate this
+Experimental House Feat
+After approval, this experimental feature will 
+remain active f
+Do you want to create and activate this
+Experimental House Featu
+After approval, this experimental feature will 
+remain active fo
+Do you want to create and activate this
+Experimental House Featur
+After approval, this experimental feature will 
+remain active for
+Do you want to create and activate this
+Experimental House Feature
+After approval, this experimental feature will 
+remain active for 
+After approval, this experimental feature will 
+remain active for t
+After approval, this experimental feature will 
+remain active for th
+After approval, this experimental feature will 
+remain active for the
+After approval, this experimental feature will 
+remain active for the 
+After approval, this experimental feature will 
+remain active for the r
+After approval, this experimental feature will 
+remain active for the re
+After approval, this experimental feature will 
+remain active for the res
+After approval, this experimental feature will 
+remain active for the rest
+After approval, this experimental feature will 
+remain active for the rest 
+After approval, this experimental feature will 
+remain active for the rest o
+After approval, this experimental feature will 
+remain active for the rest of
+After approval, this experimental feature will 
+remain active for the rest of 
+After approval, this experimental feature will 
+remain active for the rest of t
+After approval, this experimental feature will 
+remain active for the rest of th
+After approval, this experimental feature will 
+remain active for the rest of the
+After approval, this experimental feature will 
+remain active for the rest of the 
+After approval, this experimental feature will 
+remain active for the rest of the d
+After approval, this experimental feature will 
+remain active for the rest of the da
+After approval, this experimental feature will 
+remain active for the rest of the day
+STA
+START E
+START EX
+START EXP
+START EXPE
+START EXPER
+START EXPERI
+START EXPERIM
+START EXPERIME
+START EXPERIMEN
+START EXPERIMENT
+START EXPERIMENT 
+START EXPERIMENT  
+START EXPERIMENT   
+START EXPERIMENT    
+START EXPERIMENT     
+START EXPERIMENT      
+START EXPERIMENT      R
+START EXPERIMENT      RE
+START EXPERIMENT      RET
+START EXPERIMENT      RETU
+START EXPERIMENT      RETUR
+START EXPERIMENT      RETURN
+START EXPERIMENT      RETURN 
+START EXPERIMENT      RETURN T
+START EXPERIMENT      RETURN TO
+START EXPERIMENT      RETURN TO 
+START EXPERIMENT      RETURN TO L
+START EXPERIMENT      RETURN TO LA
+START EXPERIMENT      RETURN TO LAB
+START EXPERIMENT      RETURN TO LAB 
+START EXPERIMENT      RETURN TO LAB M
+START EXPERIMENT      RETURN TO LAB ME
+START EXPERIMENT      RETURN TO LAB MEN
+EXPERIMENT #01
+11111111
+UNTESTED
+press [enter] to return to main menu
+EXP
+press [ent
+EXPERIMENT 
+EXPERIMENT S
+EXPERIMENT ST
+EXPERIMENT STA
+press [enter] t
+EXPERIMENT STAR
+press [enter] to
+EXPERIMENT START
+press [enter] to 
+EXPERIMENT STARTE
+press [enter] to r
+EXPERIMENT STARTED
+press [enter] to re
+EXPERIMENT STARTED 
+press [enter] to ret
+press [enter] to retu
+press [enter] to retur
+press [enter] to return
+press [enter] to return 
+press [enter] to return t
+press [enter] to return to
+press [enter] to return to 
+press [enter] to return to m
+press [enter] to return to ma
+press [enter] to return to mai
+press [enter] to return to main
+press [enter] to return to main 
+press [enter] to return to main m
+press [enter] to return to main me
+press [enter] to return to main men
+Expe
+Experiment Setup
+
+Research 
+Experiment Setup
+
+Research Logs
+
+Pause Experiment
+
+NO E
+NO EX
+NO EXP
+NO EXPE
+NO EXPER
+NO EXPERI
+NO EXPERIM
+NO EXPERIME
+NO EXPERIMEN
+NO EXPERIMENT
+NO EXPERIMENTS
+NO EXPERIMENTS 
+NO EXPERIMENTS F
+NO EXPERIMENTS FO
+NO EXPERIMENTS FOU
+NO EXPERIMENTS FOUN
+RES
+RESE
+RESEA
+RESEAR
+RESEARC
+RESEARCH
+RESEARCH 
+RESEARCH L
+RESEARCH LO
+RESEARCH LOG
+RESEARCH LOGS W
+RESEARCH LOGS WI
+RESEARCH LOGS WIL
+RESEARCH LOGS WILL
+RESEARCH LOGS WILL 
+RESEARCH LOGS WILL B
+RESEARCH LOGS WILL BE
+RESEARCH LOGS WILL BE 
+RESEARCH LOGS WILL BE A
+RESEARCH LOGS WILL BE AV
+RESEARCH LOGS WILL BE AVA
+RESEARCH LOGS WILL BE AVAI
+RESEARCH LOGS WILL BE AVAIL
+RESEARCH LOGS WILL BE AVAILA
+RESEARCH LOGS WILL BE AVAILAB
+RESEARCH LOGS WILL BE AVAILABL
+RESEARCH LOGS WILL BE AVAILABLE
+RESEARCH LOGS WILL BE AVAILABLE 
+RESEARCH LOGS WILL BE AVAILABLE T
+RESEARCH LOGS WILL BE AVAILABLE TH
+RESEARCH LOGS WILL BE AVAILABLE THE
+RESEARCH LOGS WILL BE AVAILABLE THE 
+RESEARCH LOGS WILL BE AVAILABLE THE D
+RESEARCH LOGS WILL BE AVAILABLE THE DA
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+A
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AF
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFT
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTE
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER 
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER A
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN 
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN E
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EX
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXP
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPE
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPER
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERI
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIM
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIME
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMEN
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT 
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT H
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HA
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS 
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS B
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BE
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEE
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN 
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN P
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PE
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PER
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PERF
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PERFO
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PERFOR
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PERFORM
+RESEARCH LOGS WILL BE AVAILABLE THE DAY
+AFTER AN EXPERIMENT HAS BEEN PERFORME
+press [esc] to go back
+RF123RF12344
+TER
+TERMI
+TERMIN
+TERMINA
+TERMINAL
+TERMINAL 
+TERMINAL P
+TERMINAL PA
+TERMINAL PAS
+TERMINAL PASS
+TERMINAL PASSW
+TERMINAL PASSWO
+TERMINAL PASSWOR
+TERMINAL PASSWORD
+press [es
+press [esc
+press [esc]
+press [esc] t
+press [esc] to
+press [esc] to 
+press [esc] to g
+press [esc] to go
+press [esc] to go 
+press [esc] to go b
+press [esc] to go ba
+press [esc] to go bac
+Pau
+Ther
+Paus
+There
+There 
+There i
+Pause E
+There is
+Pause Ex
+There is 
+Pause Exp
+There is a
+Pause Expe
+There is an
+Pause Exper
+There is an 
+Pause Experi
+There is an e
+Pause Experim
+There is an ex
+Pause Experime
+There is an exp
+Pause Experimen
+There is an expe
+Pause Experiment
+There is an exper
+Pause Experiment
+
+There is an experi
+Pause Experiment
+
+
+There is an experim
+Pause Experiment
+
+R
+There is an experime
+Pause Experiment
+
+Re
+There is an experimen
+Pause Experiment
+
+Ret
+There is an experiment
+Pause Experiment
+
+Retu
+There is an experiment 
+Pause Experiment
+
+Retur
+There is an experiment i
+Pause Experiment
+
+Return
+There is an experiment in
+Pause Experiment
+
+Return 
+There is an experiment in
+
+Pause Experiment
+
+Return t
+There is an experiment in
+p
+Pause Experiment
+
+Return to
+There is an experiment in
+pr
+Pause Experiment
+
+Return to 
+There is an experiment in
+pro
+Pause Experiment
+
+Return to M
+There is an experiment in
+prog
+Pause Experiment
+
+Return to Ma
+There is an experiment in
+progr
+Pause Experiment
+
+Return to Mai
+There is an experiment in
+progre
+Pause Experiment
+
+Return to Main
+There is an experiment in
+progres
+Pause Experiment
+
+Return to Main 
+There is an experiment in
+progress
+Pause Experiment
+
+Return to Main M
+There is an experiment in
+progress 
+Pause Experiment
+
+Return to Main Me
+There is an experiment in
+progress a
+Pause Experiment
+
+Return to Main Men
+There is an experiment in
+progress at
+There is an experiment in
+progress at 
+There is an experiment in
+progress at t
+There is an experiment in
+progress at th
+There is an experiment in
+progress at the
+There is an experiment in
+progress at the 
+There is an experiment in
+progress at the m
+There is an experiment in
+progress at the mo
+There is an experiment in
+progress at the mom
+There is an experiment in
+progress at the mome
+There is an experiment in
+progress at the momen
+There is an experiment in
+progress at the moment
+There is an experiment in
+progress at the moment.
+There is an experiment in
+progress at the moment.
+
+There is an experiment in
+progress at the moment.
+
+
+There is an experiment in
+progress at the moment.
+
+W
+There is an experiment in
+progress at the moment.
+
+Wo
+There is an experiment in
+progress at the moment.
+
+Wou
+There is an experiment in
+progress at the moment.
+
+Woul
+There is an experiment in
+progress at the moment.
+
+Would
+There is an experiment in
+progress at the moment.
+
+Would 
+There is an experiment in
+progress at the moment.
+
+Would y
+There is an experiment in
+progress at the moment.
+
+Would yo
+There is an experiment in
+progress at the moment.
+
+Would you
+There is an experiment in
+progress at the moment.
+
+Would you 
+There is an experiment in
+progress at the moment.
+
+Would you l
+There is an experiment in
+progress at the moment.
+
+Would you li
+There is an experiment in
+progress at the moment.
+
+Would you lik
+There is an experiment in
+progress at the moment.
+
+Would you like
+There is an experiment in
+progress at the moment.
+
+Would you like 
+There is an experiment in
+progress at the moment.
+
+Would you like t
+There is an experiment in
+progress at the moment.
+
+Would you like to
+There is an experiment in
+progress at the moment.
+
+Would you like to 
+There is an experiment in
+progress at the moment.
+
+Would you like to p
+There is an experiment in
+progress at the moment.
+
+Would you like to pa
+There is an experiment in
+progress at the moment.
+
+Would you like to pau
+There is an experiment in
+progress at the moment.
+
+Would you like to paus
+There is an experiment in
+progress at the moment.
+
+Would you like to pause
+There is an experiment in
+progress at the moment.
+
+Would you like to pause 
+There is an experiment in
+progress at the moment.
+
+Would you like to pause t
+There is an experiment in
+progress at the moment.
+
+Would you like to pause th
+There is an experiment in
+progress at the moment.
+
+Would you like to pause thi
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+e
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+ex
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+expe
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+exper
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+experi
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+experim
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+experime
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+experimen
+There is an experiment in
+progress at the moment.
+
+Would you like to pause this
+experiment
+EYCARD
+AN ELECTRONIC
+Welco
+Welcome to
+Mt. HOL
+press [esc] 
+PuS
+PuSH
+PuSHT
+PuSHTh
+PuSHThR
+PuSHThRe
+PuSHThReE
+PuSHThReEu
+PuSHThReEuP
+PuSHThReEuPa
+INC
+INCO
+INCOR
+INCORR
+INCORRE
+INCORREC
+INCORRECT
+INCORRECT 
+INCORRECT P
+INCORRECT PA
+INCORRECT PAS
+INCORRECT PASS
+INCORRECT PASSW
+INCORRECT PASSWO
+INCORRECT PASSWOR
+eddington
+TTER
+ACK
+K.L
+<size=3>SUCCESSFUL</size> TRIGGERS: 1
+Experiment Successful
++10
+001
+003
+004
+006
+007
+008
+011
+014
+015
+016
+018
+019
+020
+022
+023
+024
+<size=7>n/a</size>
+025
+026
+027
+028
+029
+030
+032
+033
+034
+035
+037
+038
+039
+040
+041
+042
+043
+044
+1111111111111
+<nobr>Cozy Cottage 
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+8888888888888888888888888888888
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+____
+001
+003
+004
+005
+006
+007
+008
+009
+010
+011
+012
+<size=7>n/a</size>
+013
+014
+015
+016
+017
+018
+019
+020
+021
+022
+023
+024
+1111111111111
+<nobr>Abandoned Project 
+Abandoned Project
+888888888888
+ELECT    LUEPRINT    ILE
+8888
+888888888888888888888888
+25h 35m
+S       B           F
+0h 2m
+0h 41m
+PROFILE LOADED
+025
+026
+027
+028
+029
+030
+032
+033
+034
+035
+037
+038
+039
+040
+041
+042
+043
+044
+||||||
+0.0
+|||||||
+___________________________
+1.0
+0.00
+1.00
+0.70
+0.67
+MOTION ASSIST
+REMAPPING
+|
+|
+|
+|
+|
+|
+|
+|
+|
+_________________
+|||||
+||||
+2.0
+vJoy - Virtual Joystick
+OrayVHID
+default cursor seen during UI navigation like control panels and menus while stationary 
+WHITE DOT
+SUBTLE CURSOR
+THICKER CURSOR
+ACTIVE CURSOR
+CURSOR SCALE
+WHITE CURSOR
+_________________________________
+INVERT STROLL
+Look sensitivity
+SMOOTH LOOK
+STAIRS SKIP
+Field of view
+12.0
+0.7
+0.5
+1.3
+8.0
+_________________________
++0.0
++12.0
++8.0
+120
+5120×2880
+2560×1440
+2048×1152
+1920×1080
+800×600
+640×480
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+Day 4
+Selectssssssssssssss
+Selectssssssssss
+
+
+
+GAME SETTINGS
+
+
+
+
+SAVE & QUIT
+
+
+ROOM DIRECTORY
+
+
+
+
+HOUSE HISTORY
+
+
+CALL IT A DAY
+
+____
+001
+003
+004
+006
+007
+008
+011
+025
+026
+027
+028
+029
+030
+032
+033
+034
+035
+014
+015
+016
+018
+019
+020
+022
+023
+024
+037
+038
+039
+040
+041
+042
+043
+044
+Antechamber
+Blueprint
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+Day 4
+
+
+
+GAME SETTINGS
+
+
+
+
+SAVE & QUIT
+
+
+ROOM DIRECTORY
+
+
+
+
+HOUSE HISTORY
+
+
+CALL IT A DAY
+
+____
+001
+003
+004
+006
+007
+008
+011
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+Day 4
+   1
+Selectssssssssssssss
+Selectssssssssss
+.
+.
+.
+NO TOOLS OR ITEMS MAY BE BROUGHT ONTO THE ESTATE  FROM THE OUTSIDE.
+
+TOOLS  & ITEMS FOUND ON THE ESTATE MAY NOT BE TAKEN OFF THE ESTATE.
+
+YOU MAY NOT STAY <u>OVERNIGHT</u>.
+Blueprint
+VOR
+GYMNASIUM
+GARAGE
+<size=80%>_</size>
+ALL ITEMS UP TO
+COMMISSARY
+GEM (1)
+KEY (1)
+eddington
+IND   UP
+KITCHEN
+Wood-fired Pizza
++ 3
+Stuffed Wild Quail
++ 15
++ 10
+-Mrs. Babbage
+ETECTOR
+A FUNCTIONING
+ETAL
+HOVEL
+AN OLD WEATHERED
+THE
+West Gate
+Inventory
+the  Stargazer's  Companion  to
+      s
+<size=8>s
+<size=11>               s
+1  1
+
+1 1
+
+A NAVIGATIONAL
+OMP
+Spare Room
+LASS
+Inspect documents
+of the estate  
+more closely
+GNIFYING
+A WOOD AND BRASS
+bridge
+TTE,
+COAT CHECK
+CHECK ITEM
+009
+008
+RETRIEVE ITEM
+101
+u11111111
+2
+2
+2
+2
+2
+2
+2
+2
+2
+BACK
+
+TO CHECK
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+105
+HAS BEEN CHECKED
+LEEP
+ASK
+UNNING
+HOES
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+8888888888888888888888888888888
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+____
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+888888888888
+ELECT    LUEPRINT    ILE
+8888
+888888888888888888888888
+8888888888888888888888888888888
+25h 35m
+S       B           F
+0h 50m
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+1.0
+___________________________
+0.0
+|||||||
+||||||
+0.7
+|
+|
+|
+|
+|
+|
+|
+|
+|
+_________________________
+0.5
+2.0
+1.3
++0.0
++12.0
++8.0
+120
+2560×1440
+2048×1152
+1920×1080
+800×600
+640×480
+REMAPPING
+MOTION ASSIST
+||||
+|||||
+_________________
+vJoy - Virtual Joystick
+OrayVHID
+SUBTLE CURSOR
+THICKER CURSOR
+ACTIVE CURSOR
+CURSOR SCALE
+WHITE CURSOR
+default cursor seen during UI navigation like control panels and menus while stationary 
+WHITE DOT
+INVERT STROLL
+_________________________________
+STAIRS SKIP
+Field of view
+Look sensitivity
+SMOOTH LOOK
+12.0
+8.0
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+Selectssssssssssssss
+Selectssssssssss
+.
+.
+.
+   1
+LUEPRINT
+OOT
+UCKY
+ABBIT'S
+eddington
+VOR
+ICE
+IND   UP
+  =
+
+
+
+
+=
+Wel
+pre
+___
+SEC
+View
+View E
+View Es
+View Est
+View Esta
+View Estat
+View Estate I
+View Estate Inv
+View Estate Inve
+View Estate Inven
+View Estate Invent
+View Estate Invento
+0 TRUNK\u00A0
+........
+EST
+The
+ESTA
+The 
+ESTAT
+ESTATE
+The fo
+ESTATE 
+The fol
+ESTATE I
+The foll
+ESTATE IN
+The follo
+ESTATE INV
+The follow
+ESTATE INVE
+The followi
+ESTATE INVEN
+The followin
+ESTATE INVENT
+The following
+ESTATE INVENTO
+The following 
+ESTATE INVENTOR
+The following i
+The following is
+The following is 
+The following is a
+The following is a 
+The following is a d
+The following is a det
+The following is a deta
+The following is a detai
+The following is a detail
+The following is a detaile
+The following is a detailed
+The following is a detailed 
+The following is a detailed l
+The following is a detailed li
+The following is a detailed lis
+The following is a detailed list
+The following is a detailed list 
+The following is a detailed list o
+The following is a detailed list of
+The following is a detailed list of 
+The following is a detailed list of i
+The following is a detailed list of it
+The following is a detailed list of ite
+The following is a detailed list of item
+The following is a detailed list of items
+The following is a detailed list of items 
+The following is a detailed list of items <i>c</i>
+The following is a detailed list of items <i>cu</i>
+The following is a detailed list of items <i>cur</i>
+The following is a detailed list of items <i>curr</i>
+The following is a detailed list of items <i>curre</i>
+The following is a detailed list of items <i>curren</i>
+The following is a detailed list of items <i>current</i>
+The following is a detailed list of items <i>currentl</i>
+The following is a detailed list of items <i>currently</i>
+The following is a detailed list of items <i>currently</i> 
+The following is a detailed list of items <i>currently</i> 
+
+The following is a detailed list of items <i>currently</i> 
+i
+The following is a detailed list of items <i>currently</i> 
+in
+The following is a detailed list of items <i>currently</i> 
+in 
+The following is a detailed list of items <i>currently</i> 
+in t
+mai
+main
+The following is a detailed list of items <i>currently</i> 
+in th
+The following is a detailed list of items <i>currently</i> 
+in the
+main 
+The following is a detailed list of items <i>currently</i> 
+in the 
+main m
+main me
+The following is a detailed list of items <i>currently</i> 
+in the h
+The following is a detailed list of items <i>currently</i> 
+in the ho
+main men
+The following is a detailed list of items <i>currently</i> 
+in the hou
+main menu
+main menu
+
+The following is a detailed list of items <i>currently</i> 
+in the hous
+The following is a detailed list of items <i>currently</i> 
+in the house
+main menu
+ex
+The following is a detailed list of items <i>currently</i> 
+in the house 
+The following is a detailed list of items <i>currently</i> 
+in the house t
+The following is a detailed list of items <i>currently</i> 
+in the house th
+The following is a detailed list of items <i>currently</i> 
+in the house tha
+The following is a detailed list of items <i>currently</i> 
+in the house that
+The following is a detailed list of items <i>currently</i> 
+in the house that 
+The following is a detailed list of items <i>currently</i> 
+in the house that h
+The following is a detailed list of items <i>currently</i> 
+in the house that ha
+The following is a detailed list of items <i>currently</i> 
+in the house that hav
+The following is a detailed list of items <i>currently</i> 
+in the house that have
+The following is a detailed list of items <i>currently</i> 
+in the house that have 
+The following is a detailed list of items <i>currently</i> 
+in the house that have y
+The following is a detailed list of items <i>currently</i> 
+in the house that have ye
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet t
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to b
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be c
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be co
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be col
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be coll
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be colle
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collec
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collect
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collecte
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected.
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. T
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. Th
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. Thi
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This l
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This li
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This lis
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+w
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+wil
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will b
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be u
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be up
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be upd
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be upda
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updat
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be update
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated a
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as n
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as ne
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new r
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new ro
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new roo
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new room
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms a
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms ar
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are 
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are a
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are ad
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are add
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are adde
+The following is a detailed list of items <i>currently</i> 
+in the house that have yet to be collected. This list
+will be updated as new rooms are added
+Vie
+View 
+View Estate In
+View Estate Inventor
+...
+KEYC
+KEYCA
+KEYCAR
+KEYCARD S
+KEYCARD SYS
+KEYCARD SYST
+KEYCARD SYSTE
+Keyc
+Keyca
+Keycar
+Keycard S
+Keycard Sy
+Keycard Sys
+Keycard Syst
+Keycard Syste
+Keycard System S
+Keycard System Se
+Keycard System Set
+Keycard System Sett
+Keycard System Setti
+Keycard System Settin
+OPER
+OPERA
+OPERAT
+OPERATI
+OPERATIO
+OPERATIONA
+.....
+111111111111111111111
+
+
+
+
+
+
+
+
+
+111111111111111111111
+
+2                                                                      2
+2                                                                      2
+2                                                                      2
+Con
+Thi
+This m
+This mo
+This mod
+This mode
+KEYCARD SY
+This mode 
+This mode d
+This mode de
+This mode det
+This mode dete
+This mode deter
+KEYCARD SYSTEM S
+This mode determ
+KEYCARD SYSTEM SE
+This mode determi
+KEYCARD SYSTEM SET
+This mode determin
+KEYCARD SYSTEM SETT
+This mode determine
+KEYCARD SYSTEM SETTI
+This mode determines
+KEYCARD SYSTEM SETTIN
+This mode determines 
+KEYCARD SYSTEM SETTING
+This mode determines t
+This mode determines th
+This mode determines the
+This mode determines the 
+This mode determines the d
+This mode determines the de
+This mode determines the def
+This mode determines the defa
+This mode determines the defau
+This mode determines the defaul
+This mode determines the default
+This mode determines the default
+
+This mode determines the default
+s
+This mode determines the default
+se
+This mode determines the default
+set
+This mode determines the default
+sett
+This mode determines the default
+setti
+This mode determines the default
+settin
+This mode determines the default
+setting
+This mode determines the default
+setting 
+This mode determines the default
+setting t
+This mode determines the default
+setting th
+This mode determines the default
+setting the
+This mode determines the default
+setting the 
+This mode determines the default
+setting the S
+This mode determines the default
+setting the Se
+This mode determines the default
+setting the Sec
+This mode determines the default
+setting the Secu
+This mode determines the default
+setting the Securi
+This mode determines the default
+setting the Securit
+This mode determines the default
+setting the Security
+This mode determines the default
+setting the Security 
+This mode determines the default
+setting the Security D
+This mode determines the default
+setting the Security Do
+This mode determines the default
+setting the Security Doo
+This mode determines the default
+setting the Security Door
+This mode determines the default
+setting the Security Doors
+This mode determines the default
+setting the Security Doors 
+This mode determines the default
+setting the Security Doors w
+This mode determines the default
+setting the Security Doors wi
+This mode determines the default
+setting the Security Doors wil
+This mode determines the default
+setting the Security Doors will
+This mode determines the default
+setting the Security Doors will 
+This mode determines the default
+setting the Security Doors will b
+This mode determines the default
+setting the Security Doors will be
+This mode determines the default
+setting the Security Doors will be
+
+This mode determines the default
+setting the Security Doors will be
+s
+This mode determines the default
+setting the Security Doors will be
+se
+This mode determines the default
+setting the Security Doors will be
+set
+This mode determines the default
+setting the Security Doors will be
+set 
+This mode determines the default
+setting the Security Doors will be
+set t
+This mode determines the default
+setting the Security Doors will be
+set to
+This mode determines the default
+setting the Security Doors will be
+set to 
+This mode determines the default
+setting the Security Doors will be
+set to i
+This mode determines the default
+setting the Security Doors will be
+set to if
+This mode determines the default
+setting the Security Doors will be
+set to if 
+This mode determines the default
+setting the Security Doors will be
+set to if p
+This mode determines the default
+setting the Security Doors will be
+set to if po
+This mode determines the default
+setting the Security Doors will be
+set to if pow
+This mode determines the default
+setting the Security Doors will be
+set to if powe
+This mode determines the default
+setting the Security Doors will be
+set to if power
+This mode determines the default
+setting the Security Doors will be
+set to if power 
+This mode determines the default
+setting the Security Doors will be
+set to if power i
+This mode determines the default
+setting the Security Doors will be
+set to if power is
+This mode determines the default
+setting the Security Doors will be
+set to if power is 
+This mode determines the default
+setting the Security Doors will be
+set to if power is l
+This mode determines the default
+setting the Security Doors will be
+set to if power is lo
+This mode determines the default
+setting the Security Doors will be
+set to if power is los
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost,
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (d
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (dur
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (duri
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (durin
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+b
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+bl
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+bla
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+blac
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-o
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out f
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out fo
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for e
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for ex
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for exa
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for exam
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for examp
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for exampl
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+A
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a g
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a ge
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a gen
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a gene
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a gener
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a genera
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general s
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general sa
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general saf
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safe
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safet
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety r
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety ru
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rul
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule,
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, O
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OF
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFF
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFL
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLI
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLIN
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE M
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MO
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MOD
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE s
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE sh
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE sho
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE shou
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE shoul
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should b
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be s
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be se
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set t
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to U
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UN
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNL
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLO
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOC
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCK
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKE
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED i
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if a
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if an
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any s
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any st
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any sta
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staf
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff a
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff ar
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are w
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are wo
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are wor
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are work
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are worki
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are workin
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working o
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on t
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on th
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the 
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the e
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the es
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the est
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the esta
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the estat
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-out for example.)
+
+As a general safety rule, OFFLINE MODE should be set to UNLOCKED if any staff are working on the estate
+This mode determines the default
+setting the Secur
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (du
+This mode determines the default
+setting the Security Doors will be
+set to if power is lost, (during a
+black-ou
+Keycard System Setting
+OPE
+RF123RF12344
+TER
+K.L
++10
+                buried
+______________
+-2
+
+OCK
+KIT
+ICK
+1111111111111
+_______________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________
+8888888888888888888888888888888
+88888888888888888888888888888888888888888
+88888888888888888888888888888
+M       S
+ODE    ELECTION
+2
+2
+2
+11111111
+ II                                X
+
+VI                              IIIV
+I                  IX
+
+
+V                IIV
+                                               IIX
+
+                            III                                     XI
+
+                                               IV
+LUEPRINT
+Selectssssssssssssss
+eddington
+OIN
+URSE
+IND   UP
+      s
+<size=8>s
+<size=11>               s
+bridge
+TTE,
+Q111111
+2
+2
+2
+2
+2
++20
+HAVE DINNER

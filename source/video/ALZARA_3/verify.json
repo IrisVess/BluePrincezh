@@ -1,0 +1,355 @@
+{
+  "video_name": "ALZARA 3",
+  "orig_path": "E:\\!!!!!\\_工作文件\\ExportedProject\\Assets\\VideoClip\\ALZARA 3.m4v",
+  "out_path": "E:\\!!!!!\\_工作文件\\video_work\\v6\\ALZARA_3\\ALZARA_3_zh.m4v",
+  "orig_bytes": 61278651,
+  "out_bytes": 57967957,
+  "size_ok": true,
+  "final_crf": 16,
+  "font_path": "E:\\!!!!!\\_工作文件\\video_work\\v6\\fonts\\NotoSerifCJKsc-Medium.otf",
+  "font_missing_chars": [],
+  "measured_en": {
+    "cap_height_px": 24.0,
+    "vertical_center_y_median": 986.0,
+    "core_rgb_median_gt150": [
+      194,
+      192,
+      195
+    ],
+    "core_rgb_p75_gt150": [
+      206,
+      204,
+      206
+    ],
+    "core_rgb_p90_gt150": [
+      208,
+      207,
+      209
+    ],
+    "max_line_width_px": 625,
+    "non_subtitle_band_gt12_frames": []
+  },
+  "rendered_zh": {
+    "font_size": 29,
+    "visual_height_px_median": 28.0,
+    "height_ratio_to_en_cap": 1.167,
+    "color_rgb": [
+      206,
+      204,
+      206
+    ],
+    "vertical_center_y": 986,
+    "erase_y_range": [
+      948,
+      1045
+    ],
+    "max_line_width_px": 580.0,
+    "segment_count": 20
+  },
+  "ffprobe_orig": {
+    "source": "ffprobe",
+    "profile": "Constrained Baseline",
+    "level": 40,
+    "has_b_frames": 0,
+    "pix_fmt": "yuv420p",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_frames": 2544,
+    "duration": 106.005333,
+    "audio_codec": "aac",
+    "audio_profile": "LC"
+  },
+  "ffprobe_out": {
+    "source": "ffprobe",
+    "profile": "Constrained Baseline",
+    "level": 40,
+    "has_b_frames": 0,
+    "pix_fmt": "yuv420p",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_frames": 2544,
+    "duration": 106.005333,
+    "audio_codec": "aac",
+    "audio_profile": "LC"
+  },
+  "duration_diff_sec": 0.0,
+  "audio_md5_orig": "62289370b4acac238fead36d014fb3b4",
+  "audio_md5_out": "62289370b4acac238fead36d014fb3b4",
+  "audio_md5_match": true,
+  "psnr_y_lt_930": {
+    "min_db": 38.43,
+    "min_frame": 2347,
+    "mean_db": 52.468,
+    "pass_ge_38db": true
+  },
+  "subtitle_timing": {
+    "max_abs_frame_delta": 0,
+    "pass_le_1_frame": true,
+    "max_gap_luminance": 1,
+    "max_gap_frame": 242,
+    "per_segment": [
+      {
+        "id": 1,
+        "orig": [
+          30,
+          102
+        ],
+        "out": [
+          30,
+          102
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 2,
+        "orig": [
+          128,
+          241
+        ],
+        "out": [
+          128,
+          241
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 3,
+        "orig": [
+          263,
+          298
+        ],
+        "out": [
+          263,
+          298
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 4,
+        "orig": [
+          315,
+          409
+        ],
+        "out": [
+          315,
+          409
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 5,
+        "orig": [
+          443,
+          520
+        ],
+        "out": [
+          443,
+          520
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 6,
+        "orig": [
+          538,
+          587
+        ],
+        "out": [
+          538,
+          587
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 7,
+        "orig": [
+          676,
+          704
+        ],
+        "out": [
+          676,
+          704
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 8,
+        "orig": [
+          726,
+          773
+        ],
+        "out": [
+          726,
+          773
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 9,
+        "orig": [
+          842,
+          947
+        ],
+        "out": [
+          842,
+          947
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 10,
+        "orig": [
+          1035,
+          1157
+        ],
+        "out": [
+          1035,
+          1157
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 11,
+        "orig": [
+          1204,
+          1305
+        ],
+        "out": [
+          1204,
+          1305
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 12,
+        "orig": [
+          1367,
+          1447
+        ],
+        "out": [
+          1367,
+          1447
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 13,
+        "orig": [
+          1564,
+          1691
+        ],
+        "out": [
+          1564,
+          1691
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 14,
+        "orig": [
+          1766,
+          1851
+        ],
+        "out": [
+          1766,
+          1851
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 15,
+        "orig": [
+          1888,
+          1918
+        ],
+        "out": [
+          1888,
+          1918
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 16,
+        "orig": [
+          1936,
+          1960
+        ],
+        "out": [
+          1936,
+          1960
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 17,
+        "orig": [
+          2081,
+          2165
+        ],
+        "out": [
+          2081,
+          2165
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 18,
+        "orig": [
+          2214,
+          2274
+        ],
+        "out": [
+          2214,
+          2274
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 19,
+        "orig": [
+          2316,
+          2397
+        ],
+        "out": [
+          2316,
+          2397
+        ],
+        "d_start": 0,
+        "d_end": 0
+      },
+      {
+        "id": 20,
+        "orig": [
+          2412,
+          2498
+        ],
+        "out": [
+          2412,
+          2498
+        ],
+        "d_start": 0,
+        "d_end": 0
+      }
+    ]
+  }
+}

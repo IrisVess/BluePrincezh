@@ -1,0 +1,1937 @@
+[
+[
+"You Found Upgrade Disk",
+"UPGRADE DISK",
+"升级磁盘",
+9.62,
+2.59,
+35.2,
+"<voffset=2.59><size=102%><space=35.21>升级磁盘</size></voffset>"
+],
+[
+"You Dug Up pebbles",
+"PEBBLES",
+"鹅卵石",
+6.33,
+9.25,
+47.2,
+"<voffset=9.25><size=70%><space=47.24>鹅卵石</size></voffset>"
+],
+[
+"You Found Royal Scepter",
+"ROYAL SCEPTER ROYAL SCEPTER",
+"皇家权杖",
+8.02,
+4.05,
+47.7,
+"<voffset=4.05><size=80%><space=47.72>皇家权杖</size></voffset>"
+],
+[
+"You Found Royal Scepter",
+"ROYAL SCEPTER",
+"皇家权杖",
+8.02,
+4.05,
+47.7,
+"<voffset=4.05><size=80%><space=47.72>皇家权杖</size></voffset>"
+],
+[
+"You Dug Up 2 Ivory Dice",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"BLUEPRINT",
+"蓝图",
+7.73,
+7.92,
+36.1,
+"<voffset=7.92><size=70%><space=36.07>蓝图</size></voffset>"
+],
+[
+"You Found Text",
+"KEYCARD",
+"门禁卡",
+7.63,
+7.91,
+37.5,
+"<voffset=7.91><size=69%><space=37.53>门禁卡</size></voffset>"
+],
+[
+"You Found Text",
+"MAGNIFYING GLASS",
+"放大镜",
+8.74,
+6.99,
+75.6,
+"<voffset=6.99><size=79%><space=75.57>放大镜</size></voffset>"
+],
+[
+"You Found Text",
+"MAGNIFYING GLASS",
+"放大镜",
+8.74,
+6.99,
+75.6,
+"<voffset=6.99><size=79%><space=75.57>放大镜</size></voffset>"
+],
+[
+"You Found Text",
+"SHOVEL",
+"铲子",
+9.8,
+5.95,
+39.0,
+"<voffset=5.95><size=70%><space=39.02>铲子</size></voffset>"
+],
+[
+"You Found Text",
+"SHOVEL",
+"铲子",
+9.8,
+5.95,
+39.1,
+"<voffset=5.95><size=70%><space=39.14>铲子</size></voffset>"
+],
+[
+"You Found Text",
+"COMPASS",
+"罗盘",
+7.76,
+7.9,
+58.5,
+"<voffset=7.90><size=71%><space=58.54>罗盘</size></voffset>"
+],
+[
+"You Found Text",
+"COMPASS",
+"罗盘",
+7.75,
+7.92,
+58.4,
+"<voffset=7.92><size=70%><space=58.40>罗盘</size></voffset>"
+],
+[
+"You Found Text",
+"BROKEN LEVER",
+"断裂的拉杆",
+8.82,
+5.33,
+32.4,
+"<voffset=5.33><size=80%><space=32.43>断裂的拉杆</size></voffset>"
+],
+[
+"You Found Text",
+"BATTERY PACK",
+"电池组",
+8.82,
+5.78,
+69.0,
+"<voffset=5.78><size=80%><space=69.02>电池组</size></voffset>"
+],
+[
+"You Found Text",
+"COIN PURSE",
+"零钱包",
+8.82,
+2.78,
+54.9,
+"<voffset=2.78><size=80%><space=54.93>零钱包</size></voffset>"
+],
+[
+"You Found Text",
+"COUPON BOOK",
+"优惠券册",
+8.82,
+2.47,
+35.3,
+"<voffset=2.47><size=80%><space=35.27>优惠券册</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.15,
+46.6,
+"<voffset=2.15><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"LOCK PICK",
+"撬锁器",
+9.48,
+2.45,
+51.7,
+"<voffset=2.45><size=86%><space=51.70>撬锁器</size></voffset>"
+],
+[
+"You Found Text",
+"LUCKY RABBIT'S FOOT",
+"幸运兔脚",
+9.48,
+-1.55,
+39.5,
+"<voffset=-1.55><size=95%><space=39.55>幸运兔脚</size></voffset>"
+],
+[
+"You Found Text",
+"LUNCH BOX",
+"午餐盒",
+8.82,
+2.82,
+44.6,
+"<voffset=2.82><size=80%><space=44.59>午餐盒</size></voffset>"
+],
+[
+"You Found Text",
+"METAL DETECTOR",
+"金属探测器",
+8.82,
+3.61,
+35.2,
+"<voffset=3.61><size=80%><space=35.19>金属探测器</size></voffset>"
+],
+[
+"You Found Text",
+"METAL DETECTOR",
+"金属探测器",
+8.82,
+3.42,
+35.0,
+"<voffset=3.42><size=80%><space=35.02>金属探测器</size></voffset>"
+],
+[
+"You Found Text",
+"RUNNING SHOES",
+"跑鞋",
+8.82,
+2.75,
+41.3,
+"<voffset=2.75><size=80%><space=41.30>跑鞋</size></voffset>"
+],
+[
+"You Found Text",
+"RUNNING SHOES",
+"跑鞋",
+8.82,
+2.67,
+41.2,
+"<voffset=2.67><size=80%><space=41.21>跑鞋</size></voffset>"
+],
+[
+"You Found Text",
+"SALT SHAKER",
+"盐瓶",
+8.82,
+2.69,
+52.5,
+"<voffset=2.69><size=80%><space=52.50>盐瓶</size></voffset>"
+],
+[
+"You Found Text",
+"SALT SHAKER",
+"盐瓶",
+8.82,
+2.79,
+52.6,
+"<voffset=2.79><size=80%><space=52.64>盐瓶</size></voffset>"
+],
+[
+"You Found Text",
+"SLEDGE HAMMER",
+"大锤",
+8.82,
+3.38,
+53.2,
+"<voffset=3.38><size=80%><space=53.23>大锤</size></voffset>"
+],
+[
+"You Found Text",
+"SLEDGE HAMMER",
+"大锤",
+8.82,
+3.33,
+53.0,
+"<voffset=3.33><size=80%><space=53.05>大锤</size></voffset>"
+],
+[
+"You Found Text",
+"SLEEP MASK",
+"眼罩",
+8.82,
+3.31,
+54.0,
+"<voffset=3.31><size=80%><space=54.03>眼罩</size></voffset>"
+],
+[
+"You Found Text",
+"SLEEP MASK",
+"眼罩",
+8.82,
+3.31,
+54.0,
+"<voffset=3.31><size=80%><space=54.03>眼罩</size></voffset>"
+],
+[
+"You Found Text",
+"BASEMENT KEY",
+"地下室钥匙",
+8.82,
+3.01,
+30.4,
+"<voffset=3.01><size=98%><space=30.43>地下室钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+2.97,
+47.0,
+"<voffset=2.97><size=98%><space=46.99>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DIARY KEY",
+"日记钥匙",
+8.82,
+2.79,
+39.6,
+"<voffset=2.79><size=80%><space=39.58>日记钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"棱镜钥匙",
+8.82,
+2.56,
+41.5,
+"<voffset=2.56><size=80%><space=41.49>棱镜钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"KEY SECRET GARDEN",
+"秘密花园钥匙",
+8.82,
+-0.61,
+49.1,
+"<voffset=-0.61><size=98%><space=49.13>秘密花园钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"UPGRADE DISK",
+"升级磁盘",
+9.62,
+2.5,
+35.3,
+"<voffset=2.50><size=102%><space=35.26>升级磁盘</size></voffset>"
+],
+[
+"You Found Text",
+"SILVER KEY",
+"银钥匙",
+8.82,
+2.65,
+42.8,
+"<voffset=2.65><size=80%><space=42.83>银钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"CAR KEYS",
+"车钥匙",
+8.82,
+3.32,
+54.2,
+"<voffset=3.32><size=80%><space=54.17>车钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"KEY 8",
+"8 号|钥匙",
+9.8,
+7.13,
+49.3,
+"<voffset=7.13><size=89%><space=49.26>8 号<line-height=13.68>\n<space=53.99>钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"A SANCTUM K EY",
+"圣所钥匙",
+9.8,
+3.08,
+34.5,
+"<voffset=3.08><size=109%><space=34.51>圣所钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.03,
+47.1,
+"<voffset=3.03><size=98%><space=47.05>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.08,
+46.9,
+"<voffset=3.08><size=98%><space=46.89>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.13,
+46.9,
+"<voffset=3.13><size=98%><space=46.87>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.04,
+47.0,
+"<voffset=3.04><size=98%><space=46.96>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"WIND   UP- KEY",
+"发条钥匙",
+8.82,
+-0.12,
+33.2,
+"<voffset=-0.12><size=80%><space=33.17>发条钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"TREASURE MAP",
+"藏宝图",
+8.82,
+3.24,
+38.9,
+"<voffset=3.24><size=98%><space=38.88>藏宝图</size></voffset>"
+],
+[
+"You Found Text",
+"STOPWATCH",
+"秒表",
+7.73,
+7.92,
+35.2,
+"<voffset=7.92><size=70%><space=35.23>秒表</size></voffset>"
+],
+[
+"You Found Text",
+"REPELLENT",
+"驱虫剂",
+7.54,
+7.9,
+34.7,
+"<voffset=7.90><size=69%><space=34.70>驱虫剂</size></voffset>"
+],
+[
+"You Found Text",
+"TELESCOPE",
+"望远镜",
+7.73,
+7.92,
+35.9,
+"<voffset=7.92><size=70%><space=35.90>望远镜</size></voffset>"
+],
+[
+"You Found Text",
+"WATERING CAN",
+"洒水壶",
+9.8,
+1.53,
+32.0,
+"<voffset=1.53><size=89%><space=32.04>洒水壶</size></voffset>"
+],
+[
+"You Found Text",
+"GEAR WRENCH",
+"齿轮扳手",
+7.73,
+7.92,
+64.2,
+"<voffset=7.92><size=70%><space=64.22>齿轮扳手</size></voffset>"
+],
+[
+"You Found Text",
+"HALL PASS",
+"通行证",
+7.84,
+7.83,
+59.9,
+"<voffset=7.83><size=71%><space=59.94>通行证</size></voffset>"
+],
+[
+"You Found Text",
+"COFFERS MT. HOLLY",
+"霍利山金库",
+7.22,
+5.16,
+41.2,
+"<voffset=5.16><size=80%><space=41.22>霍利山金库</size></voffset>"
+],
+[
+"You Found Text",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"You Found Text",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"You Found Text",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"You Found Text",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"You Found Text",
+"CURSED EFFIGY YOU FOOLISHLY PICKED UP <COLOR=#FF0000>CURSE MODE</COLOR> IS NOW UNLOCKED.\\N<SIZE=1.5>(ALSO, YOU ARE CURSED!) YOU CAN NOW SELECT <COLOR=#FF0000><B>CURSE MODE</B></COLOR> WHEN\\NSTARTING A NEW GAME FILE.",
+"诅咒人偶",
+8.82,
+2.68,
+39.5,
+"<voffset=2.68><size=80%><space=39.51>诅咒人偶</size></voffset>"
+],
+[
+"You Found Text",
+"FILE CABINET KEY",
+"文件柜钥匙",
+7.22,
+0.9,
+47.0,
+"<voffset=0.90><size=80%><space=47.04>文件柜钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"FILE CABINET KEY",
+"文件柜钥匙",
+7.22,
+0.9,
+47.0,
+"<voffset=0.90><size=80%><space=47.04>文件柜钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"PAPER CROWN",
+"纸王冠",
+8.02,
+4.1,
+51.5,
+"<voffset=4.10><size=80%><space=51.51>纸王冠</size></voffset>"
+],
+[
+"You Found Text",
+"ALLOWANCE TOKEN",
+"零用钱代币",
+9.8,
+0.09,
+19.8,
+"<voffset=0.09><size=89%><space=19.78>零用钱代币</size></voffset>"
+],
+[
+"You Found Text",
+"POWERED ELECTROMAGNET",
+"通电电磁铁",
+8.82,
+3.66,
+29.5,
+"<voffset=3.66><size=80%><space=29.52>通电电磁铁</size></voffset>"
+],
+[
+"You Found Text",
+"DOWSING ROD",
+"探测杖",
+9.8,
+1.78,
+33.0,
+"<voffset=1.78><size=89%><space=33.01>探测杖</size></voffset>"
+],
+[
+"You Found Text",
+"POWER HAMMER",
+"动力锤",
+9.8,
+0.74,
+44.7,
+"<voffset=0.74><size=75%><space=44.70>动力锤</size></voffset>"
+],
+[
+"You Found Text",
+"JACK HAMMER",
+"风钻",
+9.8,
+-0.05,
+58.0,
+"<voffset=-0.05><size=61%><space=57.96>风钻</size></voffset>"
+],
+[
+"You Found Text",
+"BURNING GLASS",
+"取火镜",
+9.8,
+1.74,
+36.6,
+"<voffset=1.74><size=98%><space=36.56>取火镜</size></voffset>"
+],
+[
+"You Found Text",
+"LUCKY PURSE",
+"幸运钱包",
+8.9,
+2.53,
+46.9,
+"<voffset=2.53><size=89%><space=46.95>幸运钱包</size></voffset>"
+],
+[
+"You Found Text",
+"DETECTOR SHOVEL",
+"探测铲",
+8.9,
+2.71,
+35.0,
+"<voffset=2.71><size=89%><space=35.00>探测铲</size></voffset>"
+],
+[
+"You Found Text",
+"PICK SOUND AMPLIFIER",
+"撬锁扩音器",
+8.9,
+2.2,
+59.0,
+"<voffset=2.20><size=89%><space=58.96>撬锁扩音器</size></voffset>"
+],
+[
+"You Found Text",
+"EMERALD BRACELET",
+"翡翠手镯",
+8.82,
+6.55,
+32.4,
+"<voffset=6.55><size=80%><space=32.40>翡翠手镯</size></voffset>"
+],
+[
+"You Found Text",
+"MOON PENDANT",
+"月亮吊坠",
+9.62,
+2.08,
+42.3,
+"<voffset=2.08><size=87%><space=42.26>月亮吊坠</size></voffset>"
+],
+[
+"You Found Text",
+"CHRONOGRAPH",
+"计时表",
+6.0,
+9.77,
+35.1,
+"<voffset=9.77><size=75%><space=35.08>计时表</size></voffset>"
+],
+[
+"You Found Text",
+"DRAFTING COMPASS",
+"绘图圆规",
+8.82,
+2.89,
+30.9,
+"<voffset=2.89><size=80%><space=30.89>绘图圆规</size></voffset>"
+],
+[
+"You Found Text",
+"MASTER KEY",
+"万能钥匙",
+8.82,
+2.61,
+40.2,
+"<voffset=2.61><size=98%><space=40.17>万能钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"SILVER SPOON",
+"银汤匙",
+8.82,
+3.05,
+42.9,
+"<voffset=3.05><size=80%><space=42.88>银汤匙</size></voffset>"
+],
+[
+"You Found Text",
+"LOCK PICK",
+"撬锁器",
+9.48,
+2.1,
+54.0,
+"<voffset=2.10><size=86%><space=54.05>撬锁器</size></voffset>"
+],
+[
+"You Found Text",
+"PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"棱镜钥匙",
+8.82,
+2.55,
+41.5,
+"<voffset=2.55><size=80%><space=41.49>棱镜钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"KEY SECRET GARDEN",
+"秘密花园钥匙",
+8.82,
+-1.13,
+49.7,
+"<voffset=-1.13><size=98%><space=49.66>秘密花园钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"SILVER KEY",
+"银钥匙",
+8.82,
+2.09,
+42.8,
+"<voffset=2.09><size=80%><space=42.84>银钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"A SANCTUM KEY",
+"圣所钥匙",
+9.62,
+5.04,
+35.0,
+"<voffset=5.04><size=107%><space=35.04>圣所钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"BROKEN LEVER",
+"断裂的拉杆",
+8.82,
+5.33,
+32.4,
+"<voffset=5.33><size=80%><space=32.43>断裂的拉杆</size></voffset>"
+],
+[
+"You Found Text",
+"TURNIP",
+"芜菁",
+7.73,
+7.92,
+46.2,
+"<voffset=7.92><size=70%><space=46.21>芜菁</size></voffset>"
+],
+[
+"You Found Text",
+"GEM",
+"宝石",
+7.65,
+7.91,
+53.8,
+"<voffset=7.91><size=70%><space=53.82>宝石</size></voffset>"
+],
+[
+"You Found Text",
+"GEMS",
+"宝石",
+7.73,
+7.92,
+51.2,
+"<voffset=7.92><size=70%><space=51.24>宝石</size></voffset>"
+],
+[
+"You Found Text",
+"GEMS",
+"宝石",
+7.73,
+7.92,
+51.2,
+"<voffset=7.92><size=70%><space=51.24>宝石</size></voffset>"
+],
+[
+"You Found Text",
+"COIN",
+"硬币",
+7.73,
+7.92,
+52.5,
+"<voffset=7.92><size=70%><space=52.55>硬币</size></voffset>"
+],
+[
+"You Found Text",
+"COINS",
+"硬币",
+7.73,
+7.92,
+50.2,
+"<voffset=7.92><size=70%><space=50.18>硬币</size></voffset>"
+],
+[
+"You Found Text",
+"KEY",
+"钥匙",
+7.73,
+7.92,
+54.7,
+"<voffset=7.92><size=70%><space=54.73>钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"KEYS",
+"钥匙",
+7.73,
+7.92,
+52.2,
+"<voffset=7.92><size=70%><space=52.22>钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"KEYS",
+"钥匙",
+7.73,
+7.92,
+52.2,
+"<voffset=7.92><size=70%><space=52.22>钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"SILVER KEY",
+"银钥匙",
+8.82,
+2.6,
+42.8,
+"<voffset=2.60><size=80%><space=42.83>银钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.11,
+47.0,
+"<voffset=3.11><size=98%><space=46.97>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.09,
+47.0,
+"<voffset=3.09><size=98%><space=46.97>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+2.98,
+47.1,
+"<voffset=2.98><size=98%><space=47.15>保管箱钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"TREASURE MAP",
+"藏宝图",
+8.82,
+3.13,
+38.9,
+"<voffset=3.13><size=98%><space=38.92>藏宝图</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.15,
+46.6,
+"<voffset=2.15><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DIE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.61,
+46.6,
+"<voffset=4.61><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"KEY SECRET GARDEN",
+"秘密花园钥匙",
+8.82,
+-0.69,
+49.6,
+"<voffset=-0.69><size=98%><space=49.56>秘密花园钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"OLD SHOE",
+"旧鞋子",
+6.66,
+8.96,
+66.8,
+"<voffset=8.96><size=74%><space=66.84>旧鞋子</size></voffset>"
+],
+[
+"You Found Text",
+"OLD CAN TIN",
+"旧锡罐",
+7.61,
+5.17,
+61.4,
+"<voffset=5.17><size=104%><space=61.43>旧锡罐</size></voffset>"
+],
+[
+"You Found Text",
+"ROCK",
+"石头",
+6.33,
+9.25,
+55.9,
+"<voffset=9.25><size=70%><space=55.86>石头</size></voffset>"
+],
+[
+"You Found Text",
+"BRICK",
+"砖块",
+7.73,
+7.92,
+49.6,
+"<voffset=7.92><size=70%><space=49.59>砖块</size></voffset>"
+],
+[
+"You Found Text",
+"NAIL",
+"钉子",
+7.73,
+7.92,
+53.0,
+"<voffset=7.92><size=70%><space=53.02>钉子</size></voffset>"
+],
+[
+"You Found Text",
+"SCRAP PAPEROF",
+"碎纸片",
+8.82,
+5.91,
+45.0,
+"<voffset=5.91><size=80%><space=45.01>碎纸片</size></voffset>"
+],
+[
+"You Found Text",
+"FLOORPLAN",
+"平面图",
+6.0,
+9.77,
+42.8,
+"<voffset=9.77><size=75%><space=42.80>平面图</size></voffset>"
+],
+[
+"You Found Text",
+"MORNING STAR",
+"晨星",
+8.82,
+3.33,
+39.8,
+"<voffset=3.33><size=80%><space=39.78>晨星</size></voffset>"
+],
+[
+"You Found Text",
+"THE AXE",
+"斧头",
+8.97,
+-1.29,
+63.0,
+"<voffset=-1.29><size=112%><space=63.03>斧头</size></voffset>"
+],
+[
+"You Found Text",
+"TORCH",
+"火炬",
+7.73,
+7.92,
+47.5,
+"<voffset=7.92><size=70%><space=47.49>火炬</size></voffset>"
+],
+[
+"You Found Text",
+"KNIGHT’S SHIELD",
+"骑士盾牌",
+8.82,
+2.19,
+34.7,
+"<voffset=2.19><size=80%><space=34.72>骑士盾牌</size></voffset>"
+],
+[
+"You Found Text",
+"TELESCOPE",
+"望远镜",
+7.73,
+7.92,
+36.1,
+"<voffset=7.92><size=70%><space=36.11>望远镜</size></voffset>"
+],
+[
+"You Found Text",
+"KNIGHT’S SHIELD",
+"骑士盾牌",
+8.82,
+2.19,
+34.7,
+"<voffset=2.19><size=80%><space=34.72>骑士盾牌</size></voffset>"
+],
+[
+"You Found Text",
+"STOPWATCH",
+"秒表",
+7.73,
+7.92,
+35.2,
+"<voffset=7.92><size=70%><space=35.23>秒表</size></voffset>"
+],
+[
+"You Found Text",
+"WIND   UP- KEY",
+"发条钥匙",
+8.82,
+-0.12,
+33.2,
+"<voffset=-0.12><size=80%><space=33.17>发条钥匙</size></voffset>"
+],
+[
+"You Found Text",
+"ALLOWANCE TOKEN",
+"零用钱代币",
+9.8,
+0.08,
+19.6,
+"<voffset=0.08><size=89%><space=19.62>零用钱代币</size></voffset>"
+],
+[
+"You Found Text",
+"CROWNOF THE",
+"蓝图之冠",
+6.42,
+7.72,
+46.5,
+"<voffset=7.72><size=80%><space=46.46>蓝图之冠</size></voffset>"
+],
+[
+"You Found Text",
+"KEY ARIESOF",
+"艾瑞斯之钥",
+9.62,
+1.48,
+42.0,
+"<voffset=1.48><size=120%><space=42.04>艾瑞斯之钥</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.15,
+46.6,
+"<voffset=2.15><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"IVORY DIE",
+"象牙骰子",
+9.8,
+4.51,
+46.3,
+"<voffset=4.51><size=89%><space=46.29>象牙骰子</size></voffset>"
+],
+[
+"You Found Text",
+"STOPWATCH",
+"秒表",
+7.73,
+7.92,
+35.2,
+"<voffset=7.92><size=70%><space=35.23>秒表</size></voffset>"
+],
+[
+"You Found Trophy of Wealth",
+"THE TROPHY OF WEALTH",
+"财富奖杯",
+7.8,
+7.59,
+38.2,
+"<voffset=7.59><size=87%><space=38.24>财富奖杯</size></voffset>"
+],
+[
+"You Found Trophy of Sigils",
+"THE TROPHY OF SIGILS",
+"纹章奖杯",
+9.75,
+6.27,
+33.0,
+"<voffset=6.27><size=108%><space=33.04>纹章奖杯</size></voffset>"
+],
+[
+"You Found Logical Trophy",
+"A LOGICAL TROPHY",
+"逻辑奖杯",
+7.85,
+7.78,
+44.2,
+"<voffset=7.78><size=87%><space=44.24>逻辑奖杯</size></voffset>"
+],
+[
+"You Found Drafting Trophy",
+"THE TROPHY DRAFTING",
+"抽选奖杯",
+7.85,
+6.48,
+52.4,
+"<voffset=6.48><size=87%><space=52.39>抽选奖杯</size></voffset>"
+],
+[
+"You Found Trophy 8",
+"THE 8 TROPHY 8",
+"8 号奖杯",
+7.22,
+11.73,
+35.2,
+"<voffset=11.73><size=80%><space=35.18>8 号奖杯</size></voffset>"
+],
+[
+"You Found Diploma Trophy",
+"THE DIPLOMA TROPHY",
+"毕业证书奖杯",
+7.85,
+7.49,
+35.0,
+"<voffset=7.49><size=87%><space=35.03>毕业证书奖杯</size></voffset>"
+],
+[
+"You Found Explorers Trophy",
+"THE EXPLORERS TROPHY,",
+"探险家奖杯",
+7.85,
+7.53,
+30.9,
+"<voffset=7.53><size=87%><space=30.89>探险家奖杯</size></voffset>"
+],
+[
+"You Found Trophy of Speed",
+"THE TROPHY OF SPEED",
+"速度奖杯",
+9.75,
+6.34,
+33.0,
+"<voffset=6.34><size=108%><space=33.04>速度奖杯</size></voffset>"
+],
+[
+"You Found Inheritance Trophy",
+"THE INHERITANCE TROPHY",
+"继承奖杯",
+7.85,
+5.19,
+30.8,
+"<voffset=5.19><size=112%><space=30.76>继承奖杯</size></voffset>"
+],
+[
+"You Found Trophy of Trophies",
+"THE TROPHYOF TROPHIES",
+"奖杯之奖杯",
+7.22,
+4.55,
+31.5,
+"<voffset=4.55><size=80%><space=31.50>奖杯之奖杯</size></voffset>"
+],
+[
+"You Found Trophy of Invention",
+"THE TROPHYOF INVENTION",
+"发明奖杯",
+7.22,
+4.42,
+38.3,
+"<voffset=4.42><size=80%><space=38.31>发明奖杯</size></voffset>"
+],
+[
+"You Found Dare Bird Trophy",
+"THE D   ARE TROPHY BIRD",
+"挑战鸟奖杯",
+7.22,
+7.38,
+-0.5,
+"<voffset=7.38><size=80%><space=-0.52>挑战鸟奖杯</size></voffset>"
+],
+[
+"You Found Bullseye Trophy",
+"THE BULLSEYE TROPHY",
+"靶心奖杯",
+7.85,
+7.57,
+37.1,
+"<voffset=7.57><size=87%><space=37.13>靶心奖杯</size></voffset>"
+],
+[
+"You Found Day One Trophy",
+"THE D   Y       NE TROPHY OA",
+"第一天奖杯",
+7.22,
+7.74,
+-9.9,
+"<voffset=7.74><size=80%><space=-9.87>第一天奖杯</size></voffset>"
+],
+[
+"You Found Full HOuse Trophy",
+"THE FULL HOUSE TROPHY",
+"满屋奖杯",
+8.72,
+7.19,
+32.5,
+"<voffset=7.19><size=97%><space=32.53>满屋奖杯</size></voffset>"
+],
+[
+"You Found Cursed Trophy",
+"THE CURSED TROPHY",
+"诅咒奖杯",
+7.22,
+8.08,
+46.0,
+"<voffset=8.08><size=80%><space=46.00>诅咒奖杯</size></voffset>"
+],
+[
+"INV/BATTERY PACK",
+"BATTERY PACK",
+"电池组",
+8.82,
+5.88,
+37.3,
+"<voffset=5.88><size=80%><space=37.33>电池组</size></voffset>"
+],
+[
+"INV/COIN PURSE",
+"COIN PURSE",
+"零钱包",
+8.82,
+2.78,
+54.9,
+"<voffset=2.78><size=80%><space=54.93>零钱包</size></voffset>"
+],
+[
+"INV/SHOVEL",
+"SHOVEL",
+"铲子",
+9.8,
+5.94,
+39.4,
+"<voffset=5.94><size=70%><space=39.43>铲子</size></voffset>"
+],
+[
+"INV/COMPASS",
+"COMPASS",
+"罗盘",
+7.73,
+7.92,
+42.6,
+"<voffset=7.92><size=70%><space=42.61>罗盘</size></voffset>"
+],
+[
+"INV/COUPON BOOK",
+"COUPON BOOK",
+"优惠券册",
+8.82,
+2.46,
+36.0,
+"<voffset=2.46><size=80%><space=35.97>优惠券册</size></voffset>"
+],
+[
+"INV/RABBITS FOOT",
+"LUCKY RABBIT'S FOOT",
+"幸运兔脚",
+9.48,
+-1.47,
+39.4,
+"<voffset=-1.47><size=95%><space=39.36>幸运兔脚</size></voffset>"
+],
+[
+"INV/LOCK PICK KIT",
+"LOCK PICK",
+"撬锁器",
+9.48,
+2.45,
+51.7,
+"<voffset=2.45><size=86%><space=51.70>撬锁器</size></voffset>"
+],
+[
+"INV/METAL DETECTOR",
+"METAL DETECTOR",
+"金属探测器",
+8.82,
+3.59,
+35.5,
+"<voffset=3.59><size=80%><space=35.46>金属探测器</size></voffset>"
+],
+[
+"INV/MAG GLASS",
+"MAGNIFYING GLASS",
+"放大镜",
+8.74,
+6.94,
+28.8,
+"<voffset=6.94><size=79%><space=28.76>放大镜</size></voffset>"
+],
+[
+"INV/RUNNING SHOES",
+"RUNNING SHOES",
+"跑鞋",
+8.82,
+2.71,
+41.7,
+"<voffset=2.71><size=80%><space=41.70>跑鞋</size></voffset>"
+],
+[
+"INV/SALT SHAKER",
+"SALT SHAKER",
+"盐瓶",
+8.82,
+2.82,
+52.3,
+"<voffset=2.82><size=80%><space=52.26>盐瓶</size></voffset>"
+],
+[
+"INV/SLEEP MASK",
+"SLEEP MASK",
+"眼罩",
+8.82,
+3.29,
+53.6,
+"<voffset=3.29><size=80%><space=53.57>眼罩</size></voffset>"
+],
+[
+"INV/BROKEN LEVER",
+"BROKEN LEVER",
+"断裂的拉杆",
+8.82,
+5.33,
+32.8,
+"<voffset=5.33><size=80%><space=32.84>断裂的拉杆</size></voffset>"
+],
+[
+"INV/SLEDGE HAMMER",
+"SLEDGE HAMMER",
+"大锤",
+8.82,
+3.3,
+53.1,
+"<voffset=3.30><size=80%><space=53.11>大锤</size></voffset>"
+],
+[
+"INV/UPGRADE DISK",
+"UPGRADE DISK",
+"升级磁盘",
+9.62,
+2.56,
+36.0,
+"<voffset=2.56><size=102%><space=36.05>升级磁盘</size></voffset>"
+],
+[
+"INV/WINDUP KEY",
+"WIND  UP KEY -",
+"发条钥匙",
+8.82,
+2.94,
+33.7,
+"<voffset=2.94><size=80%><space=33.68>发条钥匙</size></voffset>"
+],
+[
+"INV/KEY EIGHT",
+"EY 8 K",
+"8 号|钥匙",
+9.8,
+7.13,
+49.6,
+"<voffset=7.13><size=89%><space=49.56>8 号<line-height=13.61>\n<space=54.56>钥匙</size></voffset>"
+],
+[
+"INV/CAR KEYS",
+"CAR KEYS",
+"车钥匙",
+8.82,
+3.35,
+54.0,
+"<voffset=3.35><size=80%><space=54.03>车钥匙</size></voffset>"
+],
+[
+"INV/SAFE DEPOSIT KEY 149",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.11,
+47.4,
+"<voffset=3.11><size=98%><space=47.44>保管箱钥匙</size></voffset>"
+],
+[
+"INV/SAFE DEPOSIT KEY 233",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.11,
+47.4,
+"<voffset=3.11><size=98%><space=47.44>保管箱钥匙</size></voffset>"
+],
+[
+"INV/SAFE DEPOSIT KEY 304",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.11,
+47.4,
+"<voffset=3.11><size=98%><space=47.44>保管箱钥匙</size></voffset>"
+],
+[
+"INV/SAFE DEPOSIT KEY 370",
+"DEPOSIT BOX KEY",
+"保管箱钥匙",
+8.82,
+3.11,
+47.4,
+"<voffset=3.11><size=98%><space=47.44>保管箱钥匙</size></voffset>"
+],
+[
+"INV/BASEMENT KEY",
+"BASEMENT KEY",
+"地下室钥匙",
+8.82,
+2.96,
+31.0,
+"<voffset=2.96><size=98%><space=31.02>地下室钥匙</size></voffset>"
+],
+[
+"INV/SECRET GARDEN KEY",
+"KEY SECRET GARDEN",
+"秘密花园钥匙",
+8.82,
+-5.19,
+49.4,
+"<voffset=-5.19><size=98%><space=49.43>秘密花园钥匙</size></voffset>"
+],
+[
+"INV/SILVER KEY",
+"SILVER KEY",
+"银钥匙",
+8.82,
+2.6,
+43.0,
+"<voffset=2.60><size=80%><space=43.04>银钥匙</size></voffset>"
+],
+[
+"INV/SANCTUM KEY",
+"SANCTUM KEY",
+"圣所钥匙",
+9.62,
+3.09,
+35.1,
+"<voffset=3.09><size=107%><space=35.08>圣所钥匙</size></voffset>"
+],
+[
+"INV/MASTER KEY",
+"MASTER KEY",
+"万能钥匙",
+8.82,
+2.67,
+40.5,
+"<voffset=2.67><size=98%><space=40.50>万能钥匙</size></voffset>"
+],
+[
+"INV/KEYCARD",
+"KEYCARD",
+"门禁卡",
+7.62,
+7.91,
+37.5,
+"<voffset=7.91><size=69%><space=37.55>门禁卡</size></voffset>"
+],
+[
+"INV/ELECTRO MAGNET",
+"POWERED ELECTROMAGNET",
+"通电电磁铁",
+8.82,
+3.73,
+27.0,
+"<voffset=3.73><size=80%><space=26.99>通电电磁铁</size></voffset>"
+],
+[
+"INV/DOWSING ROD",
+"DOWSING ROD",
+"探测杖",
+9.8,
+1.55,
+33.6,
+"<voffset=1.55><size=89%><space=33.57>探测杖</size></voffset>"
+],
+[
+"INV/POWER HAMMER",
+"POWER HAMMER",
+"动力锤",
+9.8,
+0.74,
+45.0,
+"<voffset=0.74><size=75%><space=45.05>动力锤</size></voffset>"
+],
+[
+"INV/JACK HAMMER",
+"JACK HAMMER",
+"风钻",
+9.8,
+-0.13,
+57.1,
+"<voffset=-0.13><size=61%><space=57.10>风钻</size></voffset>"
+],
+[
+"INV/LUCKY PURSE",
+"LUCKY PURSE",
+"幸运钱包",
+8.9,
+2.53,
+46.9,
+"<voffset=2.53><size=89%><space=46.95>幸运钱包</size></voffset>"
+],
+[
+"INV/DETECTOR SHOVEL",
+"DETECTOR SHOVEL",
+"探测铲",
+8.9,
+2.73,
+36.6,
+"<voffset=2.73><size=89%><space=36.65>探测铲</size></voffset>"
+],
+[
+"INV/EMERALD BRACELET",
+"EMERALD BRACELET",
+"翡翠手镯",
+8.82,
+6.58,
+32.9,
+"<voffset=6.58><size=80%><space=32.90>翡翠手镯</size></voffset>"
+],
+[
+"INV/MOON PENDANT",
+"MOON PENDANT",
+"月亮吊坠",
+9.62,
+2.07,
+41.7,
+"<voffset=2.07><size=87%><space=41.70>月亮吊坠</size></voffset>"
+],
+[
+"INV/PICK SOUND AMPLIFIER",
+"PICK SOUND AMPLIFIER",
+"撬锁扩音器",
+8.9,
+2.25,
+58.0,
+"<voffset=2.25><size=89%><space=58.03>撬锁扩音器</size></voffset>"
+],
+[
+"INV/BURNING GLASS",
+"BURNING GLASS",
+"取火镜",
+9.8,
+1.74,
+36.8,
+"<voffset=1.74><size=98%><space=36.84>取火镜</size></voffset>"
+],
+[
+"INV/CHRONOGRAPH",
+"CHRONOGRAPH",
+"计时表",
+6.0,
+9.77,
+35.1,
+"<voffset=9.77><size=75%><space=35.08>计时表</size></voffset>"
+],
+[
+"INV/ORNATE COMPASS",
+"DRAFTING COMPASS",
+"绘图圆规",
+8.82,
+2.85,
+30.8,
+"<voffset=2.85><size=80%><space=30.85>绘图圆规</size></voffset>"
+],
+[
+"INV/SILVER SPOON",
+"SILVER SPOON",
+"银汤匙",
+8.82,
+3.05,
+42.9,
+"<voffset=3.05><size=80%><space=42.88>银汤匙</size></voffset>"
+],
+[
+"INV/STOPWATCH",
+"STOPWATCH",
+"秒表",
+7.73,
+7.92,
+35.4,
+"<voffset=7.92><size=70%><space=35.36>秒表</size></voffset>"
+],
+[
+"INV/HALL PASS",
+"HALL PASS",
+"通行证",
+7.81,
+7.93,
+59.8,
+"<voffset=7.93><size=71%><space=59.78>通行证</size></voffset>"
+],
+[
+"INV/REPELLENT",
+"REPELLENT",
+"驱虫剂",
+7.73,
+7.92,
+35.3,
+"<voffset=7.92><size=70%><space=35.28>驱虫剂</size></voffset>"
+],
+[
+"INV/GEAR WRENCH",
+"GEAR WRENCH",
+"齿轮扳手",
+7.73,
+7.92,
+63.7,
+"<voffset=7.92><size=70%><space=63.67>齿轮扳手</size></voffset>"
+],
+[
+"INV/TELESCOPE",
+"TELESCOPE",
+"望远镜",
+7.73,
+7.92,
+36.7,
+"<voffset=7.92><size=70%><space=36.71>望远镜</size></voffset>"
+],
+[
+"INV/WATERING CAN",
+"WATERING CAN",
+"洒水壶",
+9.8,
+1.54,
+32.3,
+"<voffset=1.54><size=89%><space=32.28>洒水壶</size></voffset>"
+],
+[
+"INV/MORNING STAR",
+"MORNING STAR",
+"晨星",
+8.82,
+3.32,
+39.6,
+"<voffset=3.32><size=80%><space=39.56>晨星</size></voffset>"
+],
+[
+"INV/TORCH",
+"TORCH",
+"火炬",
+7.73,
+7.92,
+47.1,
+"<voffset=7.92><size=70%><space=47.08>火炬</size></voffset>"
+],
+[
+"INV/KNIGHTS SHIELD",
+"KNIGHT’S SHIELD",
+"骑士盾牌",
+8.82,
+2.19,
+34.7,
+"<voffset=2.19><size=80%><space=34.72>骑士盾牌</size></voffset>"
+],
+[
+"INV/THE AXE",
+"THE AXE",
+"斧头",
+8.97,
+-1.29,
+63.1,
+"<voffset=-1.29><size=112%><space=63.15>斧头</size></voffset>"
+],
+[
+"INV/MICROCHIP 1",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"INV/MICROCHIP 2",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"INV/MICROCHIP 3",
+"MICROCHIP",
+"微芯片",
+6.33,
+9.25,
+39.1,
+"<voffset=9.25><size=70%><space=39.07>微芯片</size></voffset>"
+],
+[
+"INV/DIARY KEY",
+"DIARY KEY",
+"日记钥匙",
+8.82,
+2.65,
+39.6,
+"<voffset=2.65><size=80%><space=39.58>日记钥匙</size></voffset>"
+],
+[
+"INV/LUNCH BOX",
+"LUNCH BOX",
+"午餐盒",
+8.82,
+2.82,
+44.6,
+"<voffset=2.82><size=80%><space=44.59>午餐盒</size></voffset>"
+],
+[
+"INV/PAPER CROWN",
+"PAPER CROWN",
+"纸王冠",
+8.02,
+4.1,
+51.3,
+"<voffset=4.10><size=80%><space=51.33>纸王冠</size></voffset>"
+],
+[
+"INV/CROWN",
+"CROWNOF THE",
+"蓝图之冠",
+6.42,
+7.72,
+46.5,
+"<voffset=7.72><size=80%><space=46.46>蓝图之冠</size></voffset>"
+],
+[
+"INV/CABINET KEY",
+"FILE CABINET KEY",
+"文件柜钥匙",
+7.22,
+0.73,
+46.8,
+"<voffset=0.73><size=80%><space=46.81>文件柜钥匙</size></voffset>"
+],
+[
+"INV/CURSED EFFIGY",
+"CURSED EFFIGY",
+"诅咒人偶",
+8.82,
+2.68,
+39.5,
+"<voffset=2.68><size=80%><space=39.51>诅咒人偶</size></voffset>"
+],
+[
+"INV/IVORY DICE",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.15,
+46.6,
+"<voffset=2.15><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"INV/IVORY DICE",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+4.58,
+46.6,
+"<voffset=4.58><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"INV/IVORY DICE",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.12,
+46.6,
+"<voffset=2.12><size=87%><space=46.60>象牙骰子</size></voffset>"
+],
+[
+"INV/IVORY DICE",
+"IVORY DICE",
+"象牙骰子",
+9.62,
+2.15,
+46.6,
+"<voffset=2.15><size=87%><space=46.59>象牙骰子</size></voffset>"
+],
+[
+"INV/KEY",
+"IVOR KEYS",
+"钥匙",
+9.8,
+1.43,
+56.6,
+"<voffset=1.43><size=89%><space=56.60>钥匙</size></voffset>"
+],
+[
+"INV/GEM",
+"IVOR GEMS",
+"宝石",
+9.8,
+1.43,
+48.6,
+"<voffset=1.43><size=89%><space=48.62>宝石</size></voffset>"
+],
+[
+"INV/STEPS",
+"STEPS",
+"步数",
+7.73,
+7.92,
+51.4,
+"<voffset=7.92><size=70%><space=51.41>步数</size></voffset>"
+],
+[
+"INV/GOLD",
+"GOLD COINS",
+"金币",
+8.82,
+2.57,
+55.0,
+"<voffset=2.57><size=80%><space=54.98>金币</size></voffset>"
+],
+[
+"INV/PRISM KEY",
+"P KEY",
+"棱镜钥匙",
+9.8,
+12.11,
+40.6,
+"<voffset=12.11><size=89%><space=40.63>棱镜钥匙</size></voffset>"
+],
+[
+"INV/KEY OF ARIES",
+"KEY ARIESOF",
+"艾瑞斯之钥",
+9.62,
+1.48,
+42.0,
+"<voffset=1.48><size=120%><space=42.04>艾瑞斯之钥</size></voffset>"
+]
+]

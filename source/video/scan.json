@@ -1,0 +1,117 @@
+{
+  "ALZARA 2": {
+    "has_subs": true,
+    "segments": 22,
+    "duration": 116.459
+  },
+  "ALZARA 3": {
+    "has_subs": true,
+    "segments": 20,
+    "duration": 106.005
+  },
+  "ALZARA 4": {
+    "has_subs": true,
+    "segments": 22,
+    "duration": 106.005
+  },
+  "ALZARA 5": {
+    "has_subs": true,
+    "segments": 20,
+    "duration": 106.005
+  },
+  "ALZARA 6": {
+    "has_subs": true,
+    "segments": 19,
+    "duration": 151.125
+  },
+  "ARCHIVES": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 10.155
+  },
+  "BOAT-NORTH-ARRIVAL": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 6.72
+  },
+  "BOAT-NORTH-DEPART": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 12.608
+  },
+  "BOAT-SOUTH-ARRIVAL": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 8.811
+  },
+  "BOAT-SOUTH-DEPART": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 11.84
+  },
+  "BOAT-STAIRS-DEPART": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 18.368
+  },
+  "GROTTO": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 56.0
+  },
+  "HSS_A": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 78.592
+  },
+  "HSS_B": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 78.592
+  },
+  "HSS_C": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 66.88
+  },
+  "OVERTURE": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 150.4
+  },
+  "RECLAMATION": {
+    "has_subs": true,
+    "segments": 5,
+    "duration": 105.429
+  },
+  "SECURITY-nosound": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 89.6
+  },
+  "THE-TRUE-ENDING": {
+    "has_subs": true,
+    "segments": 29,
+    "duration": 353.045
+  },
+  "WINDUP": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 62.891
+  },
+  "WIRES": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 32.469
+  },
+  "end-of-day": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 152.448
+  },
+  "x_demo-blueloop": {
+    "has_subs": false,
+    "segments": 0,
+    "duration": 54.443
+  }
+}

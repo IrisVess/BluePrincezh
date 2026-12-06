@@ -1,0 +1,7 @@
+[
+  {"id": 1, "start": 398,  "end": 471,  "en": "steady is the scepter", "zh": "权杖稳握在手", "mode": "throne"},
+  {"id": 2, "start": 856,  "end": 938,  "en": "deadly is the stone",   "zh": "巨石致命无情", "mode": "throne"},
+  {"id": 3, "start": 1273, "end": 1346, "en": "heavy is the crown",    "zh": "王冠沉重加身", "mode": "throne"},
+  {"id": 4, "start": 1654, "end": 1727, "en": "ready is the throne",   "zh": "王座已然就绪", "mode": "throne"},
+  {"id": 5, "start": 2134, "end": 2451, "en": "This floorplan has permanently Ascended. / (Permanent changes do not reset each day.)", "zh": "此平面图已永久升阶。", "zh_sub": "（永久变更不会每日重置。）", "mode": "card"}
+]

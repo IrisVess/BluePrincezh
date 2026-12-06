@@ -1,0 +1,8812 @@
+[
+{
+"item": "You Found Upgrade Disk",
+"group": "/You Found Upgrade Disk/Text/GameObject",
+"name": "UPGRADE DISK",
+"zh": "升级磁盘",
+"parts": [
+[
+"First Letter (6)",
+320120,
+"U",
+14.0
+],
+[
+"Item Name (6)",
+319431,
+"PGRADE",
+9.4
+],
+[
+"First Letter (7)",
+314915,
+"D",
+17.3
+],
+[
+"Item Name (7)",
+317703,
+"ISK",
+12.0
+]
+]
+},
+{
+"item": "You Dug Up pebbles",
+"group": "/You Dug Up pebbles/Text/GameObject",
+"name": "PEBBLES",
+"zh": "鹅卵石",
+"parts": [
+[
+"First Letter (17)",
+314865,
+"P",
+12.0
+],
+[
+"Item Name (17)",
+314767,
+"EBBLES",
+9.0
+]
+]
+},
+{
+"item": "You Found Royal Scepter",
+"group": "/You Found Royal Scepter/Text/GameObject",
+"name": "ROYAL SCEPTER ROYAL SCEPTER",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+313274,
+"R",
+16.0
+],
+[
+"Item Name (6)",
+316817,
+"OYAL",
+10.0
+],
+[
+"First Letter (7)",
+311966,
+"S",
+17.3
+],
+[
+"Item Name (7)",
+313358,
+"CEPTER",
+10.0
+],
+[
+"First Letter (6)",
+314383,
+"R",
+16.0
+],
+[
+"Item Name (6)",
+307305,
+"OYAL",
+10.0
+],
+[
+"First Letter (7)",
+307303,
+"S",
+17.3
+],
+[
+"Item Name (7)",
+307323,
+"CEPTER",
+10.0
+]
+]
+},
+{
+"item": "You Found Royal Scepter",
+"group": "/You Found Royal Scepter/None Left Text/GameObject",
+"name": "ROYAL SCEPTER",
+"zh": "皇家权杖",
+"parts": [
+[
+"First Letter (6)",
+309241,
+"R",
+16.0
+],
+[
+"Item Name (6)",
+318000,
+"OYAL",
+10.0
+],
+[
+"First Letter (7)",
+311556,
+"S",
+17.3
+],
+[
+"Item Name (7)",
+311483,
+"CEPTER",
+10.0
+]
+]
+},
+{
+"item": "You Dug Up 2 Ivory Dice",
+"group": "/You Dug Up 2 Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+313911,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+317859,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+313041,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308957,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+311426,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Blueprint/Text/GameObject",
+"name": "BLUEPRINT",
+"zh": "蓝图",
+"parts": [
+[
+"First Letter (2)",
+316848,
+"B",
+18.0
+],
+[
+"Item Name (2)",
+319388,
+"LUEPRINT",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Keycard/Text/GameObject",
+"name": "KEYCARD",
+"zh": " 门禁卡",
+"parts": [
+[
+"First Letter (2)",
+310691,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+315192,
+"EYCARD",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Mag Glass/Text/GameObject",
+"name": "MAGNIFYING GLASS",
+"zh": "放大镜",
+"parts": [
+[
+"First Letter",
+308559,
+"M",
+16.0
+],
+[
+"Item Name",
+317034,
+"A",
+11.0
+],
+[
+"Item Name (2)",
+308153,
+"GNIFYING",
+11.0
+],
+[
+"First Letter (1)",
+307846,
+"G",
+17.3
+],
+[
+"Item Name (1)",
+313805,
+"LASS",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Mag Glass/Text/GameObject",
+"name": "MAGNIFYING GLASS",
+"zh": "放大镜",
+"parts": [
+[
+"First Letter",
+316732,
+"M",
+16.0
+],
+[
+"Item Name",
+317118,
+"A",
+11.0
+],
+[
+"Item Name (2)",
+308047,
+"GNIFYING",
+11.0
+],
+[
+"First Letter (1)",
+307785,
+"G",
+17.3
+],
+[
+"Item Name (1)",
+315035,
+"LASS",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Shovel/Text/GameObject",
+"name": "SHOVEL",
+"zh": "铲子",
+"parts": [
+[
+"First Letter (3)",
+315335,
+"S",
+18.0
+],
+[
+"Item Name (3)",
+316712,
+"HOVEL",
+14.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Shovel/Text/GameObject",
+"name": "SHOVEL",
+"zh": "铲子",
+"parts": [
+[
+"First Letter (3)",
+319816,
+"S",
+18.0
+],
+[
+"Item Name (3)",
+315995,
+"HOVEL",
+14.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Compass/Text/GameObject",
+"name": "COMPASS",
+"zh": "罗盘",
+"parts": [
+[
+"First Letter (3)",
+311786,
+"C",
+16.0
+],
+[
+"Item Name (3)",
+312067,
+"OMP",
+11.0
+],
+[
+"Item Name (3)_1",
+307399,
+"A",
+11.0
+],
+[
+"Item Name (3)_2",
+319799,
+"SS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Compass/Text/GameObject",
+"name": "COMPASS",
+"zh": "罗盘",
+"parts": [
+[
+"First Letter (3)",
+315567,
+"C",
+16.0
+],
+[
+"Item Name (3)",
+314517,
+"OMP",
+11.0
+],
+[
+"Item Name (3)_1",
+317821,
+"A",
+11.0
+],
+[
+"Item Name (3)_2",
+318566,
+"SS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Broken Lever/Text/GameObject",
+"name": "BROKEN LEVER",
+"zh": " 断裂的拉杆",
+"parts": [
+[
+"First Letter (2)",
+318355,
+"B",
+16.0
+],
+[
+"Item Name (2)",
+309573,
+"ROKEN",
+11.0
+],
+[
+"First Letter (3)",
+309617,
+"L",
+17.3
+],
+[
+"Item Name (3)",
+316069,
+"EVER",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Battery Pack/Text/GameObject",
+"name": "BATTERY PACK",
+"zh": "电池组",
+"parts": [
+[
+"First Letter (4)",
+309551,
+"B",
+16.0
+],
+[
+"Item Name (4)",
+320388,
+"A",
+11.0
+],
+[
+"Item Name (6)",
+310395,
+"TTER",
+11.0
+],
+[
+"Item Name (7)",
+307752,
+"Y",
+11.0
+],
+[
+"First Letter (5)",
+316919,
+"P",
+17.3
+],
+[
+"Item Name (5)",
+307813,
+"ACK",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Coin Purse/Text/GameObject",
+"name": "COIN PURSE",
+"zh": "零钱包",
+"parts": [
+[
+"First Letter (4)",
+310669,
+"C",
+20.0
+],
+[
+"Item Name (4)",
+317010,
+"OIN",
+11.0
+],
+[
+"First Letter (5)",
+311644,
+"P",
+15.0
+],
+[
+"Item Name (5)",
+315204,
+"URSE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Coupon Book/Text/GameObject",
+"name": "COUPON BOOK",
+"zh": "优惠券册",
+"parts": [
+[
+"First Letter (6)",
+309823,
+"C",
+20.0
+],
+[
+"Item Name (6)",
+318396,
+"OUPON",
+11.0
+],
+[
+"First Letter (7)",
+315706,
+"B",
+15.0
+],
+[
+"Item Name (7)",
+317397,
+"OOK",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Dice/Text/GameObject",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308376,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318603,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+308305,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308155,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+313680,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Dice/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+317946,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+313657,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310857,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310480,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+312948,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Dice/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308259,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+307825,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+312486,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+314912,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+309585,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+315776,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315303,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+315039,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+309911,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+309603,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Lock Pick/Text/GameObject",
+"name": "LOCK PICK",
+"zh": "撬锁器",
+"parts": [
+[
+"First Letter (6)",
+309084,
+"L",
+16.0
+],
+[
+"Item Name (7)",
+316504,
+"OCK",
+11.0
+],
+[
+"First Letter (7)",
+308348,
+"P",
+17.3
+],
+[
+"Item Name (9)",
+308242,
+"ICK",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Lucky Rabbit's Foot/Text/GameObject",
+"name": "LUCKY RABBIT'S FOOT",
+"zh": "幸运兔脚",
+"parts": [
+[
+"First Letter (8)",
+315919,
+"L",
+14.0
+],
+[
+"Item Name (8)",
+311191,
+"UCKY",
+10.0
+],
+[
+"First Letter (9)",
+308555,
+"R",
+16.0
+],
+[
+"Item Name (10)",
+310677,
+"ABBIT'S",
+11.0
+],
+[
+"First Letter (10)",
+308318,
+"F",
+13.0
+],
+[
+"Item Name (11)",
+313241,
+"OOT",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Lunch Box/Text/GameObject",
+"name": "LUNCH BOX",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+313157,
+"L",
+16.0
+],
+[
+"Item Name (4)",
+309003,
+"UNCH",
+11.0
+],
+[
+"First Letter (5)",
+315240,
+"B",
+17.3
+],
+[
+"Item Name (5)",
+317047,
+"OX",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Metal Detector/Text/GameObject",
+"name": "METAL DETECTOR",
+"zh": "金属探测器",
+"parts": [
+[
+"First Letter (4)",
+313209,
+"M",
+15.0
+],
+[
+"Item Name (4)",
+320409,
+"ETAL",
+11.0
+],
+[
+"First Letter (5)",
+308218,
+"D",
+14.0
+],
+[
+"Item Name (5)",
+310393,
+"ETECTOR",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Metal Detector/Text/GameObject",
+"name": "METAL DETECTOR",
+"zh": "金属探测器",
+"parts": [
+[
+"First Letter (4)",
+307609,
+"M",
+15.0
+],
+[
+"Item Name (4)",
+307348,
+"ETAL",
+11.0
+],
+[
+"First Letter (5)",
+313431,
+"D",
+14.0
+],
+[
+"Item Name (5)",
+312704,
+"ETECTOR",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Running Shoes/Text/GameObject",
+"name": "RUNNING SHOES",
+"zh": "跑鞋",
+"parts": [
+[
+"First Letter (4)",
+315023,
+"R",
+16.0
+],
+[
+"Item Name (4)",
+315162,
+"UNNING",
+11.0
+],
+[
+"First Letter (5)",
+313765,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+319652,
+"HOES",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Running Shoes/Text/GameObject",
+"name": "RUNNING SHOES",
+"zh": "跑鞋",
+"parts": [
+[
+"First Letter (4)",
+311656,
+"R",
+16.0
+],
+[
+"Item Name (4)",
+319260,
+"UNNING",
+11.0
+],
+[
+"First Letter (5)",
+308758,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+309361,
+"HOES",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Salt Shaker/Text/GameObject",
+"name": "SALT SHAKER",
+"zh": "盐瓶",
+"parts": [
+[
+"First Letter (4)",
+318117,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+311211,
+"ALT",
+11.0
+],
+[
+"First Letter (5)",
+308903,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+313019,
+"HAKER",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Salt Shaker/Text/GameObject",
+"name": "SALT SHAKER",
+"zh": "盐瓶",
+"parts": [
+[
+"First Letter (4)",
+312637,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+309050,
+"ALT",
+11.0
+],
+[
+"First Letter (5)",
+318838,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+310730,
+"HAKER",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Sledge Hammer/Text/GameObject",
+"name": "SLEDGE HAMMER",
+"zh": "大锤",
+"parts": [
+[
+"First Letter (4)",
+317905,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+312170,
+"LEDGE",
+11.0
+],
+[
+"First Letter (5)",
+313271,
+"H",
+17.3
+],
+[
+"Item Name (5)",
+311576,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Sledge Hammer/Text/GameObject",
+"name": "SLEDGE HAMMER",
+"zh": "大锤",
+"parts": [
+[
+"First Letter (4)",
+317852,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+318816,
+"LEDGE",
+11.0
+],
+[
+"First Letter (5)",
+314547,
+"H",
+17.3
+],
+[
+"Item Name (5)",
+309055,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Sleep Mask/Text/GameObject",
+"name": "SLEEP MASK",
+"zh": "眼罩",
+"parts": [
+[
+"First Letter (6)",
+313593,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+313936,
+"LEEP",
+11.0
+],
+[
+"First Letter (7)",
+309291,
+"M",
+17.3
+],
+[
+"Item Name (7)",
+310346,
+"ASK",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Sleep Mask/Text/GameObject",
+"name": "SLEEP MASK",
+"zh": "眼罩",
+"parts": [
+[
+"First Letter (6)",
+308281,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+317093,
+"LEEP",
+11.0
+],
+[
+"First Letter (7)",
+314450,
+"M",
+17.3
+],
+[
+"Item Name (7)",
+309394,
+"ASK",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Basement Key/Text/GameObject",
+"name": "BASEMENT KEY",
+"zh": "地下室钥匙",
+"parts": [
+[
+"First Letter (6)",
+312358,
+"B",
+16.0
+],
+[
+"Item Name (6)",
+319659,
+"ASEMENT",
+9.0
+],
+[
+"First Letter (7)",
+310529,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+311766,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up  Key 149/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (11)",
+315237,
+"D",
+12.0
+],
+[
+"Item Name (11)",
+314548,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (12)",
+312362,
+"B",
+12.0
+],
+[
+"Item Name (12)",
+310285,
+"OX",
+9.0
+],
+[
+"First Letter (13)",
+310862,
+"K",
+17.0
+],
+[
+"Item Name (13)",
+307450,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Diary Key/Text/GameObject",
+"name": "DIARY KEY",
+"zh": "日记钥匙",
+"parts": [
+[
+"First Letter (6)",
+314363,
+"D",
+16.0
+],
+[
+"Item Name (6)",
+320272,
+"IARY",
+11.0
+],
+[
+"First Letter (7)",
+310576,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310371,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Prism Key/Text/GameObject",
+"name": "PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+309380,
+"P",
+17.0
+],
+[
+"Item Name (6)",
+318426,
+"R<color=#9877FA>I</color><color=#E92434>S</color><color=#D0D25C>M</color>",
+11.0
+],
+[
+"First Letter (7)",
+311744,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310405,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+318024,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+317991,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+314796,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+315258,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+312977,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+308930,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Upgrade Disk/Text/GameObject",
+"name": "UPGRADE DISK",
+"zh": "升级磁盘",
+"parts": [
+[
+"First Letter (6)",
+320120,
+"U",
+14.0
+],
+[
+"Item Name (6)",
+319431,
+"PGRADE",
+9.4
+],
+[
+"First Letter (7)",
+314915,
+"D",
+17.3
+],
+[
+"Item Name (7)",
+317703,
+"ISK",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Upgrade Disk/Text/GameObject",
+"name": "UPGRADE DISK",
+"zh": "升级磁盘",
+"parts": [
+[
+"First Letter (6)",
+309022,
+"U",
+14.0
+],
+[
+"Item Name (6)",
+314939,
+"PGRADE",
+9.4
+],
+[
+"First Letter (7)",
+313291,
+"D",
+17.3
+],
+[
+"Item Name (7)",
+313708,
+"ISK",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+313374,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+319997,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+308301,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310158,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Car Keys/Text/GameObject",
+"name": "CAR KEYS",
+"zh": "车钥匙",
+"parts": [
+[
+"First Letter (11)",
+320152,
+"C",
+16.0
+],
+[
+"Item Name (11)",
+310605,
+"AR",
+11.0
+],
+[
+"First Letter (12)",
+318689,
+"K",
+14.0
+],
+[
+"Item Name (12)",
+310599,
+"EYS",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 8/Text/GameObject",
+"name": "KEY 8",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+314222,
+"K",
+13.0
+],
+[
+"Item Name (6)",
+319704,
+"EY",
+11.0
+],
+[
+"First Letter (7)",
+317893,
+"8",
+22.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 46/Text/GameObject",
+"name": "A SANCTUM K EY",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+315131,
+"A",
+4.0
+],
+[
+"First Letter (6)",
+313637,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+309414,
+"ANCTUM",
+9.0
+],
+[
+"First Letter (7)",
+309771,
+"K",
+16.0
+],
+[
+"First Letter (7)_1",
+318630,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 149/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (11)",
+312625,
+"D",
+12.0
+],
+[
+"Item Name (11)",
+311755,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (12)",
+311338,
+"B",
+12.0
+],
+[
+"Item Name (12)",
+310741,
+"OX",
+9.0
+],
+[
+"First Letter (13)",
+315688,
+"K",
+17.0
+],
+[
+"Item Name (13)",
+313035,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 233/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (14)",
+314782,
+"D",
+12.0
+],
+[
+"Item Name (14)",
+317732,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (15)",
+308230,
+"B",
+12.0
+],
+[
+"Item Name (15)",
+320128,
+"OX",
+9.0
+],
+[
+"First Letter (16)",
+307623,
+"K",
+17.0
+],
+[
+"Item Name (16)",
+318678,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 304/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320123,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+309470,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+315154,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+320357,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+319382,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+317659,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Key 370/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+316378,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+316143,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+311851,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+320086,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+314676,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+310334,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Wind-UpKey/Text/GameObject",
+"name": "WIND   UP- KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+311046,
+"W",
+16.0
+],
+[
+"Item Name (6)",
+311204,
+"IND   UP",
+11.0
+],
+[
+"Item Name (8)",
+308273,
+"'-'",
+6.0
+],
+[
+"First Letter (7)",
+318160,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+317318,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Treasure Map/Text/GameObject",
+"name": "TREASURE MAP",
+"zh": "藏宝图",
+"parts": [
+[
+"First Letter (4)",
+314435,
+"T",
+14.0
+],
+[
+"Item Name (4)",
+319211,
+"REASURE",
+9.0
+],
+[
+"First Letter (5)",
+312553,
+"M",
+15.0
+],
+[
+"Item Name (5)",
+313301,
+"AP",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Stopwatch/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+314212,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+312638,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Repellent/Text/GameObject",
+"name": "REPELLENT",
+"zh": "驱虫剂",
+"parts": [
+[
+"First Letter (3)",
+310775,
+"R",
+16.0
+],
+[
+"Item Name (3)",
+311971,
+"EPELLENT",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Telescope/Text/GameObject",
+"name": "TELESCOPE",
+"zh": "望远镜",
+"parts": [
+[
+"First Letter (3)",
+310937,
+"T",
+18.0
+],
+[
+"Item Name (3)",
+310040,
+"ELESCOPE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Watering Can/Text/GameObject",
+"name": "WATERING CAN",
+"zh": "洒水壶",
+"parts": [
+[
+"First Letter (3)",
+311173,
+"W",
+19.0
+],
+[
+"Item Name (3)",
+314750,
+"ATERING",
+11.0
+],
+[
+"First Letter (4)",
+311899,
+"C",
+16.0
+],
+[
+"Item Name (4)",
+320414,
+"AN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Gear Wrench/Text/GameObject",
+"name": "GEAR WRENCH",
+"zh": null,
+"parts": [
+[
+"First Letter (3)",
+317142,
+"G",
+16.0
+],
+[
+"Item Name (3)",
+307724,
+"EAR",
+11.0
+],
+[
+"First Letter (4)",
+318281,
+"W",
+16.0
+],
+[
+"Item Name (4)",
+308465,
+"RENCH",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Hall Pass/Text/GameObject",
+"name": "HALL PASS",
+"zh": "通行证",
+"parts": [
+[
+"First Letter (3)",
+320045,
+"H",
+16.0
+],
+[
+"Item Name (3)",
+308391,
+"ALL",
+11.0
+],
+[
+"First Letter (4)",
+309908,
+"P",
+15.0
+],
+[
+"Item Name (4)",
+315656,
+"ASS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You found Coffers/Text/GameObject",
+"name": "COFFERS MT. HOLLY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+309340,
+"C",
+14.0
+],
+[
+"Item Name (4)",
+318405,
+"OFFERS",
+9.0
+],
+[
+"First Letter (5)",
+315458,
+"M",
+9.0
+],
+[
+"Item Name (5)",
+312412,
+"T.",
+6.0
+],
+[
+"First Letter (6)",
+308887,
+"H",
+13.0
+],
+[
+"Item Name (6)",
+307731,
+"OLLY",
+8.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Microchip 1/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+308115,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+308646,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Microchip 1b/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+312941,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+309381,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Microchip 2/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+315902,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+316783,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Microchip 3/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+307885,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+318573,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Cursed Effigy/Text/GameObject",
+"name": "CURSED EFFIGY YOU FOOLISHLY PICKED UP <COLOR=#FF0000>CURSE MODE</COLOR> IS NOW UNLOCKED.\\N<SIZE=1.5>(ALSO, YOU ARE CURSED!) YOU CAN NOW SELECT <COLOR=#FF0000><B>CURSE MODE</B></COLOR> WHEN\\NSTARTING A NEW GAME FILE.",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+316912,
+"C",
+16.0
+],
+[
+"Item Name (6)",
+318929,
+"URSED",
+11.0
+],
+[
+"First Letter (7)",
+317759,
+"E",
+17.3
+],
+[
+"Item Name (7)",
+311745,
+"FFIGY",
+11.0
+],
+[
+"First Letter (8)",
+313323,
+"You foolishly picked up",
+5.0
+],
+[
+"First Letter (9)",
+312660,
+"\"<color=#FF0000>CURSE MODE</color> is now unlocked.\\n<size=1.5>(also, you are cursed!)\"",
+2.5
+],
+[
+"First Letter (9)",
+308110,
+"\"You can now select <color=#FF0000><b>CURSE MODE</b></color> when\\nstarting a new game file.\"",
+1.8
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Cabinet Key/Text/GameObject",
+"name": "FILE CABINET KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+317151,
+"F",
+14.0
+],
+[
+"Item Name (6)",
+317135,
+"ILE",
+9.0
+],
+[
+"First Letter (5)",
+317410,
+"C",
+16.0
+],
+[
+"Item Name (7)",
+313946,
+"ABINET",
+9.0
+],
+[
+"First Letter (6)",
+314088,
+"K",
+16.0
+],
+[
+"Item Name (8)",
+311358,
+"EY",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Cabinet Key 5/Text/GameObject",
+"name": "FILE CABINET KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+311510,
+"F",
+14.0
+],
+[
+"Item Name (6)",
+314587,
+"ILE",
+9.0
+],
+[
+"First Letter (5)",
+309785,
+"C",
+16.0
+],
+[
+"Item Name (7)",
+309206,
+"ABINET",
+9.0
+],
+[
+"First Letter (6)",
+309102,
+"K",
+16.0
+],
+[
+"Item Name (8)",
+317105,
+"EY",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Paper Crown/Text/GameObject",
+"name": "PAPER CROWN",
+"zh": "纸王冠",
+"parts": [
+[
+"First Letter (6)",
+313151,
+"P",
+16.0
+],
+[
+"Item Name (6)",
+309642,
+"APER",
+10.0
+],
+[
+"First Letter (7)",
+311087,
+"C",
+17.3
+],
+[
+"Item Name (7)",
+318703,
+"ROWN",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Allowance Token/Text/GameObject",
+"name": "ALLOWANCE TOKEN",
+"zh": "零用钱代币",
+"parts": [
+[
+"First Letter (3)",
+315052,
+"A",
+16.0
+],
+[
+"Item Name (3)",
+314361,
+"LLOWANCE",
+11.0
+],
+[
+"First Letter (4)",
+316491,
+"T",
+15.0
+],
+[
+"Item Name (4)",
+311809,
+"OKEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled Electro Magnet/Text/GameObject",
+"name": "POWERED ELECTROMAGNET",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+319460,
+"P",
+17.0
+],
+[
+"Item Name (4)",
+312895,
+"OWERED",
+11.0
+],
+[
+"First Letter (5)",
+312354,
+"E",
+15.0
+],
+[
+"Item Name (5)",
+317695,
+"LECTROMAGNET",
+7.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled Dowsing Rod/Text/GameObject",
+"name": "DOWSING ROD",
+"zh": "探测杖",
+"parts": [
+[
+"First Letter (4)",
+309706,
+"D",
+23.0
+],
+[
+"Item Name (4)",
+316423,
+"OWSING",
+11.0
+],
+[
+"First Letter (5)",
+315312,
+"R",
+15.0
+],
+[
+"Item Name (5)",
+314738,
+"OD",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled power hammer/Text/GameObject",
+"name": "POWER HAMMER",
+"zh": "动力锤",
+"parts": [
+[
+"First Letter (4)",
+312403,
+"P",
+24.0
+],
+[
+"Item Name (4)",
+314516,
+"OWER",
+13.0
+],
+[
+"First Letter (5)",
+312838,
+"H",
+15.0
+],
+[
+"Item Name (5)",
+312117,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled jack hammer/Text/GameObject",
+"name": "JACK HAMMER",
+"zh": "风钻",
+"parts": [
+[
+"First Letter (4)",
+313247,
+"J",
+25.0
+],
+[
+"Item Name (4)",
+320004,
+"ACK",
+16.0
+],
+[
+"First Letter (5)",
+309580,
+"H",
+15.0
+],
+[
+"Item Name (5)",
+310754,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled burning glass/Text/GameObject",
+"name": "BURNING GLASS",
+"zh": "取火镜",
+"parts": [
+[
+"First Letter (4)",
+308295,
+"B",
+20.0
+],
+[
+"Item Name (4)",
+315172,
+"URNING",
+10.0
+],
+[
+"First Letter (5)",
+309334,
+"G",
+15.0
+],
+[
+"Item Name (5)",
+319111,
+"LASS",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled lucky purse/Text/GameObject",
+"name": "LUCKY PURSE",
+"zh": "幸运钱包",
+"parts": [
+[
+"First Letter (4)",
+317011,
+"L",
+20.0
+],
+[
+"Item Name (4)",
+312789,
+"UCKY",
+10.0
+],
+[
+"First Letter (5)",
+315288,
+"P",
+15.0
+],
+[
+"Item Name (5)",
+307304,
+"URSE",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled detector shovel/Text/GameObject",
+"name": "DETECTOR SHOVEL",
+"zh": "探测铲",
+"parts": [
+[
+"First Letter (4)",
+314719,
+"D",
+20.0
+],
+[
+"Item Name (4)",
+316498,
+"ETECTOR",
+10.0
+],
+[
+"First Letter (5)",
+313430,
+"S",
+15.0
+],
+[
+"Item Name (5)",
+319790,
+"HOVEL",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You assembled pick sound amplifier/Text/GameObject",
+"name": "PICK SOUND AMPLIFIER",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+318983,
+"P",
+20.0
+],
+[
+"Item Name (4)",
+316521,
+"ICK",
+10.0
+],
+[
+"First Letter (6)",
+316996,
+"S",
+12.0
+],
+[
+"Item Name (6)",
+319572,
+"OUND",
+10.0
+],
+[
+"First Letter (5)",
+318628,
+"A",
+15.0
+],
+[
+"Item Name (5)",
+318069,
+"MPLIFIER",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Emerald Bracelet/Text/GameObject",
+"name": "EMERALD BRACELET",
+"zh": "翡翠手镯",
+"parts": [
+[
+"First Letter",
+315557,
+"E",
+16.0
+],
+[
+"Item Name",
+316756,
+"MERALD",
+11.0
+],
+[
+"First Letter (1)",
+312349,
+"B",
+15.0
+],
+[
+"Item Name (1)",
+317794,
+"RACELET",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Moon Pendant/Text/GameObject",
+"name": "MOON PENDANT",
+"zh": "月亮吊坠",
+"parts": [
+[
+"First Letter",
+310832,
+"M",
+15.0
+],
+[
+"Item Name",
+315974,
+"OON",
+11.0
+],
+[
+"First Letter (1)",
+320160,
+"P",
+18.0
+],
+[
+"Item Name (1)",
+311109,
+"ENDANT",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Chronograph/Text/GameObject",
+"name": "CHRONOGRAPH",
+"zh": "计时表",
+"parts": [
+[
+"First Letter",
+309192,
+"C",
+16.0
+],
+[
+"Item Name",
+308992,
+"HRONOGRAPH",
+8.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Ornate Compass/Text/GameObject",
+"name": "DRAFTING COMPASS",
+"zh": "绘图圆规",
+"parts": [
+[
+"First Letter",
+312320,
+"D",
+17.0
+],
+[
+"Item Name",
+315325,
+"RAFTING",
+11.0
+],
+[
+"First Letter (1)",
+315105,
+"C",
+15.0
+],
+[
+"Item Name (1)",
+319090,
+"OMPASS",
+9.5
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Master Key/Text/GameObject",
+"name": "MASTER KEY",
+"zh": "万能钥匙",
+"parts": [
+[
+"First Letter (6)",
+314094,
+"M",
+13.0
+],
+[
+"Item Name (6)",
+319140,
+"ASTER",
+9.0
+],
+[
+"First Letter (7)",
+309661,
+"K",
+15.0
+],
+[
+"Item Name (7)",
+316633,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Silver Spoon/Text/GameObject",
+"name": "SILVER SPOON",
+"zh": "银汤匙",
+"parts": [
+[
+"First Letter",
+315014,
+"S",
+16.0
+],
+[
+"Item Name",
+314230,
+"ILVER",
+11.0
+],
+[
+"First Letter (1)",
+310276,
+"S",
+15.0
+],
+[
+"Item Name (1)",
+309013,
+"POON",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/'You Bought Lock Pick '/Text/GameObject",
+"name": "LOCK PICK",
+"zh": "撬锁器",
+"parts": [
+[
+"First Letter (6)",
+316816,
+"L",
+16.0
+],
+[
+"Item Name (7)",
+314130,
+"OCK",
+11.0
+],
+[
+"First Letter (7)",
+308556,
+"P",
+17.3
+],
+[
+"Item Name (9)",
+309165,
+"ICK",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Prism Key/GameObject",
+"name": "PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+318382,
+"P",
+17.0
+],
+[
+"Item Name (6)",
+308308,
+"R<color=#9877FA>I</color><color=#E92434>S</color><color=#D0D25C>M</color>",
+11.0
+],
+[
+"First Letter (7)",
+310133,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+309563,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+312642,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+313705,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+307926,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+316229,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+312951,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+312487,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+315804,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+315653,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+313363,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+312497,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/'You Bought Key 46 '/Text/GameObject",
+"name": "A SANCTUM KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (9)",
+317707,
+"A",
+4.0
+],
+[
+"First Letter (10)",
+317651,
+"S",
+16.0
+],
+[
+"Item Name (7)",
+314311,
+"ANCTUM",
+9.0
+],
+[
+"First Letter (11)",
+314850,
+"KEY",
+12.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Broken Lever/Text/GameObject",
+"name": "BROKEN LEVER",
+"zh": " 断裂的拉杆",
+"parts": [
+[
+"First Letter (2)",
+312607,
+"B",
+16.0
+],
+[
+"Item Name (2)",
+309331,
+"ROKEN",
+11.0
+],
+[
+"First Letter (3)",
+317588,
+"L",
+17.3
+],
+[
+"Item Name (3)",
+307669,
+"EVER",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Turnip/Text/GameObject",
+"name": "TURNIP",
+"zh": null,
+"parts": [
+[
+"First Letter (2)",
+308542,
+"T",
+16.0
+],
+[
+"Item Name (2)",
+313515,
+"URNIP",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Gem/Text/GameObject",
+"name": "GEM",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+317487,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+312869,
+"EM",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 2 Gems/Text/GameObject",
+"name": "GEMS",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+314329,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+314689,
+"EMS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 3 Gems/Text/GameObject",
+"name": "GEMS",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+312167,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+311976,
+"EMS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a coin/Text/GameObject",
+"name": "COIN",
+"zh": "硬币",
+"parts": [
+[
+"First Letter (2)",
+318035,
+"C",
+16.0
+],
+[
+"Item Name (2)",
+311289,
+"OIN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a few coins/Text/GameObject",
+"name": "COINS",
+"zh": "硬币",
+"parts": [
+[
+"First Letter (2)",
+310553,
+"C",
+16.0
+],
+[
+"Item Name (2)",
+319755,
+"OINS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a key/Text/GameObject",
+"name": "KEY",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+316304,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+318164,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 2 keys/Text/GameObject",
+"name": "KEYS",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+320164,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+314600,
+"EYS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 3 keys/Text/GameObject",
+"name": "KEYS",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+318861,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+313651,
+"EYS",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+313774,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+311738,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+311717,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+308049,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up  Key 233/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (14)",
+308815,
+"D",
+12.0
+],
+[
+"Item Name (14)",
+317649,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (15)",
+307316,
+"B",
+12.0
+],
+[
+"Item Name (15)",
+307421,
+"OX",
+9.0
+],
+[
+"First Letter (16)",
+310774,
+"K",
+17.0
+],
+[
+"Item Name (16)",
+316140,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Key 304/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+313642,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+315618,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+318903,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+311482,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+309133,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+312979,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Key 370/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320118,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+316018,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+311185,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+319772,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+320221,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+309048,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Treasure Map/Text/GameObject",
+"name": "TREASURE MAP",
+"zh": "藏宝图",
+"parts": [
+[
+"First Letter (4)",
+316290,
+"T",
+14.0
+],
+[
+"Item Name (4)",
+315831,
+"REASURE",
+9.0
+],
+[
+"First Letter (5)",
+309170,
+"M",
+15.0
+],
+[
+"Item Name (5)",
+312323,
+"AP",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Ivory Dice/Text/old dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+318312,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315692,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+311098,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+317009,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+310068,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Ivory Dice/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+314231,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+320285,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310695,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+317587,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+318693,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Ivory Dice/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+311369,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318935,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+314964,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310825,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+316173,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Ivory Dice/Text/reroll dice",
+"name": "IVORY DIE",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+317250,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318318,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+307699,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+314949,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+316389,
+"IE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 2 Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+313911,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+317859,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+313041,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308957,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+311426,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up 3 Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+319221,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+310467,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+319252,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+318131,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+317581,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+309167,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+315098,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+315990,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+319283,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+307875,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+313468,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a boot/Text/GameObject",
+"name": "OLD SHOE",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+312465,
+"O",
+12.0
+],
+[
+"Item Name (17)",
+318772,
+"LD",
+9.0
+],
+[
+"First Letter (18)",
+318100,
+"S",
+12.0
+],
+[
+"Item Name (18)",
+320341,
+"HOE",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a can/Text/GameObject",
+"name": "OLD CAN TIN",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+319669,
+"O",
+12.0
+],
+[
+"Item Name (17)",
+307426,
+"LD",
+7.3
+],
+[
+"First Letter (18)",
+314167,
+"C",
+12.0
+],
+[
+"Item Name (18)",
+317498,
+"AN",
+9.0
+],
+[
+"First Letter (19)",
+313377,
+"T",
+12.0
+],
+[
+"Item Name (19)",
+309601,
+"IN",
+7.3
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a rock/Text/GameObject",
+"name": "ROCK",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+308486,
+"R",
+12.0
+],
+[
+"Item Name (17)",
+314834,
+"OCK",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up pebbles/Text/GameObject",
+"name": "PEBBLES",
+"zh": "鹅卵石",
+"parts": [
+[
+"First Letter (17)",
+314865,
+"P",
+12.0
+],
+[
+"Item Name (17)",
+314767,
+"EBBLES",
+9.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a brick/Text/GameObject",
+"name": "BRICK",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+314817,
+"B",
+15.0
+],
+[
+"Item Name (17)",
+318421,
+"RICK",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a nail/Text/GameObject",
+"name": "NAIL",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320173,
+"N",
+15.0
+],
+[
+"Item Name (17)",
+312023,
+"AIL",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Scrap/Text/GameObject",
+"name": "SCRAP PAPEROF",
+"zh": null,
+"parts": [
+[
+"First Letter (2)",
+319448,
+"S",
+16.0
+],
+[
+"Item Name (2)",
+318589,
+"CRAP",
+11.0
+],
+[
+"First Letter (3)",
+319947,
+"P",
+17.3
+],
+[
+"Item Name (3)",
+313005,
+"APER",
+11.0
+],
+[
+"Item Name (4)",
+318163,
+"OF",
+7.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Floorplan/Text/GameObject",
+"name": "FLOORPLAN",
+"zh": "平面图",
+"parts": [
+[
+"First Letter (2)",
+308583,
+"F",
+12.0
+],
+[
+"Item Name (2)",
+313686,
+"LOORPLAN",
+8.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Morning Star/Text/GameObject",
+"name": "MORNING STAR",
+"zh": "晨星",
+"parts": [
+[
+"First Letter (4)",
+309796,
+"M",
+16.0
+],
+[
+"Item Name (4)",
+309978,
+"ORNING",
+11.0
+],
+[
+"First Letter (5)",
+307448,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+307714,
+"TAR",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought The Axe/Text/GameObject",
+"name": "THE AXE",
+"zh": "斧头",
+"parts": [
+[
+"First Letter (4)",
+320226,
+"T",
+13.0
+],
+[
+"Item Name (4)",
+313278,
+"HE",
+8.0
+],
+[
+"First Letter (5)",
+308703,
+"A",
+17.3
+],
+[
+"Item Name (5)",
+320360,
+"XE",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Torch/Text/GameObject",
+"name": "TORCH",
+"zh": "火炬",
+"parts": [
+[
+"First Letter (4)",
+317343,
+"T",
+18.0
+],
+[
+"Item Name (4)",
+311861,
+"ORCH",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Bought Knight's Shield/Text/GameObject",
+"name": "KNIGHT’S SHIELD",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+310570,
+"K",
+18.0
+],
+[
+"Item Name (4)",
+316753,
+"NIGHT’S",
+11.0
+],
+[
+"First Letter (5)",
+312724,
+"S",
+18.0
+],
+[
+"Item Name (5)",
+311604,
+"HIELD",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Picked Up Statue 8/Text/GameObject",
+"name": "TELESCOPE",
+"zh": "望远镜",
+"parts": [
+[
+"First Letter (3)",
+318003,
+"T",
+18.0
+],
+[
+"Item Name (3)",
+317342,
+"ELESCOPE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Royal Scepter/Text/GameObject",
+"name": "ROYAL SCEPTER",
+"zh": "皇家权杖",
+"parts": [
+[
+"First Letter (6)",
+313274,
+"R",
+16.0
+],
+[
+"Item Name (6)",
+316817,
+"OYAL",
+10.0
+],
+[
+"First Letter (7)",
+311966,
+"S",
+17.3
+],
+[
+"Item Name (7)",
+313358,
+"CEPTER",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Knight's Shield/Text/GameObject",
+"name": "KNIGHT’S SHIELD",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+319334,
+"K",
+18.0
+],
+[
+"Item Name (4)",
+318790,
+"NIGHT’S",
+11.0
+],
+[
+"First Letter (5)",
+319746,
+"S",
+18.0
+],
+[
+"Item Name (5)",
+319798,
+"HIELD",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Stop Watch/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+320181,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+313275,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up a Wind Up Key/Text/GameObject",
+"name": "WIND   UP- KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+317113,
+"W",
+16.0
+],
+[
+"Item Name (6)",
+312033,
+"IND   UP",
+11.0
+],
+[
+"Item Name (8)",
+307992,
+"'-'",
+6.0
+],
+[
+"First Letter (7)",
+307294,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+315122,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Dug Up Allowance Token/Text/GameObject",
+"name": "ALLOWANCE TOKEN",
+"zh": "零用钱代币",
+"parts": [
+[
+"First Letter (3)",
+307880,
+"A",
+16.0
+],
+[
+"Item Name (3)",
+307781,
+"LLOWANCE",
+11.0
+],
+[
+"First Letter (4)",
+316649,
+"T",
+15.0
+],
+[
+"Item Name (4)",
+319847,
+"OKEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Crown of the Blueprints/Text/GameObject",
+"name": "CROWNOF THE",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+310745,
+"C",
+13.0
+],
+[
+"Item Name (6)",
+318767,
+"ROWN",
+8.0
+],
+[
+"Item Name (7)",
+312072,
+"OF THE",
+3.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found The Key of Aries/Text/GameObject",
+"name": "KEY ARIESOF",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+314093,
+"K",
+15.0
+],
+[
+"Item Name (6)",
+319103,
+"EY",
+8.0
+],
+[
+"First Letter (6)_1",
+317950,
+"A",
+20.0
+],
+[
+"Item Name (6)_1",
+318066,
+"RIES",
+12.0
+],
+[
+"Item Name (7)",
+316481,
+"OF",
+3.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Die/Text/GameObject",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+307402,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+317213,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310502,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+307824,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+311975,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Die/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308719,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+316024,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+315872,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+313129,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319651,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Die/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+313065,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315392,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+311958,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310137,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319737,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Ivory Die/Text/reroll dice",
+"name": "IVORY DIE",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+318491,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+308244,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310806,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308656,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319399,
+"IE",
+11.0
+]
+]
+},
+{
+"item": "You Found Text",
+"group": "/You Found Text/You Found Stopwatch_CoatCheck/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+314051,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+309344,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up 2 keys",
+"group": "/You Dug Up 2 keys/Text/GameObject",
+"name": "KEYS",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+320164,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+314600,
+"EYS",
+11.0
+]
+]
+},
+{
+"item": "You Found Key 149",
+"group": "/You Found Key 149/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (11)",
+312625,
+"D",
+12.0
+],
+[
+"Item Name (11)",
+311755,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (12)",
+311338,
+"B",
+12.0
+],
+[
+"Item Name (12)",
+310741,
+"OX",
+9.0
+],
+[
+"First Letter (13)",
+315688,
+"K",
+17.0
+],
+[
+"Item Name (13)",
+313035,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Trophy of Wealth",
+"group": "/You Found Trophy of Wealth/Text/GameObject",
+"name": "THE TROPHY OF WEALTH",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+317275,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+316883,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+312090,
+"ROPHY OF",
+9.0
+],
+[
+"First Letter (4)",
+316948,
+"W",
+13.0
+],
+[
+"Item Name (5)",
+318157,
+"EALTH",
+8.0
+]
+]
+},
+{
+"item": "You Found Car Keys",
+"group": "/You Found Car Keys/Text/GameObject",
+"name": "CAR KEYS",
+"zh": "车钥匙",
+"parts": [
+[
+"First Letter (11)",
+320152,
+"C",
+16.0
+],
+[
+"Item Name (11)",
+310605,
+"AR",
+11.0
+],
+[
+"First Letter (12)",
+318689,
+"K",
+14.0
+],
+[
+"Item Name (12)",
+310599,
+"EYS",
+9.0
+]
+]
+},
+{
+"item": "You Bought The Axe",
+"group": "/You Bought The Axe/Text/GameObject",
+"name": "THE AXE",
+"zh": "斧头",
+"parts": [
+[
+"First Letter (4)",
+320226,
+"T",
+13.0
+],
+[
+"Item Name (4)",
+313278,
+"HE",
+8.0
+],
+[
+"First Letter (5)",
+308703,
+"A",
+17.3
+],
+[
+"Item Name (5)",
+320360,
+"XE",
+10.0
+]
+]
+},
+{
+"item": "You Bought Prism Key",
+"group": "/You Bought Prism Key/GameObject",
+"name": "PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+318382,
+"P",
+17.0
+],
+[
+"Item Name (6)",
+308308,
+"R<color=#9877FA>I</color><color=#E92434>S</color><color=#D0D25C>M</color>",
+11.0
+],
+[
+"First Letter (7)",
+310133,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+309563,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Metal Detector",
+"group": "/You Found Metal Detector/Text/GameObject",
+"name": "METAL DETECTOR",
+"zh": "金属探测器",
+"parts": [
+[
+"First Letter (4)",
+307609,
+"M",
+15.0
+],
+[
+"Item Name (4)",
+307348,
+"ETAL",
+11.0
+],
+[
+"First Letter (5)",
+313431,
+"D",
+14.0
+],
+[
+"Item Name (5)",
+312704,
+"ETECTOR",
+9.0
+]
+]
+},
+{
+"item": "You Bought Torch",
+"group": "/You Bought Torch/Text/GameObject",
+"name": "TORCH",
+"zh": "火炬",
+"parts": [
+[
+"First Letter (4)",
+317343,
+"T",
+18.0
+],
+[
+"Item Name (4)",
+311861,
+"ORCH",
+11.0
+]
+]
+},
+{
+"item": "You Found Secret Garden Key",
+"group": "/You Found Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+318024,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+317991,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+314796,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+315258,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+312977,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+308930,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Microchip 1b",
+"group": "/You Found Microchip 1b/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+312941,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+309381,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Trophy of Sigils",
+"group": "/You Found Trophy of Sigils/Text/GameObject",
+"name": "THE TROPHY OF SIGILS",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+309036,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+317547,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+310975,
+"ROPHY OF",
+9.0
+],
+[
+"First Letter (4)",
+311699,
+"S",
+15.0
+],
+[
+"Item Name (5)",
+312315,
+"IGILS",
+10.0
+]
+]
+},
+{
+"item": "You Found Allowance Token",
+"group": "/You Found Allowance Token/Text/GameObject",
+"name": "ALLOWANCE TOKEN",
+"zh": "零用钱代币",
+"parts": [
+[
+"First Letter (3)",
+315052,
+"A",
+16.0
+],
+[
+"Item Name (3)",
+314361,
+"LLOWANCE",
+11.0
+],
+[
+"First Letter (4)",
+316491,
+"T",
+15.0
+],
+[
+"Item Name (4)",
+311809,
+"OKEN",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a rock",
+"group": "/You Dug Up a rock/Text/GameObject",
+"name": "ROCK",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+308486,
+"R",
+12.0
+],
+[
+"Item Name (17)",
+314834,
+"OCK",
+9.0
+]
+]
+},
+{
+"item": "You Found Coin Purse",
+"group": "/You Found Coin Purse/Text/GameObject",
+"name": "COIN PURSE",
+"zh": "零钱包",
+"parts": [
+[
+"First Letter (4)",
+310669,
+"C",
+20.0
+],
+[
+"Item Name (4)",
+317010,
+"OIN",
+11.0
+],
+[
+"First Letter (5)",
+311644,
+"P",
+15.0
+],
+[
+"Item Name (5)",
+315204,
+"URSE",
+11.0
+]
+]
+},
+{
+"item": "You Found Microchip 2",
+"group": "/You Found Microchip 2/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+315902,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+316783,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You assembled power hammer",
+"group": "/You assembled power hammer/Text/GameObject",
+"name": "POWER HAMMER",
+"zh": "动力锤",
+"parts": [
+[
+"First Letter (4)",
+312403,
+"P",
+24.0
+],
+[
+"Item Name (4)",
+314516,
+"OWER",
+13.0
+],
+[
+"First Letter (5)",
+312838,
+"H",
+15.0
+],
+[
+"Item Name (5)",
+312117,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You assembled lucky purse",
+"group": "/You assembled lucky purse/Text/GameObject",
+"name": "LUCKY PURSE",
+"zh": "幸运钱包",
+"parts": [
+[
+"First Letter (4)",
+317011,
+"L",
+20.0
+],
+[
+"Item Name (4)",
+312789,
+"UCKY",
+10.0
+],
+[
+"First Letter (5)",
+315288,
+"P",
+15.0
+],
+[
+"Item Name (5)",
+307304,
+"URSE",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up a Floorplan",
+"group": "/You Dug Up a Floorplan/Text/GameObject",
+"name": "FLOORPLAN",
+"zh": "平面图",
+"parts": [
+[
+"First Letter (2)",
+308583,
+"F",
+12.0
+],
+[
+"Item Name (2)",
+313686,
+"LOORPLAN",
+8.0
+]
+]
+},
+{
+"item": "You Dug Up 3 Gems",
+"group": "/You Dug Up 3 Gems/Text/GameObject",
+"name": "GEMS",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+312167,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+311976,
+"EMS",
+11.0
+]
+]
+},
+{
+"item": "You Found Cabinet Key",
+"group": "/You Found Cabinet Key/Text/GameObject",
+"name": "FILE CABINET KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+317151,
+"F",
+14.0
+],
+[
+"Item Name (6)",
+317135,
+"ILE",
+9.0
+],
+[
+"First Letter (5)",
+317410,
+"C",
+16.0
+],
+[
+"Item Name (7)",
+313946,
+"ABINET",
+9.0
+],
+[
+"First Letter (6)",
+314088,
+"K",
+16.0
+],
+[
+"Item Name (8)",
+311358,
+"EY",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up 2 Gems",
+"group": "/You Dug Up 2 Gems/Text/GameObject",
+"name": "GEMS",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+314329,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+314689,
+"EMS",
+11.0
+]
+]
+},
+{
+"item": "You Found Key 304",
+"group": "/You Found Key 304/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320123,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+309470,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+315154,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+320357,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+319382,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+317659,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Bought Silver Key",
+"group": "/You Bought Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+315804,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+315653,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+313363,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+312497,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a coin",
+"group": "/You Dug Up a coin/Text/GameObject",
+"name": "COIN",
+"zh": "硬币",
+"parts": [
+[
+"First Letter (2)",
+318035,
+"C",
+16.0
+],
+[
+"Item Name (2)",
+311289,
+"OIN",
+11.0
+]
+]
+},
+{
+"item": "You Found Logical Trophy",
+"group": "/You Found Logical Trophy/Text/GameObject",
+"name": "A LOGICAL TROPHY",
+"zh": "逻辑奖杯",
+"parts": [
+[
+"Item Name (2)",
+309917,
+"A",
+7.0
+],
+[
+"First Letter (3)",
+314680,
+"L",
+17.3
+],
+[
+"Item Name (3)",
+307713,
+"OGICAL",
+9.0
+],
+[
+"First Letter (4)",
+314430,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+308906,
+"ROPHY",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up Allowance Token",
+"group": "/You Dug Up Allowance Token/Text/GameObject",
+"name": "ALLOWANCE TOKEN",
+"zh": "零用钱代币",
+"parts": [
+[
+"First Letter (3)",
+307880,
+"A",
+16.0
+],
+[
+"Item Name (3)",
+307781,
+"LLOWANCE",
+11.0
+],
+[
+"First Letter (4)",
+316649,
+"T",
+15.0
+],
+[
+"Item Name (4)",
+319847,
+"OKEN",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Broken Lever",
+"group": "/You Dug Up Broken Lever/Text/GameObject",
+"name": "BROKEN LEVER",
+"zh": " 断裂的拉杆",
+"parts": [
+[
+"First Letter (2)",
+312607,
+"B",
+16.0
+],
+[
+"Item Name (2)",
+309331,
+"ROKEN",
+11.0
+],
+[
+"First Letter (3)",
+317588,
+"L",
+17.3
+],
+[
+"Item Name (3)",
+307669,
+"EVER",
+11.0
+]
+]
+},
+{
+"item": "You Bought Shovel",
+"group": "/You Bought Shovel/Text/GameObject",
+"name": "SHOVEL",
+"zh": "铲子",
+"parts": [
+[
+"First Letter (3)",
+315335,
+"S",
+18.0
+],
+[
+"Item Name (3)",
+316712,
+"HOVEL",
+14.0
+]
+]
+},
+{
+"item": "You Found Coupon Book",
+"group": "/You Found Coupon Book/Text/GameObject",
+"name": "COUPON BOOK",
+"zh": "优惠券册",
+"parts": [
+[
+"First Letter (6)",
+309823,
+"C",
+20.0
+],
+[
+"Item Name (6)",
+318396,
+"OUPON",
+11.0
+],
+[
+"First Letter (7)",
+315706,
+"B",
+15.0
+],
+[
+"Item Name (7)",
+317397,
+"OOK",
+11.0
+]
+]
+},
+{
+"item": "You Bought Sleep Mask",
+"group": "/You Bought Sleep Mask/Text/GameObject",
+"name": "SLEEP MASK",
+"zh": "眼罩",
+"parts": [
+[
+"First Letter (6)",
+313593,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+313936,
+"LEEP",
+11.0
+],
+[
+"First Letter (7)",
+309291,
+"M",
+17.3
+],
+[
+"Item Name (7)",
+310346,
+"ASK",
+10.0
+]
+]
+},
+{
+"item": "You Found Key 370",
+"group": "/You Found Key 370/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+316378,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+316143,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+311851,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+320086,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+314676,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+310334,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Microchip 1",
+"group": "/You Found Microchip 1/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+308115,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+308646,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Found Watering Can",
+"group": "/You Found Watering Can/Text/GameObject",
+"name": "WATERING CAN",
+"zh": "洒水壶",
+"parts": [
+[
+"First Letter (3)",
+311173,
+"W",
+19.0
+],
+[
+"Item Name (3)",
+314750,
+"ATERING",
+11.0
+],
+[
+"First Letter (4)",
+311899,
+"C",
+16.0
+],
+[
+"Item Name (4)",
+320414,
+"AN",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up 3 Ivory Dice",
+"group": "/You Dug Up 3 Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+319221,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+310467,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+319252,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+318131,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+317581,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a Wind Up Key",
+"group": "/You Dug Up a Wind Up Key/Text/GameObject",
+"name": "WIND   UP- KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+317113,
+"W",
+16.0
+],
+[
+"Item Name (6)",
+312033,
+"IND   UP",
+11.0
+],
+[
+"Item Name (8)",
+307992,
+"'-'",
+6.0
+],
+[
+"First Letter (7)",
+307294,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+315122,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Dug Up Secret Garden Key",
+"group": "/You Dug Up Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+309167,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+315098,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+315990,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+319283,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+307875,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+313468,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Found Sledge Hammer",
+"group": "/You Found Sledge Hammer/Text/GameObject",
+"name": "SLEDGE HAMMER",
+"zh": "大锤",
+"parts": [
+[
+"First Letter (4)",
+317852,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+318816,
+"LEDGE",
+11.0
+],
+[
+"First Letter (5)",
+314547,
+"H",
+17.3
+],
+[
+"Item Name (5)",
+309055,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Battery Pack",
+"group": "/You Found Battery Pack/Text/GameObject",
+"name": "BATTERY PACK",
+"zh": "电池组",
+"parts": [
+[
+"First Letter (4)",
+309551,
+"B",
+16.0
+],
+[
+"Item Name (4)",
+320388,
+"A",
+11.0
+],
+[
+"Item Name (6)",
+310395,
+"TTER",
+11.0
+],
+[
+"Item Name (7)",
+307752,
+"Y",
+11.0
+],
+[
+"First Letter (5)",
+316919,
+"P",
+17.3
+],
+[
+"Item Name (5)",
+307813,
+"ACK",
+11.0
+]
+]
+},
+{
+"item": "You found Coffers",
+"group": "/You found Coffers/Text/GameObject",
+"name": "COFFERS MT. HOLLY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+309340,
+"C",
+14.0
+],
+[
+"Item Name (4)",
+318405,
+"OFFERS",
+9.0
+],
+[
+"First Letter (5)",
+315458,
+"M",
+9.0
+],
+[
+"Item Name (5)",
+312412,
+"T.",
+6.0
+],
+[
+"First Letter (6)",
+308887,
+"H",
+13.0
+],
+[
+"Item Name (6)",
+307731,
+"OLLY",
+8.0
+]
+]
+},
+{
+"item": "You assembled detector shovel",
+"group": "/You assembled detector shovel/Text/GameObject",
+"name": "DETECTOR SHOVEL",
+"zh": "探测铲",
+"parts": [
+[
+"First Letter (4)",
+314719,
+"D",
+20.0
+],
+[
+"Item Name (4)",
+316498,
+"ETECTOR",
+10.0
+],
+[
+"First Letter (5)",
+313430,
+"S",
+15.0
+],
+[
+"Item Name (5)",
+319790,
+"HOVEL",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up Silver Key",
+"group": "/You Dug Up Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+313774,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+311738,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+311717,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+308049,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Basement Key",
+"group": "/You Found Basement Key/Text/GameObject",
+"name": "BASEMENT KEY",
+"zh": "地下室钥匙",
+"parts": [
+[
+"First Letter (6)",
+312358,
+"B",
+16.0
+],
+[
+"Item Name (6)",
+319659,
+"ASEMENT",
+9.0
+],
+[
+"First Letter (7)",
+310529,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+311766,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Gear Wrench",
+"group": "/You Found Gear Wrench/Text/GameObject",
+"name": "GEAR WRENCH",
+"zh": null,
+"parts": [
+[
+"First Letter (3)",
+317142,
+"G",
+16.0
+],
+[
+"Item Name (3)",
+307724,
+"EAR",
+11.0
+],
+[
+"First Letter (4)",
+318281,
+"W",
+16.0
+],
+[
+"Item Name (4)",
+308465,
+"RENCH",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up 3 keys",
+"group": "/You Dug Up 3 keys/Text/GameObject",
+"name": "KEYS",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+318861,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+313651,
+"EYS",
+11.0
+]
+]
+},
+{
+"item": "You Bought Compass",
+"group": "/You Bought Compass/Text/GameObject",
+"name": "COMPASS",
+"zh": "罗盘",
+"parts": [
+[
+"First Letter (3)",
+311786,
+"C",
+16.0
+],
+[
+"Item Name (3)",
+312067,
+"OMP",
+11.0
+],
+[
+"Item Name (3)_1",
+307399,
+"A",
+11.0
+],
+[
+"Item Name (3)_2",
+319799,
+"SS",
+11.0
+]
+]
+},
+{
+"item": "You Found Drafting Trophy",
+"group": "/You Found Drafting Trophy/Text/GameObject",
+"name": "THE TROPHY DRAFTING",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+313264,
+"THE",
+5.0
+],
+[
+"First Letter (3)",
+318409,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+311980,
+"ROPHY",
+9.0
+],
+[
+"First Letter (4)",
+316840,
+"D",
+13.0
+],
+[
+"Item Name (5)",
+311875,
+"RAFTING",
+9.0
+]
+]
+},
+{
+"item": "You Found The Key of Aries",
+"group": "/You Found The Key of Aries/Text/GameObject",
+"name": "KEY ARIESOF",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+314093,
+"K",
+15.0
+],
+[
+"Item Name (6)",
+319103,
+"EY",
+8.0
+],
+[
+"First Letter (6)_1",
+317950,
+"A",
+20.0
+],
+[
+"Item Name (6)_1",
+318066,
+"RIES",
+12.0
+],
+[
+"Item Name (7)",
+316481,
+"OF",
+3.0
+]
+]
+},
+{
+"item": "You Found Keycard",
+"group": "/You Found Keycard/Text/GameObject",
+"name": "KEYCARD",
+"zh": " 门禁卡",
+"parts": [
+[
+"First Letter (2)",
+310691,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+315192,
+"EYCARD",
+11.0
+]
+]
+},
+{
+"item": "You Found Broken Lever",
+"group": "/You Found Broken Lever/Text/GameObject",
+"name": "BROKEN LEVER",
+"zh": " 断裂的拉杆",
+"parts": [
+[
+"First Letter (2)",
+318355,
+"B",
+16.0
+],
+[
+"Item Name (2)",
+309573,
+"ROKEN",
+11.0
+],
+[
+"First Letter (3)",
+309617,
+"L",
+17.3
+],
+[
+"Item Name (3)",
+316069,
+"EVER",
+11.0
+]
+]
+},
+{
+"item": "You Bought Secret Garden Key",
+"group": "/You Bought Secret Garden Key/Text/GameObject",
+"name": "KEY SECRET GARDEN",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+312642,
+"K",
+13.0
+],
+[
+"Item Name (8)",
+313705,
+"EY",
+9.0
+],
+[
+"First Letter (9)",
+307926,
+"S",
+17.3
+],
+[
+"Item Name (9)",
+316229,
+"ECRET",
+11.0
+],
+[
+"First Letter (10)",
+312951,
+"G",
+17.0
+],
+[
+"Item Name (10)",
+312487,
+"ARDEN",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Treasure Map",
+"group": "/You Dug Up Treasure Map/Text/GameObject",
+"name": "TREASURE MAP",
+"zh": "藏宝图",
+"parts": [
+[
+"First Letter (4)",
+316290,
+"T",
+14.0
+],
+[
+"Item Name (4)",
+315831,
+"REASURE",
+9.0
+],
+[
+"First Letter (5)",
+309170,
+"M",
+15.0
+],
+[
+"Item Name (5)",
+312323,
+"AP",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Dice",
+"group": "/You Found Ivory Dice/Text/GameObject",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308376,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318603,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+308305,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308155,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+313680,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Dice",
+"group": "/You Found Ivory Dice/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+317946,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+313657,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310857,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310480,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+312948,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Dice",
+"group": "/You Found Ivory Dice/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308259,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+307825,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+312486,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+314912,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+309585,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Dice",
+"group": "/You Found Ivory Dice/Text/reroll dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+315776,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315303,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+315039,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+309911,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+309603,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Key 233",
+"group": "/You Found Key 233/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (14)",
+314782,
+"D",
+12.0
+],
+[
+"Item Name (14)",
+317732,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (15)",
+308230,
+"B",
+12.0
+],
+[
+"Item Name (15)",
+320128,
+"OX",
+9.0
+],
+[
+"First Letter (16)",
+307623,
+"K",
+17.0
+],
+[
+"Item Name (16)",
+318678,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Key 46",
+"group": "/You Found Key 46/Text/GameObject",
+"name": "A SANCTUM K EY",
+"zh": null,
+"parts": [
+[
+"First Letter (8)",
+315131,
+"A",
+4.0
+],
+[
+"First Letter (6)",
+313637,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+309414,
+"ANCTUM",
+9.0
+],
+[
+"First Letter (7)",
+309771,
+"K",
+16.0
+],
+[
+"First Letter (7)_1",
+318630,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Dug Up a few coins",
+"group": "/You Dug Up a few coins/Text/GameObject",
+"name": "COINS",
+"zh": "硬币",
+"parts": [
+[
+"First Letter (2)",
+310553,
+"C",
+16.0
+],
+[
+"Item Name (2)",
+319755,
+"OINS",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a Turnip",
+"group": "/You Dug Up a Turnip/Text/GameObject",
+"name": "TURNIP",
+"zh": null,
+"parts": [
+[
+"First Letter (2)",
+308542,
+"T",
+16.0
+],
+[
+"Item Name (2)",
+313515,
+"URNIP",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a key",
+"group": "/You Dug Up a key/Text/GameObject",
+"name": "KEY",
+"zh": "钥匙",
+"parts": [
+[
+"First Letter (2)",
+316304,
+"K",
+16.0
+],
+[
+"Item Name (2)",
+318164,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Running Shoes",
+"group": "/You Found Running Shoes/Text/GameObject",
+"name": "RUNNING SHOES",
+"zh": "跑鞋",
+"parts": [
+[
+"First Letter (4)",
+311656,
+"R",
+16.0
+],
+[
+"Item Name (4)",
+319260,
+"UNNING",
+11.0
+],
+[
+"First Letter (5)",
+308758,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+309361,
+"HOES",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up  Key 233",
+"group": "/You Dug Up  Key 233/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (14)",
+308815,
+"D",
+12.0
+],
+[
+"Item Name (14)",
+317649,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (15)",
+307316,
+"B",
+12.0
+],
+[
+"Item Name (15)",
+307421,
+"OX",
+9.0
+],
+[
+"First Letter (16)",
+310774,
+"K",
+17.0
+],
+[
+"Item Name (16)",
+316140,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Ivory Dice",
+"group": "/You Dug Up Ivory Dice/Text/old dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+318312,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315692,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+311098,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+317009,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+310068,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Ivory Dice",
+"group": "/You Dug Up Ivory Dice/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+314231,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+320285,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310695,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+317587,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+318693,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Ivory Dice",
+"group": "/You Dug Up Ivory Dice/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+311369,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318935,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+314964,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310825,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+316173,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Ivory Dice",
+"group": "/You Dug Up Ivory Dice/Text/reroll dice",
+"name": "IVORY DIE",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+317250,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+318318,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+307699,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+314949,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+316389,
+"IE",
+11.0
+]
+]
+},
+{
+"item": "You Found Key 8",
+"group": "/You Found Key 8/Text/GameObject",
+"name": "KEY 8",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+314222,
+"K",
+13.0
+],
+[
+"Item Name (6)",
+319704,
+"EY",
+11.0
+],
+[
+"First Letter (7)",
+317893,
+"8",
+22.0
+]
+]
+},
+{
+"item": "You Found Mag Glass",
+"group": "/You Found Mag Glass/Text/GameObject",
+"name": "MAGNIFYING GLASS",
+"zh": "放大镜",
+"parts": [
+[
+"First Letter",
+316732,
+"M",
+16.0
+],
+[
+"Item Name",
+317118,
+"A",
+11.0
+],
+[
+"Item Name (2)",
+308047,
+"GNIFYING",
+11.0
+],
+[
+"First Letter (1)",
+307785,
+"G",
+17.3
+],
+[
+"Item Name (1)",
+315035,
+"LASS",
+12.0
+]
+]
+},
+{
+"item": "You Found Crown of the Blueprints",
+"group": "/You Found Crown of the Blueprints/Text/GameObject",
+"name": "CROWNOF THE",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+310745,
+"C",
+13.0
+],
+[
+"Item Name (6)",
+318767,
+"ROWN",
+8.0
+],
+[
+"Item Name (7)",
+312072,
+"OF THE",
+3.0
+]
+]
+},
+{
+"item": "You Found Salt Shaker",
+"group": "/You Found Salt Shaker/Text/GameObject",
+"name": "SALT SHAKER",
+"zh": "盐瓶",
+"parts": [
+[
+"First Letter (4)",
+312637,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+309050,
+"ALT",
+11.0
+],
+[
+"First Letter (5)",
+318838,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+310730,
+"HAKER",
+11.0
+]
+]
+},
+{
+"item": "You Found Telescope",
+"group": "/You Found Telescope/Text/GameObject",
+"name": "TELESCOPE",
+"zh": "望远镜",
+"parts": [
+[
+"First Letter (3)",
+310937,
+"T",
+18.0
+],
+[
+"Item Name (3)",
+310040,
+"ELESCOPE",
+11.0
+]
+]
+},
+{
+"item": "You Found Paper Crown",
+"group": "/You Found Paper Crown/Text/GameObject",
+"name": "PAPER CROWN",
+"zh": "纸王冠",
+"parts": [
+[
+"First Letter (6)",
+313151,
+"P",
+16.0
+],
+[
+"Item Name (6)",
+309642,
+"APER",
+10.0
+],
+[
+"First Letter (7)",
+311087,
+"C",
+17.3
+],
+[
+"Item Name (7)",
+318703,
+"ROWN",
+10.0
+]
+]
+},
+{
+"item": "You assembled burning glass",
+"group": "/You assembled burning glass/Text/GameObject",
+"name": "BURNING GLASS",
+"zh": "取火镜",
+"parts": [
+[
+"First Letter (4)",
+308295,
+"B",
+20.0
+],
+[
+"Item Name (4)",
+315172,
+"URNING",
+10.0
+],
+[
+"First Letter (5)",
+309334,
+"G",
+15.0
+],
+[
+"Item Name (5)",
+319111,
+"LASS",
+10.0
+]
+]
+},
+{
+"item": "You Bought Chronograph",
+"group": "/You Bought Chronograph/Text/GameObject",
+"name": "CHRONOGRAPH",
+"zh": "计时表",
+"parts": [
+[
+"First Letter",
+309192,
+"C",
+16.0
+],
+[
+"Item Name",
+308992,
+"HRONOGRAPH",
+8.0
+]
+]
+},
+{
+"item": "You Bought Mag Glass",
+"group": "/You Bought Mag Glass/Text/GameObject",
+"name": "MAGNIFYING GLASS",
+"zh": "放大镜",
+"parts": [
+[
+"First Letter",
+308559,
+"M",
+16.0
+],
+[
+"Item Name",
+317034,
+"A",
+11.0
+],
+[
+"Item Name (2)",
+308153,
+"GNIFYING",
+11.0
+],
+[
+"First Letter (1)",
+307846,
+"G",
+17.3
+],
+[
+"Item Name (1)",
+313805,
+"LASS",
+12.0
+]
+]
+},
+{
+"item": "You Found Sleep Mask",
+"group": "/You Found Sleep Mask/Text/GameObject",
+"name": "SLEEP MASK",
+"zh": "眼罩",
+"parts": [
+[
+"First Letter (6)",
+308281,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+317093,
+"LEEP",
+11.0
+],
+[
+"First Letter (7)",
+314450,
+"M",
+17.3
+],
+[
+"Item Name (7)",
+309394,
+"ASK",
+10.0
+]
+]
+},
+{
+"item": "You Found Treasure Map",
+"group": "/You Found Treasure Map/Text/GameObject",
+"name": "TREASURE MAP",
+"zh": "藏宝图",
+"parts": [
+[
+"First Letter (4)",
+314435,
+"T",
+14.0
+],
+[
+"Item Name (4)",
+319211,
+"REASURE",
+9.0
+],
+[
+"First Letter (5)",
+312553,
+"M",
+15.0
+],
+[
+"Item Name (5)",
+313301,
+"AP",
+11.0
+]
+]
+},
+{
+"item": "You Found Trophy 8",
+"group": "/You Found Trophy 8/Text/GameObject",
+"name": "THE 8 TROPHY 8",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+307975,
+"THE",
+5.0
+],
+[
+"First Letter (3)",
+313977,
+"8",
+24.0
+],
+[
+"First Letter (4)",
+312327,
+"T",
+16.0
+],
+[
+"Item Name (5)",
+309355,
+"ROPHY",
+9.0
+],
+[
+"First Letter (3)_1",
+313045,
+"8",
+24.0
+]
+]
+},
+{
+"item": "You Found Diploma Trophy",
+"group": "/You Found Diploma Trophy/Text/GameObject",
+"name": "THE DIPLOMA TROPHY",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+319618,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+310074,
+"D",
+17.3
+],
+[
+"Item Name (3)",
+310855,
+"IPLOMA",
+9.0
+],
+[
+"First Letter (4)",
+308681,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+310030,
+"ROPHY",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up a Gem",
+"group": "/You Dug Up a Gem/Text/GameObject",
+"name": "GEM",
+"zh": "宝石",
+"parts": [
+[
+"First Letter (2)",
+317487,
+"G",
+16.0
+],
+[
+"Item Name (2)",
+312869,
+"EM",
+11.0
+]
+]
+},
+{
+"item": "You Found Wind-UpKey",
+"group": "/You Found Wind-UpKey/Text/GameObject",
+"name": "WIND   UP- KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+311046,
+"W",
+16.0
+],
+[
+"Item Name (6)",
+311204,
+"IND   UP",
+11.0
+],
+[
+"Item Name (8)",
+308273,
+"'-'",
+6.0
+],
+[
+"First Letter (7)",
+318160,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+317318,
+"EY",
+10.0
+]
+]
+},
+{
+"item": "You Bought Knight's Shield",
+"group": "/You Bought Knight's Shield/Text/GameObject",
+"name": "KNIGHT’S SHIELD",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+310570,
+"K",
+18.0
+],
+[
+"Item Name (4)",
+316753,
+"NIGHT’S",
+11.0
+],
+[
+"First Letter (5)",
+312724,
+"S",
+18.0
+],
+[
+"Item Name (5)",
+311604,
+"HIELD",
+11.0
+]
+]
+},
+{
+"item": "You Bought Silver Spoon",
+"group": "/You Bought Silver Spoon/Text/GameObject",
+"name": "SILVER SPOON",
+"zh": "银汤匙",
+"parts": [
+[
+"First Letter",
+315014,
+"S",
+16.0
+],
+[
+"Item Name",
+314230,
+"ILVER",
+11.0
+],
+[
+"First Letter (1)",
+310276,
+"S",
+15.0
+],
+[
+"Item Name (1)",
+309013,
+"POON",
+10.0
+]
+]
+},
+{
+"item": "You Found Explorers Trophy",
+"group": "/You Found Explorers Trophy/Text/GameObject",
+"name": "THE EXPLORERS TROPHY,",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+314760,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+308956,
+"E",
+17.3
+],
+[
+"Item Name (3)",
+316293,
+"XPLORERS",
+9.0
+],
+[
+"First Letter (4)",
+318939,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+309365,
+"ROPHY",
+9.0
+],
+[
+"Item Name (4)",
+307628,
+"','",
+8.0
+]
+]
+},
+{
+"item": "You Found Microchip 3",
+"group": "/You Found Microchip 3/Text/GameObject",
+"name": "MICROCHIP",
+"zh": "微芯片",
+"parts": [
+[
+"First Letter (4)",
+307885,
+"M",
+14.0
+],
+[
+"Item Name (6)",
+318573,
+"ICROCHIP",
+9.0
+]
+]
+},
+{
+"item": "You Bought Master Key",
+"group": "/You Bought Master Key/Text/GameObject",
+"name": "MASTER KEY",
+"zh": "万能钥匙",
+"parts": [
+[
+"First Letter (6)",
+314094,
+"M",
+13.0
+],
+[
+"Item Name (6)",
+319140,
+"ASTER",
+9.0
+],
+[
+"First Letter (7)",
+309661,
+"K",
+15.0
+],
+[
+"Item Name (7)",
+316633,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Trophy of Speed",
+"group": "/You Found Trophy of Speed/Text/GameObject",
+"name": "THE TROPHY OF SPEED",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+319716,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+316100,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+313574,
+"ROPHY OF",
+9.0
+],
+[
+"First Letter (4)",
+315602,
+"S",
+15.0
+],
+[
+"Item Name (5)",
+311812,
+"PEED",
+10.0
+]
+]
+},
+{
+"item": "You Found Cabinet Key 5",
+"group": "/You Found Cabinet Key 5/Text/GameObject",
+"name": "FILE CABINET KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+311510,
+"F",
+14.0
+],
+[
+"Item Name (6)",
+314587,
+"ILE",
+9.0
+],
+[
+"First Letter (5)",
+309785,
+"C",
+16.0
+],
+[
+"Item Name (7)",
+309206,
+"ABINET",
+9.0
+],
+[
+"First Letter (6)",
+309102,
+"K",
+16.0
+],
+[
+"Item Name (8)",
+317105,
+"EY",
+9.0
+]
+]
+},
+{
+"item": "You Bought Ornate Compass",
+"group": "/You Bought Ornate Compass/Text/GameObject",
+"name": "DRAFTING COMPASS",
+"zh": "绘图圆规",
+"parts": [
+[
+"First Letter",
+312320,
+"D",
+17.0
+],
+[
+"Item Name",
+315325,
+"RAFTING",
+11.0
+],
+[
+"First Letter (1)",
+315105,
+"C",
+15.0
+],
+[
+"Item Name (1)",
+319090,
+"OMPASS",
+9.5
+]
+]
+},
+{
+"item": "You Dug Up a Knight's Shield",
+"group": "/You Dug Up a Knight's Shield/Text/GameObject",
+"name": "KNIGHT’S SHIELD",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+319334,
+"K",
+18.0
+],
+[
+"Item Name (4)",
+318790,
+"NIGHT’S",
+11.0
+],
+[
+"First Letter (5)",
+319746,
+"S",
+18.0
+],
+[
+"Item Name (5)",
+319798,
+"HIELD",
+11.0
+]
+]
+},
+{
+"item": "You assembled Electro Magnet",
+"group": "/You assembled Electro Magnet/Text/GameObject",
+"name": "POWERED ELECTROMAGNET",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+319460,
+"P",
+17.0
+],
+[
+"Item Name (4)",
+312895,
+"OWERED",
+11.0
+],
+[
+"First Letter (5)",
+312354,
+"E",
+15.0
+],
+[
+"Item Name (5)",
+317695,
+"LECTROMAGNET",
+7.0
+]
+]
+},
+{
+"item": "You Found Stopwatch_CoatCheck",
+"group": "/You Found Stopwatch_CoatCheck/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+314051,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+309344,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a brick",
+"group": "/You Dug Up a brick/Text/GameObject",
+"name": "BRICK",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+314817,
+"B",
+15.0
+],
+[
+"Item Name (17)",
+318421,
+"RICK",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Key 304",
+"group": "/You Dug Up Key 304/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+313642,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+315618,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+318903,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+311482,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+309133,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+312979,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a can",
+"group": "/You Dug Up a can/Text/GameObject",
+"name": "OLD CAN TIN",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+319669,
+"O",
+12.0
+],
+[
+"Item Name (17)",
+307426,
+"LD",
+7.3
+],
+[
+"First Letter (18)",
+314167,
+"C",
+12.0
+],
+[
+"Item Name (18)",
+317498,
+"AN",
+9.0
+],
+[
+"First Letter (19)",
+313377,
+"T",
+12.0
+],
+[
+"Item Name (19)",
+309601,
+"IN",
+7.3
+]
+]
+},
+{
+"item": "You Dug Up Key 370",
+"group": "/You Dug Up Key 370/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320118,
+"D",
+12.0
+],
+[
+"Item Name (17)",
+316018,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (18)",
+311185,
+"B",
+12.0
+],
+[
+"Item Name (18)",
+319772,
+"OX",
+9.0
+],
+[
+"First Letter (19)",
+320221,
+"K",
+17.0
+],
+[
+"Item Name (19)",
+309048,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up Scrap",
+"group": "/You Dug Up Scrap/Text/GameObject",
+"name": "SCRAP PAPEROF",
+"zh": null,
+"parts": [
+[
+"First Letter (2)",
+319448,
+"S",
+16.0
+],
+[
+"Item Name (2)",
+318589,
+"CRAP",
+11.0
+],
+[
+"First Letter (3)",
+319947,
+"P",
+17.3
+],
+[
+"Item Name (3)",
+313005,
+"APER",
+11.0
+],
+[
+"Item Name (4)",
+318163,
+"OF",
+7.0
+]
+]
+},
+{
+"item": "You Found Lucky Rabbit's Foot",
+"group": "/You Found Lucky Rabbit's Foot/Text/GameObject",
+"name": "LUCKY RABBIT'S FOOT",
+"zh": "幸运兔脚",
+"parts": [
+[
+"First Letter (8)",
+315919,
+"L",
+14.0
+],
+[
+"Item Name (8)",
+311191,
+"UCKY",
+10.0
+],
+[
+"First Letter (9)",
+308555,
+"R",
+16.0
+],
+[
+"Item Name (10)",
+310677,
+"ABBIT'S",
+11.0
+],
+[
+"First Letter (10)",
+308318,
+"F",
+13.0
+],
+[
+"Item Name (11)",
+313241,
+"OOT",
+10.0
+]
+]
+},
+{
+"item": "You Picked Up Statue 8",
+"group": "/You Picked Up Statue 8/Text/GameObject",
+"name": "TELESCOPE",
+"zh": "望远镜",
+"parts": [
+[
+"First Letter (3)",
+318003,
+"T",
+18.0
+],
+[
+"Item Name (3)",
+317342,
+"ELESCOPE",
+11.0
+]
+]
+},
+{
+"item": "You Found Lunch Box",
+"group": "/You Found Lunch Box/Text/GameObject",
+"name": "LUNCH BOX",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+313157,
+"L",
+16.0
+],
+[
+"Item Name (4)",
+309003,
+"UNCH",
+11.0
+],
+[
+"First Letter (5)",
+315240,
+"B",
+17.3
+],
+[
+"Item Name (5)",
+317047,
+"OX",
+11.0
+]
+]
+},
+{
+"item": "You Bought Metal Detector",
+"group": "/You Bought Metal Detector/Text/GameObject",
+"name": "METAL DETECTOR",
+"zh": "金属探测器",
+"parts": [
+[
+"First Letter (4)",
+313209,
+"M",
+15.0
+],
+[
+"Item Name (4)",
+320409,
+"ETAL",
+11.0
+],
+[
+"First Letter (5)",
+308218,
+"D",
+14.0
+],
+[
+"Item Name (5)",
+310393,
+"ETECTOR",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up a nail",
+"group": "/You Dug Up a nail/Text/GameObject",
+"name": "NAIL",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+320173,
+"N",
+15.0
+],
+[
+"Item Name (17)",
+312023,
+"AIL",
+11.0
+]
+]
+},
+{
+"item": "You assembled pick sound amplifier",
+"group": "/You assembled pick sound amplifier/Text/GameObject",
+"name": "PICK SOUND AMPLIFIER",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+318983,
+"P",
+20.0
+],
+[
+"Item Name (4)",
+316521,
+"ICK",
+10.0
+],
+[
+"First Letter (6)",
+316996,
+"S",
+12.0
+],
+[
+"Item Name (6)",
+319572,
+"OUND",
+10.0
+],
+[
+"First Letter (5)",
+318628,
+"A",
+15.0
+],
+[
+"Item Name (5)",
+318069,
+"MPLIFIER",
+9.0
+]
+]
+},
+{
+"item": "You Found Compass",
+"group": "/You Found Compass/Text/GameObject",
+"name": "COMPASS",
+"zh": "罗盘",
+"parts": [
+[
+"First Letter (3)",
+315567,
+"C",
+16.0
+],
+[
+"Item Name (3)",
+314517,
+"OMP",
+11.0
+],
+[
+"Item Name (3)_1",
+317821,
+"A",
+11.0
+],
+[
+"Item Name (3)_2",
+318566,
+"SS",
+11.0
+]
+]
+},
+{
+"item": "You Found Silver Key",
+"group": "/You Found Silver Key/Text/GameObject",
+"name": "SILVER KEY",
+"zh": "银钥匙",
+"parts": [
+[
+"First Letter (6)",
+313374,
+"S",
+16.0
+],
+[
+"Item Name (6)",
+319997,
+"ILVER",
+11.0
+],
+[
+"First Letter (7)",
+308301,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310158,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Blueprint",
+"group": "/You Found Blueprint/Text/GameObject",
+"name": "BLUEPRINT",
+"zh": "蓝图",
+"parts": [
+[
+"First Letter (2)",
+316848,
+"B",
+18.0
+],
+[
+"Item Name (2)",
+319388,
+"LUEPRINT",
+11.0
+]
+]
+},
+{
+"item": "You Found Stopwatch",
+"group": "/You Found Stopwatch/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+314212,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+312638,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Dug Up a Stop Watch",
+"group": "/You Dug Up a Stop Watch/Text/GameObject",
+"name": "STOPWATCH",
+"zh": "秒表",
+"parts": [
+[
+"First Letter (3)",
+320181,
+"S",
+16.0
+],
+[
+"Item Name (3)",
+313275,
+"TOPWATCH",
+11.0
+]
+]
+},
+{
+"item": "You Found Repellent",
+"group": "/You Found Repellent/Text/GameObject",
+"name": "REPELLENT",
+"zh": "驱虫剂",
+"parts": [
+[
+"First Letter (3)",
+310775,
+"R",
+16.0
+],
+[
+"Item Name (3)",
+311971,
+"EPELLENT",
+11.0
+]
+]
+},
+{
+"item": "You Found Diary Key",
+"group": "/You Found Diary Key/Text/GameObject",
+"name": "DIARY KEY",
+"zh": "日记钥匙",
+"parts": [
+[
+"First Letter (6)",
+314363,
+"D",
+16.0
+],
+[
+"Item Name (6)",
+320272,
+"IARY",
+11.0
+],
+[
+"First Letter (7)",
+310576,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310371,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Inheritance Trophy",
+"group": "/You Found Inheritance Trophy/Text/GameObject",
+"name": "THE INHERITANCE TROPHY",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+311642,
+"THE",
+6.0
+],
+[
+"First Letter (3)",
+308147,
+"I",
+11.0
+],
+[
+"Item Name (3)",
+307684,
+"NHERITANCE",
+7.0
+],
+[
+"First Letter (4)",
+308066,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+312924,
+"ROPHY",
+9.0
+]
+]
+},
+{
+"item": "You Found Trophy of Trophies",
+"group": "/You Found Trophy of Trophies/Text/GameObject",
+"name": "THE TROPHYOF TROPHIES",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+315280,
+"THE",
+9.0
+],
+[
+"First Letter (3)",
+312711,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+307412,
+"ROPHY",
+9.0
+],
+[
+"Item Name (4)",
+315185,
+"OF",
+7.0
+],
+[
+"First Letter (4)",
+319163,
+"T",
+17.3
+],
+[
+"Item Name (5)",
+312589,
+"ROPHIES",
+9.0
+]
+]
+},
+{
+"item": "You Found Lock Pick",
+"group": "/You Found Lock Pick/Text/GameObject",
+"name": "LOCK PICK",
+"zh": "撬锁器",
+"parts": [
+[
+"First Letter (6)",
+309084,
+"L",
+16.0
+],
+[
+"Item Name (7)",
+316504,
+"OCK",
+11.0
+],
+[
+"First Letter (7)",
+308348,
+"P",
+17.3
+],
+[
+"Item Name (9)",
+308242,
+"ICK",
+11.0
+]
+]
+},
+{
+"item": "You Bought Sledge Hammer",
+"group": "/You Bought Sledge Hammer/Text/GameObject",
+"name": "SLEDGE HAMMER",
+"zh": "大锤",
+"parts": [
+[
+"First Letter (4)",
+317905,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+312170,
+"LEDGE",
+11.0
+],
+[
+"First Letter (5)",
+313271,
+"H",
+17.3
+],
+[
+"Item Name (5)",
+311576,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Found Trophy of Invention",
+"group": "/You Found Trophy of Invention/Text/GameObject",
+"name": "THE TROPHYOF INVENTION",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+314509,
+"THE",
+9.0
+],
+[
+"First Letter (3)",
+307797,
+"T",
+17.3
+],
+[
+"Item Name (3)",
+312836,
+"ROPHY",
+9.0
+],
+[
+"Item Name (4)",
+307586,
+"OF",
+7.0
+],
+[
+"First Letter (4)",
+309485,
+"I",
+17.3
+],
+[
+"Item Name (5)",
+313439,
+"NVENTION",
+9.0
+]
+]
+},
+{
+"item": "You Found Ivory Die",
+"group": "/You Found Ivory Die/Text/GameObject",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+307402,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+317213,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310502,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+307824,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+311975,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Die",
+"group": "/You Found Ivory Die/Text/new dice",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+308719,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+316024,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+315872,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+313129,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319651,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Die",
+"group": "/You Found Ivory Die/Text/new dice (1)",
+"name": "IVORY DICE",
+"zh": "象牙骰子",
+"parts": [
+[
+"First Letter (4)",
+313065,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+315392,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+311958,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+310137,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319737,
+"ICE",
+11.0
+]
+]
+},
+{
+"item": "You Found Ivory Die",
+"group": "/You Found Ivory Die/Text/reroll dice",
+"name": "IVORY DIE",
+"zh": null,
+"parts": [
+[
+"First Letter (4)",
+318491,
+"I",
+16.0
+],
+[
+"Item Name (4)",
+308244,
+"VOR",
+11.0
+],
+[
+"Item Name (6)",
+310806,
+"Y",
+12.0
+],
+[
+"First Letter (5)",
+308656,
+"D",
+17.3
+],
+[
+"Item Name (5)",
+319399,
+"IE",
+11.0
+]
+]
+},
+{
+"item": "You Bought Emerald Bracelet",
+"group": "/You Bought Emerald Bracelet/Text/GameObject",
+"name": "EMERALD BRACELET",
+"zh": "翡翠手镯",
+"parts": [
+[
+"First Letter",
+315557,
+"E",
+16.0
+],
+[
+"Item Name",
+316756,
+"MERALD",
+11.0
+],
+[
+"First Letter (1)",
+312349,
+"B",
+15.0
+],
+[
+"Item Name (1)",
+317794,
+"RACELET",
+10.0
+]
+]
+},
+{
+"item": "You assembled Dowsing Rod",
+"group": "/You assembled Dowsing Rod/Text/GameObject",
+"name": "DOWSING ROD",
+"zh": "探测杖",
+"parts": [
+[
+"First Letter (4)",
+309706,
+"D",
+23.0
+],
+[
+"Item Name (4)",
+316423,
+"OWSING",
+11.0
+],
+[
+"First Letter (5)",
+315312,
+"R",
+15.0
+],
+[
+"Item Name (5)",
+314738,
+"OD",
+10.0
+]
+]
+},
+{
+"item": "You Bought Moon Pendant",
+"group": "/You Bought Moon Pendant/Text/GameObject",
+"name": "MOON PENDANT",
+"zh": "月亮吊坠",
+"parts": [
+[
+"First Letter",
+310832,
+"M",
+15.0
+],
+[
+"Item Name",
+315974,
+"OON",
+11.0
+],
+[
+"First Letter (1)",
+320160,
+"P",
+18.0
+],
+[
+"Item Name (1)",
+311109,
+"ENDANT",
+12.0
+]
+]
+},
+{
+"item": "You Found Dare Bird Trophy",
+"group": "/You Found Dare Bird Trophy/Text/GameObject",
+"name": "THE D   ARE TROPHY BIRD",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+314336,
+"THE",
+6.0
+],
+[
+"First Letter (3)",
+317880,
+"'D   '",
+17.3
+],
+[
+"Item Name (3)",
+317378,
+"ARE",
+9.0
+],
+[
+"First Letter (4)",
+311238,
+"T",
+15.0
+],
+[
+"Item Name (5)",
+314447,
+"ROPHY",
+8.0
+],
+[
+"First Letter (5)",
+313950,
+"B",
+15.0
+],
+[
+"Item Name (4)",
+311653,
+"IRD",
+9.0
+]
+]
+},
+{
+"item": "You Found Bullseye Trophy",
+"group": "/You Found Bullseye Trophy/Text/GameObject",
+"name": "THE BULLSEYE TROPHY",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+319982,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+308094,
+"B",
+17.3
+],
+[
+"Item Name (3)",
+316077,
+"ULLSEYE",
+9.0
+],
+[
+"First Letter (4)",
+308947,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+311345,
+"ROPHY",
+9.0
+]
+]
+},
+{
+"item": "You Dug Up a boot",
+"group": "/You Dug Up a boot/Text/GameObject",
+"name": "OLD SHOE",
+"zh": null,
+"parts": [
+[
+"First Letter (17)",
+312465,
+"O",
+12.0
+],
+[
+"Item Name (17)",
+318772,
+"LD",
+9.0
+],
+[
+"First Letter (18)",
+318100,
+"S",
+12.0
+],
+[
+"Item Name (18)",
+320341,
+"HOE",
+9.0
+]
+]
+},
+{
+"item": "You Bought Running Shoes",
+"group": "/You Bought Running Shoes/Text/GameObject",
+"name": "RUNNING SHOES",
+"zh": "跑鞋",
+"parts": [
+[
+"First Letter (4)",
+315023,
+"R",
+16.0
+],
+[
+"Item Name (4)",
+315162,
+"UNNING",
+11.0
+],
+[
+"First Letter (5)",
+313765,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+319652,
+"HOES",
+11.0
+]
+]
+},
+{
+"item": "You Bought Upgrade Disk",
+"group": "/You Bought Upgrade Disk/Text/GameObject",
+"name": "UPGRADE DISK",
+"zh": "升级磁盘",
+"parts": [
+[
+"First Letter (6)",
+309022,
+"U",
+14.0
+],
+[
+"Item Name (6)",
+314939,
+"PGRADE",
+9.4
+],
+[
+"First Letter (7)",
+313291,
+"D",
+17.3
+],
+[
+"Item Name (7)",
+313708,
+"ISK",
+12.0
+]
+]
+},
+{
+"item": "You Found Day One Trophy",
+"group": "/You Found Day One Trophy/Text/GameObject",
+"name": "THE D   Y       NE TROPHY OA",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+310047,
+"THE",
+6.0
+],
+[
+"First Letter (3)",
+316351,
+"'D   '",
+17.3
+],
+[
+"Item Name (3)",
+308794,
+"Y       NE",
+9.0
+],
+[
+"First Letter (4)",
+309214,
+"T",
+15.0
+],
+[
+"Item Name (5)",
+318043,
+"ROPHY",
+7.0
+],
+[
+"First Letter (5)",
+318074,
+"O",
+15.0
+],
+[
+"Item Name (4)",
+310402,
+"A",
+9.0
+]
+]
+},
+{
+"item": "You Found Prism Key",
+"group": "/You Found Prism Key/Text/GameObject",
+"name": "PR<COLOR=#9877FA>I</COLOR><COLOR=#E92434>S</COLOR><COLOR=#D0D25C>M</COLOR> KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+309380,
+"P",
+17.0
+],
+[
+"Item Name (6)",
+318426,
+"R<color=#9877FA>I</color><color=#E92434>S</color><color=#D0D25C>M</color>",
+11.0
+],
+[
+"First Letter (7)",
+311744,
+"K",
+17.3
+],
+[
+"Item Name (7)",
+310405,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Shovel",
+"group": "/You Found Shovel/Text/GameObject",
+"name": "SHOVEL",
+"zh": "铲子",
+"parts": [
+[
+"First Letter (3)",
+319816,
+"S",
+18.0
+],
+[
+"Item Name (3)",
+315995,
+"HOVEL",
+14.0
+]
+]
+},
+{
+"item": "You Bought Salt Shaker",
+"group": "/You Bought Salt Shaker/Text/GameObject",
+"name": "SALT SHAKER",
+"zh": "盐瓶",
+"parts": [
+[
+"First Letter (4)",
+318117,
+"S",
+16.0
+],
+[
+"Item Name (4)",
+311211,
+"ALT",
+11.0
+],
+[
+"First Letter (5)",
+308903,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+313019,
+"HAKER",
+11.0
+]
+]
+},
+{
+"item": "You assembled jack hammer",
+"group": "/You assembled jack hammer/Text/GameObject",
+"name": "JACK HAMMER",
+"zh": "风钻",
+"parts": [
+[
+"First Letter (4)",
+313247,
+"J",
+25.0
+],
+[
+"Item Name (4)",
+320004,
+"ACK",
+16.0
+],
+[
+"First Letter (5)",
+309580,
+"H",
+15.0
+],
+[
+"Item Name (5)",
+310754,
+"AMMER",
+10.0
+]
+]
+},
+{
+"item": "You Dug Up  Key 149",
+"group": "/You Dug Up  Key 149/Text/GameObject",
+"name": "DEPOSIT BOX KEY",
+"zh": null,
+"parts": [
+[
+"First Letter (11)",
+315237,
+"D",
+12.0
+],
+[
+"Item Name (11)",
+314548,
+"EPOSIT",
+9.0
+],
+[
+"First Letter (12)",
+312362,
+"B",
+12.0
+],
+[
+"Item Name (12)",
+310285,
+"OX",
+9.0
+],
+[
+"First Letter (13)",
+310862,
+"K",
+17.0
+],
+[
+"Item Name (13)",
+307450,
+"EY",
+11.0
+]
+]
+},
+{
+"item": "You Found Hall Pass",
+"group": "/You Found Hall Pass/Text/GameObject",
+"name": "HALL PASS",
+"zh": "通行证",
+"parts": [
+[
+"First Letter (3)",
+320045,
+"H",
+16.0
+],
+[
+"Item Name (3)",
+308391,
+"ALL",
+11.0
+],
+[
+"First Letter (4)",
+309908,
+"P",
+15.0
+],
+[
+"Item Name (4)",
+315656,
+"ASS",
+11.0
+]
+]
+},
+{
+"item": "You Found Cursed Effigy",
+"group": "/You Found Cursed Effigy/Text/GameObject",
+"name": "CURSED EFFIGY YOU FOOLISHLY PICKED UP <COLOR=#FF0000>CURSE MODE</COLOR> IS NOW UNLOCKED.\\N<SIZE=1.5>(ALSO, YOU ARE CURSED!) YOU CAN NOW SELECT <COLOR=#FF0000><B>CURSE MODE</B></COLOR> WHEN\\NSTARTING A NEW GAME FILE.",
+"zh": null,
+"parts": [
+[
+"First Letter (6)",
+316912,
+"C",
+16.0
+],
+[
+"Item Name (6)",
+318929,
+"URSED",
+11.0
+],
+[
+"First Letter (7)",
+317759,
+"E",
+17.3
+],
+[
+"Item Name (7)",
+311745,
+"FFIGY",
+11.0
+],
+[
+"First Letter (8)",
+313323,
+"You foolishly picked up",
+5.0
+],
+[
+"First Letter (9)",
+312660,
+"\"<color=#FF0000>CURSE MODE</color> is now unlocked.\\n<size=1.5>(also, you are cursed!)\"",
+2.5
+],
+[
+"First Letter (9)",
+308110,
+"\"You can now select <color=#FF0000><b>CURSE MODE</b></color> when\\nstarting a new game file.\"",
+1.8
+]
+]
+},
+{
+"item": "You Found Full HOuse Trophy",
+"group": "/You Found Full HOuse Trophy/Text/GameObject",
+"name": "THE FULL HOUSE TROPHY",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+319990,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+307758,
+"F",
+17.3
+],
+[
+"Item Name (3)",
+312804,
+"ULL HOUSE",
+9.0
+],
+[
+"First Letter (4)",
+316857,
+"T",
+15.0
+],
+[
+"Item Name (5)",
+312428,
+"ROPHY",
+10.0
+]
+]
+},
+{
+"item": "You Found Cursed Trophy",
+"group": "/You Found Cursed Trophy/Text/GameObject",
+"name": "THE CURSED TROPHY",
+"zh": null,
+"parts": [
+[
+"Item Name (2)",
+317813,
+"THE",
+7.0
+],
+[
+"First Letter (3)",
+319696,
+"C",
+17.0
+],
+[
+"Item Name (3)",
+315151,
+"URSED",
+9.0
+],
+[
+"First Letter (4)",
+316572,
+"T",
+13.0
+],
+[
+"Item Name (5)",
+317365,
+"ROPHY",
+8.0
+]
+]
+},
+{
+"item": "You Bought Morning Star",
+"group": "/You Bought Morning Star/Text/GameObject",
+"name": "MORNING STAR",
+"zh": "晨星",
+"parts": [
+[
+"First Letter (4)",
+309796,
+"M",
+16.0
+],
+[
+"Item Name (4)",
+309978,
+"ORNING",
+11.0
+],
+[
+"First Letter (5)",
+307448,
+"S",
+17.3
+],
+[
+"Item Name (5)",
+307714,
+"TAR",
+10.0
+]
+]
+}
+]

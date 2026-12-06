@@ -1,0 +1,61 @@
+{
+ "_note": "Videos written in place into BLUE PRINCE_Data/*.resource; size field patched in *.assets. Original bytes = ExportedProject/Assets/VideoClip/<name>.m4v (verified equal before write).",
+ "videos": {
+  "ALZARA 1": {
+   "resource": "resources.resource",
+   "offset": 1093321360,
+   "assets": "resources.assets",
+   "size_field_pos": 8265140,
+   "orig_size": 62083153,
+   "orig_md5": "1772c834b8bd847ff48352b7a77db1bd",
+   "new_file": "video_work/v6/ALZARA_1/ALZARA_1_zh.m4v",
+   "new_size": 52027855,
+   "new_md5": "7e22b1c4ef810cd2299d41c80018b1c1",
+   "deployed": "2026-12-06"
+  },
+  "_INTRO": {
+   "resource": "resources.resource",
+   "offset": 935454256,
+   "assets": "resources.assets",
+   "size_field_pos": 8264580,
+   "note": "deployed 11-29 by build_private.py era (K+8)",
+   "new_file": "video_work/_INTRO_zh_final.m4v"
+  },
+  "ALZARA 2": {
+   "resource": "resources.resource",
+   "offset": 780610608,
+   "assets": "resources.assets",
+   "size_field_pos": 8264020,
+   "orig_size": 72741637,
+   "orig_md5": "1faebc440af8f9824a74801e06fe45c9",
+   "new_file": "video_work/v6/ALZARA_2/ALZARA_2_zh.m4v",
+   "new_size": 68815681,
+   "new_md5": "ce36d3a5d417f043dc80474b468391bd",
+   "deployed": "2026-12-06"
+  },
+  "ALZARA 3": {
+   "resource": "resources.resource",
+   "offset": 126894880,
+   "assets": "resources.assets",
+   "size_field_pos": 8261780,
+   "orig_size": 61278651,
+   "orig_md5": "47c4d5385e1b78b6b9176df8b88a8a8d",
+   "new_file": "video_work/v6/ALZARA_3/ALZARA_3_zh.m4v",
+   "new_size": 57967957,
+   "new_md5": "177cfcf780c72fdcd1259ccf4731d9f7",
+   "deployed": "2026-12-06"
+  },
+  "ALZARA 4": {
+   "resource": "resources.resource",
+   "offset": 21632,
+   "assets": "resources.assets",
+   "size_field_pos": 8261428,
+   "orig_size": 70376519,
+   "orig_md5": "5560d74423507686d13676df2125b3be",
+   "new_file": "video_work/v6/ALZARA_4/ALZARA_4_zh.m4v",
+   "new_size": 67778126,
+   "new_md5": "1078e79734413eeefcfeec9d0b213b8a",
+   "deployed": "2026-12-06"
+  }
+ }
+}

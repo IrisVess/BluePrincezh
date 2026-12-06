@@ -1,0 +1,307 @@
+{
+ "_description": "Section 10.1 High-Risk Whitelist Approval Registry (enforced by T23). Every active (m_IsActive == 1) UI Documents/ or Popups/ whitelisted TMP string with >= 2 English words MUST be explicitly registered here with its closed enum and puzzle/brand mechanism; any unregistered entry causes T23 to FAIL.",
+ "count": 43,
+ "entries": [
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/A NEW CLUE DRAFT - DOC/PAGE TURN/2/Text_2",
+   "text": "cook\n    maid",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "《新线索》手稿英文变位词/拆字线索（cook/maid, med/gait, A New Clue / u ncle Awe）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/A NEW CLUE DRAFT - DOC/PAGE TURN/3/Text (6)_2",
+   "text": "med\n  gait",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "《新线索》手稿英文变位词/拆字线索（cook/maid, med/gait, A New Clue / u ncle Awe）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/A NEW CLUE DRAFT - DOC/PAGE TURN/6/Text (2)",
+   "text": "A New Clue\n\n u ncle   Awe",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "《新线索》手稿英文变位词/拆字线索（cook/maid, med/gait, A New Clue / u ncle Awe）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/BUNK JOUNRAL - doc/PAGE TURN/5/text",
+   "text": "I dont neEd Any \n presInts becUse          \n    i have my\n  brothers  book because he wont stop   ritInG ",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "宿舍日记大写字母藏密（正文中的非标准大写英文字母拼出隐藏线索，翻译会破坏大写字母位置）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/RED PRINCE - doc/PAGE TURN/1/signature/Text (3)",
+   "text": "  aryaaya ayay aryay aryaay ar ayrayryay ayr",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "装饰性手写体花押签名（非语义英文句子，伪拉丁字母驱动手写曲线字形）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/STUDY SCRIBBLING - doc/Page 1/Text",
+   "text": " craft   raft\ndraft    raft\nsmile    mile\nvial     viral",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "44格画作配对单字母差异谜题草稿（coat/cat, cold/old, sturdy/STUDY, face/ace/lace, beard/bard, craft/draft/raft, smile/mile, vial/viral），必须保留英文拼写差异",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/STUDY SCRIBBLING - doc/Page 1/Text (2)",
+   "text": "sturdy   \n        <size=6>STUDY",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "44格画作配对单字母差异谜题草稿（coat/cat, cold/old, sturdy/STUDY, face/ace/lace, beard/bard, craft/draft/raft, smile/mile, vial/viral），必须保留英文拼写差异",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/STUDY SCRIBBLING - doc/Page 1/Text (3)",
+   "text": "acre\nface    ace\nlace",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "44格画作配对单字母差异谜题草稿（coat/cat, cold/old, sturdy/STUDY, face/ace/lace, beard/bard, craft/draft/raft, smile/mile, vial/viral），必须保留英文拼写差异",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/STUDY SCRIBBLING - doc/Page 1/Text (4)",
+   "text": "coat  cat\n\n cold  old-",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "44格画作配对单字母差异谜题草稿（coat/cat, cold/old, sturdy/STUDY, face/ace/lace, beard/bard, craft/draft/raft, smile/mile, vial/viral），必须保留英文拼写差异",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/STUDY SCRIBBLING - doc/Page 1/Text (5)",
+   "text": "beard   bard",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "44格画作配对单字母差异谜题草稿（coat/cat, cold/old, sturdy/STUDY, face/ace/lace, beard/bard, craft/draft/raft, smile/mile, vial/viral），必须保留英文拼写差异",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/vault LETTER - doc/Page 1/Page 5/Text_3",
+   "text": "PIGS SAND MAIL DATE HEAD\nCLAM PEAK SAND JOYA WELL\nTOAD CARD WILL TAPE LEGS\nTREE ROAD MAID SLAB ROCK\nHAND VASE SAFE CLAY TOES\n",
+   "enum": "english_cipher_puzzle",
+   "mechanism": "保险库5×5四字母英文单词矩阵密码（每格4个英文字母用于网格密码机关）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 16/QUESTION 43/Bubble C/Answer C",
+   "text": "NAI DAU",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 16/QUESTION 43/Bubble D/Answer D",
+   "text": "LORLU RAADAU",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 16/QUESTION 44/Bubble A/Answer A",
+   "text": "ERAJA NAI",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 17/Question 45/Bubble A/Answer A",
+   "text": "INN ETT ISS",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 17/Question 45/Bubble B/Answer B",
+   "text": "ETT TREI",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 17/Question 45/Bubble C/Answer C",
+   "text": "AJINN ETT OVTREI ISSJA TREIVO",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Classroom Final Exam - doc/Page 17/Question 45/Bubble D/Answer D",
+   "text": "MAINN ETTAM MATREI ETTISS MAORR",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1",
+   "text": "AJLOR   ULTEACH   NEVLOR",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1 (1)",
+   "text": "HEWAM   OVETT",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1 (2)",
+   "text": "ELSWIM  NEVDAU",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1 (3)",
+   "text": "READLE   NAI",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1 (4)",
+   "text": "TREI BRANCHVEN",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8a - doc/Page 1/answer 1 (5)",
+   "text": "TREI   MATRUNK",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8b - doc/Page 1/answer 1",
+   "text": "Ajlor Ulteach Nevlor",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8b - doc/Page 1/answer 1 (1)",
+   "text": "Hewam Ovett",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8b - doc/Page 1/answer 1 (2)",
+   "text": "Elswim  Ajdau",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8b - doc/Page 1/answer 1 (3)",
+   "text": "Leread   Nai",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8c - doc/Page 1/answer 1",
+   "text": "Ajlor  Nevlor",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8c - doc/Page 1/answer 1 (1)",
+   "text": "Hewam  OvEtt",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8c - doc/Page 1/answer 1 (2)",
+   "text": "Elswim Nevdau",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8c - doc/Page 1/answer 1 (3)",
+   "text": "Readle Nai.",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 8c - doc/Page 1/answer 1 (4)",
+   "text": "Ven Treiven  ",
+   "enum": "erajan_fictional_language",
+   "mechanism": "游戏内虚构艾拉贾语（Erajan）词句/考题选项，玩家需查阅教室艾拉贾语词典破译，无英文语义",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/FUSEBOX NOTE - doc/Page 1/TITLE (1)",
+   "text": "DCPOWER inc.",
+   "enum": "in_world_brand_or_acronym",
+   "mechanism": "世界观电力公司抬头商标缩写（DCPOWER inc.）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC NUMBERS - doc/Page 1/Fr Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\n\n\n\nFr   Ra          Rf   Db   Sg  Bh  Hs  Mt   Ds  Rg",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC NUMBERS - doc/Page 1/Li Row Elements",
+   "text": "                                                                                                                                                                                     \nLi   Be                                                                         B    C    N    O    F    Ne",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/Ac Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\n\n\n\n\n\n                         \n                         Ac   Th  Pa    U    Np  Pu  Am Cm  Bk   Cf   Es   Fm Md  No   Lr",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/Cs Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\n\n\nCs   Ba         Hf   Ta   W   Re   Os   Ir   Pt   Au  Hg  Tl   Pb   Bi   Po  At   Rn",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/K Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\nK   Ca  Sc   Ti   V   Cr  Mn  Fe  Co  Ni  Cu  Zn  Ga  Ge  As   Se  Br  Kr",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/La Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\n\n\n\n\n\n                         La   Ce   Pr   Nd Pm  Sm  Eu  Gd  Tb   Dy  Ho  Er   Tm  Yb  Lu",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/Na Row Elements",
+   "text": "                                                                                                                                                                                     \n\nNa  Mg                                                                         Al    Si    P     S    Cl   Ar",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/PERIODIC TABLE - doc/Page 1/Rb Row Elements",
+   "text": "                                                                                                                                                                                     \n\n\n\nRb  Sr    Y    Zr  Nb  Mo  Tc  Ru  Rh  Pd   Ag  Cd   In   Sn   Sb  Te    I    Xe",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  },
+  {
+   "path": "UI OVERLAY CAM/UI Documents/DOCUMENTS/Worksheet 3c - doc/Page 1/woksheet/Letter",
+   "text": "At     I     W     Te     S     Er    Ce    Am",
+   "enum": "periodic_table_symbols",
+   "mechanism": "元素周期表化学元素符号（国际通用拉丁符号，用于周期表/元素拼字谜题）",
+   "review_status": "approved_claude_v5.2"
+  }
+ ]
+}

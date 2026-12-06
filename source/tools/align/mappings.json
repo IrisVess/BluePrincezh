@@ -1,0 +1,2426 @@
+{
+ "rooms": {
+  "The Foundation": "地基",
+  "Entrance Hall": "门厅",
+  "Spare Room": "空房",
+  "Spare Bedroom": "备用卧室 ",
+  "Spare Greenroom": "备用绿室",
+  "Spare Hall": "空走廊",
+  "Her Ladyship's Spare Room": "夫人的空房",
+  "Rotunda": "圆厅",
+  "Parlor": "会客厅",
+  "Billiard Room": "台球室",
+  "Pool Hall": "台球厅",
+  "Gallery": "画廊",
+  "Room 8": "8号房",
+  "Closet": "壁橱",
+  "Hallway Closet": "走廊壁橱",
+  "Bedroom Closet": "卧室壁橱",
+  "Empty Closet": "空壁橱",
+  "Walk-In Closet": "步入式衣帽间",
+  "Attic": "阁楼",
+  "Storeroom": "储藏室",
+  "Nook": "角落间",
+  "Breakfast Nook": "早餐角",
+  "Reading Nook": "阅读角",
+  "Garage": "车库",
+  "Music Room": "音乐室",
+  "Locker Room": "更衣室",
+  "Den": "小书房",
+  "Wine Cellar": "酒窖",
+  "Trophy Room": "奖杯室",
+  "Ballroom": "舞厅",
+  "Pantry": "食品储藏室",
+  "Rumpus Room": "游戏室",
+  "Vault": "金库",
+  "Office": "办公室 ",
+  "Drawing Room": "绘图室",
+  "Study": "书房",
+  "Library": "图书馆",
+  "Chamber of Mirrors": "镜之厅",
+  "The Pool": "泳池",
+  "Drafting Studio": "绘图工作室",
+  "Utility Closet": "配电间",
+  "Boiler Room": "锅炉房",
+  "Pump Room": "泵房",
+  "Security": "<line-height=72%>安保门",
+  "Workshop": "工坊",
+  "Laboratory": "实验室",
+  "Sauna": "桑拿房",
+  "Coat Check": "衣帽寄存处 ",
+  "Mail Room": "收发室",
+  "Freezer": "冷冻室",
+  "Dining Room": "餐厅",
+  "Observatory": "天文台",
+  "Conference Room": "会议室",
+  "Aquarium": "水族馆",
+  "Antechamber": "前厅 ",
+  "Room 46": "46号房",
+  "Bedroom": "卧室",
+  "Boudoir": "闺房",
+  "Guest Bedroom": "客房",
+  "Nursery": "育婴室 ",
+  "Servant's Quarters": "仆人房",
+  "Bunk Room": "上下铺房",
+  "Her Ladyship's Chamber": "夫人寝室 ",
+  "Master Bedroom": "主卧室",
+  "Hallway": "走廊",
+  "West Wing Hall": "西翼大厅",
+  "East Wing Hall": "东翼大厅",
+  "Corridor": "过道",
+  "Passageway": "通道",
+  "Secret Passage": "秘密通道 ",
+  "Foyer": "玄关",
+  "Great Hall": "大厅",
+  "Terrace": "阳台",
+  "Patio": "露台",
+  "Courtyard": "庭院",
+  "Corriyard": "庭院",
+  "Cloister": "回廊",
+  "Veranda": "游廊",
+  "Greenhouse": "温室",
+  "Morning Room": "晨间起居室",
+  "Secret Garden": "秘密花园",
+  "Commissary": "小卖部",
+  "Kitchen": "厨房",
+  "Locksmith": "锁匠铺",
+  "Showroom": "展销厅",
+  "Laundry Room": "洗衣房",
+  "Bookshop": "书店",
+  "The Armory": "军械库",
+  "Gift Shop": "礼品店",
+  "Lavatory": "盥洗室",
+  "Chapel": "礼拜堂",
+  "Maid's Chamber": "女仆房",
+  "Archives": "档案室",
+  "Gymnasium": "体育馆",
+  "Darkroom": "暗房",
+  "Weight Room": "举重室",
+  "Furnace": "熔炉房",
+  "Dovecote": "鸽舍",
+  "The Kennel": "犬舍",
+  "Clock Tower": "钟楼",
+  "Classroom": "教室",
+  "Solarium": "日光室",
+  "Dormitory": "宿舍",
+  "Vestibule": "门廊",
+  "Casino": "赌场",
+  "Planetarium": "天象厅 ",
+  "Mechanarium": "机械馆",
+  "Treasure Trove": "藏宝室",
+  "Throne Room": "王座厅",
+  "Lost & Found": "失物招领处",
+  "Conservatory": "温室花房",
+  "Tunnel": "隧道",
+  "Closed Exhibit": "闭馆展厅",
+  "Toolshed": "工具棚",
+  "Shelter": "避难所 ",
+  "Schoolhouse": "校舍",
+  "Shrine": "神龛",
+  "Root Cellar": "根菜窖",
+  "Hovel": "小屋",
+  "Trading Post": "交易站",
+  "Tomb": "墓室",
+  "Throne of the Blue Prince": "蓝途王子的王座",
+  "Funeral Parlor": "殡仪馆",
+  "Break Room": "休息室"
+ },
+ "miss_rooms": [
+  "Servant's Spare Quarters",
+  "Spare Master Bedroom",
+  "Spare Veranda",
+  "Spare Terrace",
+  "Spare Patio",
+  "Spare Foyer",
+  "Spare Secret Passage",
+  "Spare Great Hall",
+  "Geist Bedroom",
+  "Quest Bedroom",
+  "Guess Bedroom",
+  "Nurse's Station",
+  "Indoor Nursery",
+  "Cloister of Rynna",
+  "Cloister of Joya",
+  "Cloister of Dauja",
+  "Cloister of Veia",
+  "Cloister of Mila",
+  "Cloister of Lydia",
+  "Cloister of Orinda",
+  "Cloister of Draxus",
+  "Goldfish Aquarium",
+  "Starfish Aquarium",
+  "Electric Eel Aquarium",
+  "Speak Easy",
+  "yhtyt"
+ ],
+ "inv_groups": [
+  {
+   "item": "INV/BATTERY PACK",
+   "group": "/BATTERY PACK/Text/GameObject",
+   "name": "BATTERY PACK",
+   "zh": "电池组",
+   "parts": [
+    [
+     "First Letter (4)",
+     308566,
+     "B",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     309315,
+     "ATTERY",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     315457,
+     "P",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     311749,
+     "ACK",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/COIN PURSE",
+   "group": "/COIN PURSE/Text/GameObject",
+   "name": "COIN PURSE",
+   "zh": "零钱包",
+   "parts": [
+    [
+     "First Letter (4)",
+     308541,
+     "C",
+     20.0
+    ],
+    [
+     "Item Name (4)",
+     318479,
+     "OIN",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     308062,
+     "P",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     318311,
+     "URSE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SHOVEL",
+   "group": "/SHOVEL/Text/GameObject",
+   "name": "SHOVEL",
+   "zh": "铲子",
+   "parts": [
+    [
+     "First Letter (3)",
+     308286,
+     "S",
+     18.0
+    ],
+    [
+     "Item Name (3)",
+     308216,
+     "HOVEL",
+     14.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/COMPASS",
+   "group": "/COMPASS/Text/GameObject",
+   "name": "COMPASS",
+   "zh": "罗盘",
+   "parts": [
+    [
+     "First Letter (3)",
+     317539,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     311788,
+     "OMPASS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/COUPON BOOK",
+   "group": "/COUPON BOOK/Text/GameObject",
+   "name": "COUPON BOOK",
+   "zh": "优惠券册",
+   "parts": [
+    [
+     "First Letter (6)",
+     312152,
+     "C",
+     20.0
+    ],
+    [
+     "Item Name (6)",
+     308605,
+     "OUPON",
+     11.0
+    ],
+    [
+     "First Letter (7)",
+     319559,
+     "B",
+     15.0
+    ],
+    [
+     "Item Name (7)",
+     313252,
+     "OOK",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/RABBITS FOOT",
+   "group": "/RABBITS FOOT/Text/GameObject",
+   "name": "LUCKY RABBIT'S FOOT",
+   "zh": "幸运兔脚",
+   "parts": [
+    [
+     "First Letter (8)",
+     319522,
+     "L",
+     14.0
+    ],
+    [
+     "Item Name (8)",
+     313638,
+     "UCKY",
+     10.0
+    ],
+    [
+     "First Letter (9)",
+     316292,
+     "R",
+     16.0
+    ],
+    [
+     "Item Name (10)",
+     313464,
+     "ABBIT'S",
+     11.0
+    ],
+    [
+     "First Letter (10)",
+     307463,
+     "F",
+     13.0
+    ],
+    [
+     "Item Name (11)",
+     319542,
+     "OOT",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/LOCK PICK KIT",
+   "group": "/LOCK PICK KIT/Text/GameObject",
+   "name": "LOCK PICK",
+   "zh": "撬锁器",
+   "parts": [
+    [
+     "First Letter (6)",
+     316355,
+     "L",
+     16.0
+    ],
+    [
+     "Item Name (7)",
+     320225,
+     "OCK",
+     11.0
+    ],
+    [
+     "First Letter (7)",
+     307834,
+     "P",
+     17.3
+    ],
+    [
+     "Item Name (9)",
+     316005,
+     "ICK",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/METAL DETECTOR",
+   "group": "/METAL DETECTOR/Text/GameObject",
+   "name": "METAL DETECTOR",
+   "zh": "金属探测器",
+   "parts": [
+    [
+     "First Letter (4)",
+     310938,
+     "M",
+     15.0
+    ],
+    [
+     "Item Name (4)",
+     309279,
+     "ETAL",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     314920,
+     "D",
+     14.0
+    ],
+    [
+     "Item Name (5)",
+     314513,
+     "ETECTOR",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MAG GLASS",
+   "group": "/MAG GLASS/Text/GameObject",
+   "name": "MAGNIFYING GLASS",
+   "zh": "放大镜",
+   "parts": [
+    [
+     "First Letter",
+     309320,
+     "M",
+     16.0
+    ],
+    [
+     "Item Name",
+     309054,
+     "AGNIFYING",
+     11.0
+    ],
+    [
+     "First Letter (1)",
+     307980,
+     "G",
+     17.3
+    ],
+    [
+     "Item Name (1)",
+     319965,
+     "LASS",
+     12.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/RUNNING SHOES",
+   "group": "/RUNNING SHOES/Text/GameObject",
+   "name": "RUNNING SHOES",
+   "zh": "跑鞋",
+   "parts": [
+    [
+     "First Letter (4)",
+     310241,
+     "R",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     309351,
+     "UNNING",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     309488,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     308149,
+     "HOES",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SALT SHAKER",
+   "group": "/SALT SHAKER/Text/GameObject",
+   "name": "SALT SHAKER",
+   "zh": "盐瓶",
+   "parts": [
+    [
+     "First Letter (4)",
+     316613,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     308506,
+     "ALT",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     312267,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     309476,
+     "HAKER",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SLEEP MASK",
+   "group": "/SLEEP MASK/Text/GameObject",
+   "name": "SLEEP MASK",
+   "zh": "眼罩",
+   "parts": [
+    [
+     "First Letter (6)",
+     317039,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     315064,
+     "LEEP",
+     11.0
+    ],
+    [
+     "First Letter (7)",
+     309738,
+     "M",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     315584,
+     "ASK",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/BROKEN LEVER",
+   "group": "/BROKEN LEVER/Text/GameObject",
+   "name": "BROKEN LEVER",
+   "zh": " 断裂的拉杆",
+   "parts": [
+    [
+     "First Letter (2)",
+     309912,
+     "B",
+     16.0
+    ],
+    [
+     "Item Name (2)",
+     308919,
+     "ROKEN",
+     11.0
+    ],
+    [
+     "First Letter (3)",
+     312314,
+     "L",
+     17.3
+    ],
+    [
+     "Item Name (3)",
+     310686,
+     "EVER",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SLEDGE HAMMER",
+   "group": "/SLEDGE HAMMER/Text/GameObject",
+   "name": "SLEDGE HAMMER",
+   "zh": "大锤",
+   "parts": [
+    [
+     "First Letter (4)",
+     318591,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     318283,
+     "LEDGE",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     314597,
+     "H",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     309160,
+     "AMMER",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/UPGRADE DISK",
+   "group": "/UPGRADE DISK/Text/GameObject",
+   "name": "UPGRADE DISK",
+   "zh": "升级磁盘",
+   "parts": [
+    [
+     "First Letter (6)",
+     311291,
+     "U",
+     14.0
+    ],
+    [
+     "Item Name (6)",
+     312478,
+     "PGRADE",
+     9.4
+    ],
+    [
+     "First Letter (7)",
+     317789,
+     "D",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     311977,
+     "ISK",
+     12.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/WINDUP KEY",
+   "group": "/WINDUP KEY/Text/GameObject",
+   "name": "WIND  UP KEY -",
+   "zh": "发条钥匙",
+   "parts": [
+    [
+     "First Letter (4)",
+     313715,
+     "W",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     314580,
+     "IND  UP",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     308619,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     318860,
+     "EY",
+     10.0
+    ],
+    [
+     "First Letter (6)",
+     313595,
+     "'-'",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/KEY EIGHT",
+   "group": "/KEY EIGHT",
+   "name": "EY 8 K",
+   "zh": null,
+   "parts": [
+    [
+     "Item Name (7)",
+     317311,
+     "EY",
+     11.0
+    ],
+    [
+     "First Letter (8)",
+     320071,
+     "8",
+     22.0
+    ],
+    [
+     "First Letter (9)",
+     316875,
+     "K",
+     13.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/CAR KEYS",
+   "group": "/CAR KEYS/Prescription (6)",
+   "name": "CAR KEYS",
+   "zh": "车钥匙",
+   "parts": [
+    [
+     "First Letter (13)",
+     310327,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name (13)",
+     309982,
+     "AR",
+     11.0
+    ],
+    [
+     "First Letter (14)",
+     320182,
+     "K",
+     14.0
+    ],
+    [
+     "Item Name (14)",
+     317914,
+     "EYS",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SAFE DEPOSIT KEY 149",
+   "group": "/SAFE DEPOSIT KEY 149/Prescription (6)",
+   "name": "DEPOSIT BOX KEY",
+   "zh": "保管箱钥匙",
+   "parts": [
+    [
+     "First Letter (14)",
+     318539,
+     "D",
+     12.0
+    ],
+    [
+     "Item Name (14)",
+     310555,
+     "EPOSIT",
+     9.0
+    ],
+    [
+     "First Letter (15)",
+     309196,
+     "B",
+     12.0
+    ],
+    [
+     "Item Name (15)",
+     313663,
+     "OX",
+     9.0
+    ],
+    [
+     "First Letter (16)",
+     313007,
+     "K",
+     17.0
+    ],
+    [
+     "Item Name (16)",
+     313780,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SAFE DEPOSIT KEY 233",
+   "group": "/SAFE DEPOSIT KEY 233/Prescription (7)",
+   "name": "DEPOSIT BOX KEY",
+   "zh": "保管箱钥匙",
+   "parts": [
+    [
+     "First Letter (14)",
+     310881,
+     "D",
+     12.0
+    ],
+    [
+     "Item Name (14)",
+     313723,
+     "EPOSIT",
+     9.0
+    ],
+    [
+     "First Letter (15)",
+     317593,
+     "B",
+     12.0
+    ],
+    [
+     "Item Name (15)",
+     319083,
+     "OX",
+     9.0
+    ],
+    [
+     "First Letter (16)",
+     317958,
+     "K",
+     17.0
+    ],
+    [
+     "Item Name (16)",
+     315440,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SAFE DEPOSIT KEY 304",
+   "group": "/SAFE DEPOSIT KEY 304/Prescription (7)",
+   "name": "DEPOSIT BOX KEY",
+   "zh": "保管箱钥匙",
+   "parts": [
+    [
+     "First Letter (14)",
+     317182,
+     "D",
+     12.0
+    ],
+    [
+     "Item Name (14)",
+     307725,
+     "EPOSIT",
+     9.0
+    ],
+    [
+     "First Letter (15)",
+     308095,
+     "B",
+     12.0
+    ],
+    [
+     "Item Name (15)",
+     307587,
+     "OX",
+     9.0
+    ],
+    [
+     "First Letter (16)",
+     314919,
+     "K",
+     17.0
+    ],
+    [
+     "Item Name (16)",
+     318348,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SAFE DEPOSIT KEY 370",
+   "group": "/SAFE DEPOSIT KEY 370/Prescription (7)",
+   "name": "DEPOSIT BOX KEY",
+   "zh": "保管箱钥匙",
+   "parts": [
+    [
+     "First Letter (14)",
+     310205,
+     "D",
+     12.0
+    ],
+    [
+     "Item Name (14)",
+     317030,
+     "EPOSIT",
+     9.0
+    ],
+    [
+     "First Letter (15)",
+     314960,
+     "B",
+     12.0
+    ],
+    [
+     "Item Name (15)",
+     310071,
+     "OX",
+     9.0
+    ],
+    [
+     "First Letter (16)",
+     314258,
+     "K",
+     17.0
+    ],
+    [
+     "Item Name (16)",
+     308371,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/BASEMENT KEY",
+   "group": "/BASEMENT KEY",
+   "name": "BASEMENT KEY",
+   "zh": "地下室钥匙",
+   "parts": [
+    [
+     "First Letter (8)",
+     315254,
+     "B",
+     16.0
+    ],
+    [
+     "Item Name (8)",
+     311612,
+     "ASEMENT",
+     9.0
+    ],
+    [
+     "First Letter (9)",
+     312185,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (9)",
+     309373,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SECRET GARDEN KEY",
+   "group": "/SECRET GARDEN KEY",
+   "name": "KEY SECRET GARDEN",
+   "zh": "秘密花园钥匙",
+   "parts": [
+    [
+     "First Letter (11)",
+     319364,
+     "K",
+     13.0
+    ],
+    [
+     "Item Name (11)",
+     311004,
+     "EY",
+     9.0
+    ],
+    [
+     "First Letter (12)",
+     316951,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (12)",
+     308408,
+     "ECRET",
+     11.0
+    ],
+    [
+     "First Letter (13)",
+     307860,
+     "G",
+     17.0
+    ],
+    [
+     "Item Name (13)",
+     310243,
+     "ARDEN",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SILVER KEY",
+   "group": "/SILVER KEY",
+   "name": "SILVER KEY",
+   "zh": "银钥匙",
+   "parts": [
+    [
+     "First Letter (8)",
+     313139,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (8)",
+     315983,
+     "ILVER",
+     11.0
+    ],
+    [
+     "First Letter (9)",
+     312772,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (9)",
+     307314,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/SANCTUM KEY",
+   "group": "/SANCTUM KEY",
+   "name": "SANCTUM KEY",
+   "zh": "圣所钥匙",
+   "parts": [
+    [
+     "First Letter (8)",
+     315296,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (7)",
+     309264,
+     "ANCTUM",
+     9.0
+    ],
+    [
+     "First Letter (9)",
+     312847,
+     "KEY",
+     12.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MASTER KEY",
+   "group": "/MASTER KEY",
+   "name": "MASTER KEY",
+   "zh": "万能钥匙",
+   "parts": [
+    [
+     "First Letter (8)",
+     315865,
+     "M",
+     13.0
+    ],
+    [
+     "Item Name (8)",
+     307406,
+     "ASTER",
+     9.0
+    ],
+    [
+     "First Letter (9)",
+     318874,
+     "K",
+     15.0
+    ],
+    [
+     "Item Name (9)",
+     309310,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/KEYCARD",
+   "group": "/KEYCARD",
+   "name": "KEYCARD",
+   "zh": " 门禁卡",
+   "parts": [
+    [
+     "First Letter (3)",
+     311471,
+     "K",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     315208,
+     "EYCARD",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/ELECTRO MAGNET",
+   "group": "/ELECTRO MAGNET/Text/GameObject",
+   "name": "POWERED ELECTROMAGNET",
+   "zh": "通电电磁铁",
+   "parts": [
+    [
+     "First Letter (4)",
+     316833,
+     "P",
+     17.0
+    ],
+    [
+     "Item Name (4)",
+     318917,
+     "OWERED",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     312136,
+     "E",
+     18.0
+    ],
+    [
+     "Item Name (5)",
+     313299,
+     "LECTROMAGNET",
+     7.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/DOWSING ROD",
+   "group": "/DOWSING ROD/Text/GameObject",
+   "name": "DOWSING ROD",
+   "zh": "探测杖",
+   "parts": [
+    [
+     "First Letter (4)",
+     307538,
+     "D",
+     23.0
+    ],
+    [
+     "Item Name (4)",
+     317883,
+     "OWSING",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     315690,
+     "R",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     315765,
+     "OD",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/POWER HAMMER",
+   "group": "/POWER HAMMER/Text/GameObject",
+   "name": "POWER HAMMER",
+   "zh": "动力锤",
+   "parts": [
+    [
+     "First Letter (4)",
+     313290,
+     "P",
+     24.0
+    ],
+    [
+     "Item Name (4)",
+     315972,
+     "OWER",
+     13.0
+    ],
+    [
+     "First Letter (5)",
+     318839,
+     "H",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     319994,
+     "AMMER",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/JACK HAMMER",
+   "group": "/JACK HAMMER/Text/GameObject",
+   "name": "JACK HAMMER",
+   "zh": "风钻",
+   "parts": [
+    [
+     "First Letter (4)",
+     312640,
+     "J",
+     25.0
+    ],
+    [
+     "Item Name (4)",
+     317214,
+     "ACK",
+     16.0
+    ],
+    [
+     "First Letter (5)",
+     307359,
+     "H",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     309512,
+     "AMMER",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/LUCKY PURSE",
+   "group": "/LUCKY PURSE/Text/GameObject",
+   "name": "LUCKY PURSE",
+   "zh": "幸运钱包",
+   "parts": [
+    [
+     "First Letter (4)",
+     317517,
+     "L",
+     20.0
+    ],
+    [
+     "Item Name (4)",
+     311912,
+     "UCKY",
+     10.0
+    ],
+    [
+     "First Letter (5)",
+     317488,
+     "P",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     319944,
+     "URSE",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/DETECTOR SHOVEL",
+   "group": "/DETECTOR SHOVEL/Text/GameObject",
+   "name": "DETECTOR SHOVEL",
+   "zh": "探测铲",
+   "parts": [
+    [
+     "First Letter (4)",
+     310087,
+     "D",
+     20.0
+    ],
+    [
+     "Item Name (4)",
+     315271,
+     "ETECTOR",
+     10.0
+    ],
+    [
+     "First Letter (5)",
+     313390,
+     "S",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     309119,
+     "HOVEL",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/EMERALD BRACELET",
+   "group": "/EMERALD BRACELET/Text/GameObject",
+   "name": "EMERALD BRACELET",
+   "zh": "翡翠手镯",
+   "parts": [
+    [
+     "First Letter",
+     318191,
+     "E",
+     16.0
+    ],
+    [
+     "Item Name",
+     310291,
+     "MERALD",
+     11.0
+    ],
+    [
+     "First Letter (1)",
+     316264,
+     "B",
+     15.0
+    ],
+    [
+     "Item Name (1)",
+     313948,
+     "RACELET",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MOON PENDANT",
+   "group": "/MOON PENDANT/Text/GameObject",
+   "name": "MOON PENDANT",
+   "zh": "月亮吊坠",
+   "parts": [
+    [
+     "First Letter",
+     319762,
+     "M",
+     15.0
+    ],
+    [
+     "Item Name",
+     319509,
+     "OON",
+     11.0
+    ],
+    [
+     "First Letter (1)",
+     318924,
+     "P",
+     18.0
+    ],
+    [
+     "Item Name (1)",
+     315896,
+     "ENDANT",
+     12.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/PICK SOUND AMPLIFIER",
+   "group": "/PICK SOUND AMPLIFIER/Text/GameObject",
+   "name": "PICK SOUND AMPLIFIER",
+   "zh": "撬锁扩音器",
+   "parts": [
+    [
+     "First Letter (4)",
+     318058,
+     "P",
+     20.0
+    ],
+    [
+     "Item Name (4)",
+     313116,
+     "ICK",
+     10.0
+    ],
+    [
+     "First Letter (6)",
+     309303,
+     "S",
+     12.0
+    ],
+    [
+     "Item Name (6)",
+     312433,
+     "OUND",
+     10.0
+    ],
+    [
+     "First Letter (5)",
+     307608,
+     "A",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     308405,
+     "MPLIFIER",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/BURNING GLASS",
+   "group": "/BURNING GLASS/Text/GameObject",
+   "name": "BURNING GLASS",
+   "zh": "取火镜",
+   "parts": [
+    [
+     "First Letter (4)",
+     308710,
+     "B",
+     20.0
+    ],
+    [
+     "Item Name (4)",
+     308309,
+     "URNING",
+     10.0
+    ],
+    [
+     "First Letter (5)",
+     312689,
+     "G",
+     15.0
+    ],
+    [
+     "Item Name (5)",
+     313981,
+     "LASS",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/CHRONOGRAPH",
+   "group": "/CHRONOGRAPH/Text/GameObject/Prescription",
+   "name": "CHRONOGRAPH",
+   "zh": "计时表",
+   "parts": [
+    [
+     "First Letter",
+     310475,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name",
+     319538,
+     "HRONOGRAPH",
+     8.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/ORNATE COMPASS",
+   "group": "/ORNATE COMPASS/Text/GameObject",
+   "name": "DRAFTING COMPASS",
+   "zh": "绘图圆规",
+   "parts": [
+    [
+     "First Letter",
+     307433,
+     "D",
+     17.0
+    ],
+    [
+     "Item Name",
+     316411,
+     "RAFTING",
+     11.0
+    ],
+    [
+     "First Letter (1)",
+     319543,
+     "C",
+     15.0
+    ],
+    [
+     "Item Name (1)",
+     316608,
+     "OMPASS",
+     9.5
+    ]
+   ]
+  },
+  {
+   "item": "INV/SILVER SPOON",
+   "group": "/SILVER SPOON/Text/GameObject",
+   "name": "SILVER SPOON",
+   "zh": "银汤匙",
+   "parts": [
+    [
+     "First Letter",
+     309453,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name",
+     311060,
+     "ILVER",
+     11.0
+    ],
+    [
+     "First Letter (1)",
+     319985,
+     "S",
+     15.0
+    ],
+    [
+     "Item Name (1)",
+     313447,
+     "POON",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/STOPWATCH",
+   "group": "/STOPWATCH/Text/GameObject",
+   "name": "STOPWATCH",
+   "zh": "秒表",
+   "parts": [
+    [
+     "First Letter (3)",
+     308169,
+     "S",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     315341,
+     "TOPWATCH",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/HALL PASS",
+   "group": "/HALL PASS/Text/GameObject",
+   "name": "HALL PASS",
+   "zh": "通行证",
+   "parts": [
+    [
+     "First Letter (3)",
+     313688,
+     "H",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     307723,
+     "ALL",
+     11.0
+    ],
+    [
+     "First Letter (4)",
+     312614,
+     "P",
+     15.0
+    ],
+    [
+     "Item Name (4)",
+     318561,
+     "ASS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/REPELLENT",
+   "group": "/REPELLENT/Text/GameObject",
+   "name": "REPELLENT",
+   "zh": "驱虫剂",
+   "parts": [
+    [
+     "First Letter (3)",
+     314074,
+     "R",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     319026,
+     "EPELLENT",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/GEAR WRENCH",
+   "group": "/GEAR WRENCH/Text/GameObject",
+   "name": "GEAR WRENCH",
+   "zh": "齿轮扳手",
+   "parts": [
+    [
+     "First Letter (3)",
+     308537,
+     "G",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     310817,
+     "EAR",
+     11.0
+    ],
+    [
+     "First Letter (4)",
+     317578,
+     "W",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     315909,
+     "RENCH",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/TELESCOPE",
+   "group": "/TELESCOPE/Text/GameObject",
+   "name": "TELESCOPE",
+   "zh": "望远镜",
+   "parts": [
+    [
+     "First Letter (3)",
+     318487,
+     "T",
+     16.0
+    ],
+    [
+     "Item Name (3)",
+     308876,
+     "ELESCOPE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/WATERING CAN",
+   "group": "/WATERING CAN/Text/GameObject",
+   "name": "WATERING CAN",
+   "zh": "洒水壶",
+   "parts": [
+    [
+     "First Letter (3)",
+     314565,
+     "W",
+     19.0
+    ],
+    [
+     "Item Name (3)",
+     309753,
+     "ATERING",
+     11.0
+    ],
+    [
+     "First Letter (4)",
+     307413,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     317894,
+     "AN",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MORNING STAR",
+   "group": "/MORNING STAR/Text/GameObject",
+   "name": "MORNING STAR",
+   "zh": "晨星",
+   "parts": [
+    [
+     "First Letter (4)",
+     313611,
+     "M",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     307309,
+     "ORNING",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     314868,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     314656,
+     "TAR",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/TORCH",
+   "group": "/TORCH/Text/GameObject",
+   "name": "TORCH",
+   "zh": "火炬",
+   "parts": [
+    [
+     "First Letter (4)",
+     312385,
+     "T",
+     18.0
+    ],
+    [
+     "Item Name (4)",
+     314907,
+     "ORCH",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/KNIGHTS SHIELD",
+   "group": "/KNIGHTS SHIELD/Text/GameObject",
+   "name": "KNIGHT’S SHIELD",
+   "zh": "骑士盾牌",
+   "parts": [
+    [
+     "First Letter (4)",
+     319292,
+     "K",
+     18.0
+    ],
+    [
+     "Item Name (4)",
+     310797,
+     "NIGHT’S",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     314688,
+     "S",
+     18.0
+    ],
+    [
+     "Item Name (5)",
+     316065,
+     "HIELD",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/THE AXE",
+   "group": "/THE AXE/Text/GameObject",
+   "name": "THE AXE",
+   "zh": "斧头",
+   "parts": [
+    [
+     "First Letter (4)",
+     313293,
+     "T",
+     13.0
+    ],
+    [
+     "Item Name (4)",
+     310340,
+     "HE",
+     8.0
+    ],
+    [
+     "First Letter (5)",
+     317790,
+     "A",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     307719,
+     "XE",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MICROCHIP 1",
+   "group": "/MICROCHIP 1/Text/GameObject",
+   "name": "MICROCHIP",
+   "zh": "微芯片",
+   "parts": [
+    [
+     "First Letter (4)",
+     318564,
+     "M",
+     14.0
+    ],
+    [
+     "Item Name (6)",
+     310468,
+     "ICROCHIP",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MICROCHIP 2",
+   "group": "/MICROCHIP 2/Text/GameObject",
+   "name": "MICROCHIP",
+   "zh": "微芯片",
+   "parts": [
+    [
+     "First Letter (4)",
+     308706,
+     "M",
+     14.0
+    ],
+    [
+     "Item Name (6)",
+     315435,
+     "ICROCHIP",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/MICROCHIP 3",
+   "group": "/MICROCHIP 3/Text/GameObject",
+   "name": "MICROCHIP",
+   "zh": "微芯片",
+   "parts": [
+    [
+     "First Letter (4)",
+     310550,
+     "M",
+     14.0
+    ],
+    [
+     "Item Name (6)",
+     314649,
+     "ICROCHIP",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/DIARY KEY",
+   "group": "/DIARY KEY/Text/GameObject",
+   "name": "DIARY KEY",
+   "zh": "日记钥匙",
+   "parts": [
+    [
+     "First Letter (6)",
+     311568,
+     "D",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     313768,
+     "IARY",
+     11.0
+    ],
+    [
+     "First Letter (7)",
+     319125,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     319187,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/LUNCH BOX",
+   "group": "/LUNCH BOX/Text/GameObject",
+   "name": "LUNCH BOX",
+   "zh": "午餐盒",
+   "parts": [
+    [
+     "First Letter (4)",
+     307915,
+     "L",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     312955,
+     "UNCH",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     319757,
+     "B",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     307543,
+     "OX",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/PAPER CROWN",
+   "group": "/PAPER CROWN/Text/GameObject",
+   "name": "PAPER CROWN",
+   "zh": "纸王冠",
+   "parts": [
+    [
+     "First Letter (6)",
+     308190,
+     "P",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     307423,
+     "APER",
+     10.0
+    ],
+    [
+     "First Letter (7)",
+     318225,
+     "C",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     310824,
+     "ROWN",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/CROWN",
+   "group": "/CROWN/Text/GameObject",
+   "name": "CROWNOF THE",
+   "zh": "蓝图之冠",
+   "parts": [
+    [
+     "First Letter (6)",
+     313144,
+     "C",
+     13.0
+    ],
+    [
+     "Item Name (6)",
+     311894,
+     "ROWN",
+     8.0
+    ],
+    [
+     "Item Name (7)",
+     308367,
+     "OF THE",
+     3.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/CABINET KEY",
+   "group": "/CABINET KEY/Text/GameObject",
+   "name": "FILE CABINET KEY",
+   "zh": "文件柜钥匙",
+   "parts": [
+    [
+     "First Letter (4)",
+     312294,
+     "F",
+     14.0
+    ],
+    [
+     "Item Name (6)",
+     316525,
+     "ILE",
+     9.0
+    ],
+    [
+     "First Letter (5)",
+     311934,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name (7)",
+     318680,
+     "ABINET",
+     9.0
+    ],
+    [
+     "First Letter (6)",
+     315616,
+     "K",
+     16.0
+    ],
+    [
+     "Item Name (8)",
+     310649,
+     "EY",
+     9.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/CURSED EFFIGY",
+   "group": "/CURSED EFFIGY/Text/GameObject",
+   "name": "CURSED EFFIGY",
+   "zh": "诅咒人偶",
+   "parts": [
+    [
+     "First Letter (6)",
+     311503,
+     "C",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     317817,
+     "URSED",
+     11.0
+    ],
+    [
+     "First Letter (7)",
+     318207,
+     "E",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     309528,
+     "FFIGY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/IVORY DICE",
+   "group": "/IVORY DICE/Text/GameObject",
+   "name": "IVORY DICE",
+   "zh": "象牙骰子",
+   "parts": [
+    [
+     "First Letter (4)",
+     317289,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     308902,
+     "VOR",
+     11.0
+    ],
+    [
+     "Item Name (6)",
+     316663,
+     "Y",
+     12.0
+    ],
+    [
+     "First Letter (5)",
+     313728,
+     "D",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     319571,
+     "ICE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/IVORY DICE",
+   "group": "/IVORY DICE/Text/new dice",
+   "name": "IVORY DICE",
+   "zh": "象牙骰子",
+   "parts": [
+    [
+     "First Letter (4)",
+     308249,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     309995,
+     "VOR",
+     11.0
+    ],
+    [
+     "Item Name (6)",
+     307624,
+     "Y",
+     12.0
+    ],
+    [
+     "First Letter (5)",
+     309962,
+     "D",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     316542,
+     "ICE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/IVORY DICE",
+   "group": "/IVORY DICE/Text/reroll dice",
+   "name": "IVORY DICE",
+   "zh": "象牙骰子",
+   "parts": [
+    [
+     "First Letter (4)",
+     313817,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     311395,
+     "VOR",
+     11.0
+    ],
+    [
+     "Item Name (6)",
+     310689,
+     "Y",
+     12.0
+    ],
+    [
+     "First Letter (5)",
+     318889,
+     "D",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     308041,
+     "ICE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/IVORY DICE",
+   "group": "/IVORY DICE/Text/new dice (1)",
+   "name": "IVORY DICE",
+   "zh": "象牙骰子",
+   "parts": [
+    [
+     "First Letter (4)",
+     309446,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     313091,
+     "VOR",
+     11.0
+    ],
+    [
+     "Item Name (6)",
+     310954,
+     "Y",
+     12.0
+    ],
+    [
+     "First Letter (5)",
+     309576,
+     "D",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     315527,
+     "ICE",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/KEY",
+   "group": "/KEY/Text/new dice (1)",
+   "name": "IVOR KEYS",
+   "zh": "钥匙",
+   "parts": [
+    [
+     "First Letter (4)",
+     307379,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     315424,
+     "VOR",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     319257,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     318948,
+     "EYS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/GEM",
+   "group": "/GEM/Text/new dice (1)",
+   "name": "IVOR GEMS",
+   "zh": "宝石",
+   "parts": [
+    [
+     "First Letter (4)",
+     312431,
+     "I",
+     16.0
+    ],
+    [
+     "Item Name (4)",
+     309597,
+     "VOR",
+     11.0
+    ],
+    [
+     "First Letter (5)",
+     317975,
+     "G",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     310981,
+     "EMS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/STEPS",
+   "group": "/STEPS/Text/new dice (1)",
+   "name": "STEPS",
+   "zh": "步数",
+   "parts": [
+    [
+     "First Letter (5)",
+     308440,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     320244,
+     "TEPS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/GOLD",
+   "group": "/GOLD/Text/new dice (1)",
+   "name": "GOLD COINS",
+   "zh": "金币",
+   "parts": [
+    [
+     "First Letter (5)",
+     318523,
+     "G",
+     17.3
+    ],
+    [
+     "Item Name (5)",
+     313229,
+     "OLD",
+     11.0
+    ],
+    [
+     "First Letter (6)",
+     312061,
+     "C",
+     17.3
+    ],
+    [
+     "Item Name (6)",
+     313423,
+     "OINS",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/ROYAL SCEPTER",
+   "group": "/ROYAL SCEPTER/You Found Royal Scepter/Text/GameObject",
+   "name": "ROYAL SCEPTER",
+   "zh": "皇家权杖",
+   "parts": [
+    [
+     "First Letter (6)",
+     314383,
+     "R",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     307305,
+     "OYAL",
+     10.0
+    ],
+    [
+     "First Letter (7)",
+     307303,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     307323,
+     "CEPTER",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/ROYAL SCEPTER",
+   "group": "/ROYAL SCEPTER/You Found Royal Scepter/None Left Text/GameObject",
+   "name": "ROYAL SCEPTER",
+   "zh": "皇家权杖",
+   "parts": [
+    [
+     "First Letter (6)",
+     309241,
+     "R",
+     16.0
+    ],
+    [
+     "Item Name (6)",
+     318000,
+     "OYAL",
+     10.0
+    ],
+    [
+     "First Letter (7)",
+     311556,
+     "S",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     311483,
+     "CEPTER",
+     10.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/PRISM KEY",
+   "group": "/PRISM KEY/GameObject/Mag Anchor/GameObject",
+   "name": "P KEY",
+   "zh": "棱镜钥匙",
+   "parts": [
+    [
+     "First Letter (6)",
+     313631,
+     "P",
+     17.0
+    ],
+    [
+     "First Letter (7)",
+     314268,
+     "K",
+     17.3
+    ],
+    [
+     "Item Name (7)",
+     313565,
+     "EY",
+     11.0
+    ]
+   ]
+  },
+  {
+   "item": "INV/KEY OF ARIES",
+   "group": "/KEY OF ARIES/Text/GameObject",
+   "name": "KEY ARIESOF",
+   "zh": "艾瑞斯之钥",
+   "parts": [
+    [
+     "First Letter (6)",
+     312600,
+     "K",
+     15.0
+    ],
+    [
+     "Item Name (6)",
+     314304,
+     "EY",
+     8.0
+    ],
+    [
+     "First Letter (6)_1",
+     319794,
+     "A",
+     20.0
+    ],
+    [
+     "Item Name (6)_1",
+     311136,
+     "RIES",
+     12.0
+    ],
+    [
+     "Item Name (7)",
+     314132,
+     "OF",
+     3.0
+    ]
+   ]
+  }
+ ]
+}

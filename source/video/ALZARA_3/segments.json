@@ -1,0 +1,22 @@
+[
+  {"id": 1,  "start": 30,   "end": 102,  "en": "And, as it was foretold,", "zh": "正如预言所述，"},
+  {"id": 2,  "start": 128,  "end": 241,  "en": "I am awakened at the sound of a dropping coin.", "zh": "硬币落下的清响，将我自沉睡中唤醒。"},
+  {"id": 3,  "start": 263,  "end": 298,  "en": "You find yourself", "zh": "此刻，你正身处"},
+  {"id": 4,  "start": 315,  "end": 409,  "en": "face to face with the great Alzara.", "zh": "伟大的阿尔扎拉面前。"},
+  {"id": 5,  "start": 443,  "end": 520,  "en": "And... I suspect you wish me", "zh": "而我猜……你希望我"},
+  {"id": 6,  "start": 538,  "end": 587,  "en": "to look into your future.", "zh": "为你窥探未来的命运。"},
+  {"id": 7,  "start": 676,  "end": 704,  "en": "Yes...", "zh": "是的……"},
+  {"id": 8,  "start": 726,  "end": 773,  "en": "...the fog is clearing.", "zh": "……迷雾正在散去。"},
+  {"id": 9,  "start": 842,  "end": 947,  "en": "I see a shadow in the doorway.", "zh": "我看见门口立着一道黑影。"},
+  {"id": 10, "start": 1035, "end": 1157, "en": "Silent footsteps in the hallways...", "zh": "走廊里回荡着无声的脚步……"},
+  {"id": 11, "start": 1204, "end": 1305, "en": "An unlatched gate, you did not open...", "zh": "一扇未曾闩上的铁门，并非由你推开……"},
+  {"id": 12, "start": 1367, "end": 1447, "en": "A missing item, you did not take...", "zh": "一件凭空消失的物品，并非被你取走……"},
+  {"id": 13, "start": 1564, "end": 1691, "en": "I see a young boy watched from afar,", "zh": "我看见一个年幼的男孩，正被人从远处窥视，"},
+  {"id": 14, "start": 1766, "end": 1851, "en": "a young boy who once was brave,", "zh": "一个曾经无比勇敢的男孩，"},
+  {"id": 15, "start": 1888, "end": 1918, "en": "but now...", "zh": "如今却……"},
+  {"id": 16, "start": 1936, "end": 1960, "en": "...afraid.", "zh": "……心生畏惧。"},
+  {"id": 17, "start": 2081, "end": 2165, "en": "What you have heard here has been foreseen", "zh": "你在此听闻的一切，皆已被预见，"},
+  {"id": 18, "start": 2214, "end": 2274, "en": "by the great Alzara.", "zh": "为伟大的阿尔扎拉所洞见。"},
+  {"id": 19, "start": 2316, "end": 2397, "en": "Until the dawn of the following day,", "zh": "直至明日破晓之前，"},
+  {"id": 20, "start": 2412, "end": 2498, "en": "I will have nothing more to say...", "zh": "我将不再多言……"}
+]

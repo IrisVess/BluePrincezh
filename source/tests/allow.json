@@ -1,0 +1,67 @@
+{
+ "T05": [
+  "0 COINS",
+  "0 KEYS",
+  "1 COIN",
+  "1 GEM",
+  "1 KEY",
+  "2 COIN",
+  "2 GEMS",
+  "2 KEYS",
+  "3 COIN",
+  "3 KEYS",
+  "4 COIN",
+  "5 COIN",
+  "GEM PURCHASE",
+  "KEY PURCHASE",
+  "SET OF GEMS (4)",
+  "USE KEY"
+ ],
+ "T12": [
+  "Selectssssssssssssss",
+  "DCPOWER inc.",
+  "C X\\n\\n\\n\\n\\nE T",
+  " craft   raft\\ndraft    raft\\nsmile    mile\\ndarling daring",
+  "sturdy   \\n        <size=6>STUDY",
+  "spear\\npearl    pear\\npeart",
+  "coat  cat\\n chat",
+  "beard  bard",
+  "Glove    |   Love\\nSting   |   Sing\\nCrowd   |   Crow\\nGrown   |   Gow",
+  "Face & Ace",
+  " craft   raft\\ndraft    raft\\nsmile    mile\\nvial     viral",
+  "beard   bard",
+  "acre\\nface    ace\\nlace",
+  "coat  cat\\n\\n cold  old-",
+  "vxmu",
+  "RF123RF12344",
+  "SEMENT",
+  "I\\n\\nI\\nO\\nO"
+ ],
+ "T14": [
+  "id=317268:tion"
+ ],
+ "T14_reasons": {
+  "id=317268:tion": "Ransom Note cutout syllable 'tion' intentionally untranslated; distinct from 36-space-padded REALM & RUIN torn header 'TION'"
+ },
+ "T12_reasons": {
+  "Selectssssssssssssss": "Hidden Unity UI placeholder text (never shown as real content)",
+  "DCPOWER inc.": "In-world company logo/brand name",
+  "C X\\n\\n\\n\\n\\nE T": "Letter-grid cipher puzzle (must keep English letters)",
+  " craft   raft\\ndraft    raft\\nsmile    mile\\ndarling daring": "Study 44-letter Painting Pairings English 1-letter-diff wordplay puzzle",
+  "sturdy   \\n        <size=6>STUDY": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "spear\\npearl    pear\\npeart": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "coat  cat\\n chat": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "beard  bard": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "Glove    |   Love\\nSting   |   Sing\\nCrowd   |   Crow\\nGrown   |   Gown\\n": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "Face & Ace": "Study 44-letter Painting Pairings English wordplay puzzle",
+  " craft   raft\\ndraft    raft\\nsmile    mile\\nvial     viral": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "beard   bard": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "acre\\nface    ace\\nlace": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "coat  cat\\n\\n cold  old-": "Study 44-letter Painting Pairings English wordplay puzzle",
+  "vxmu": "Handwritten cipher/ornament token on security monitor doc",
+  "RF123RF12344": "Terminal diagnostic/placeholder serial string",
+  "SEMENT": "Split word-fragment sign (BA + SEMENT) in basement puzzle",
+  "I\\n\\nI\\nO\\nO": "Binary/Roman symbol indicator"
+ },
+ "_note": "只放人工核对过、确认无害的条目；每条写明理由见 T12_reasons 与 README"
+}

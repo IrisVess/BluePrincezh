@@ -1,0 +1,278 @@
+{
+ "You Found Blueprint": [
+  [
+   "/You Found Blueprint/Text/GameObject/Prescription (1)",
+   315219,
+   "THE MOUNT HOLLY",
+   4.0
+  ],
+  [
+   "/You Found Blueprint/Text/GameObject/First Letter (2)",
+   316848,
+   "B",
+   18.0
+  ],
+  [
+   "/You Found Blueprint/Text/GameObject/Item Name (2)",
+   319388,
+   "LUEPRINT",
+   11.0
+  ],
+  [
+   "/You Found Blueprint/Text/GameObject/Description (1)",
+   313462,
+   "\"    This will serve as a useful map and\\n  inventory log during your adventure.\\n\\n\\nYou may access the <color=#58B5F8>Blueprint Menu</color>\\n                    by pressing\"",
+   3.0
+  ],
+  [
+   "/You Found Blueprint/Text/GameObject/turn on for PS controller/or text",
+   316217,
+   "'or   '",
+   3.0
+  ]
+ ],
+ "You Found Ivory Dice": [
+  [
+   "/You Found Ivory Dice/Text/GameObject/Prescription (2)",
+   316254,
+   "A PAIR OF",
+   3.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/First Letter (4)",
+   308376,
+   "I",
+   16.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/Item Name (4)",
+   318603,
+   "VOR",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/Item Name (6)",
+   308305,
+   "Y",
+   12.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/First Letter (5)",
+   308155,
+   "D",
+   17.3
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/Item Name (5)",
+   313680,
+   "ICE",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/Description (2)",
+   308840,
+   "\"While drafting, instead of selecting\\na Floorplan, you may instead roll the dice\\nto choose your Floorplan for you.\\n\\nIf you do, gain         .\"",
+   3.6
+  ],
+  [
+   "/You Found Ivory Dice/Text/GameObject/3",
+   308574,
+   "3",
+   6.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Prescription (2)",
+   312220,
+   "A PAIR OF",
+   3.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/First Letter (4)",
+   317946,
+   "I",
+   16.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Item Name (4)",
+   313657,
+   "VOR",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Item Name (6)",
+   310857,
+   "Y",
+   12.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/First Letter (5)",
+   310480,
+   "D",
+   17.3
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Item Name (5)",
+   312948,
+   "ICE",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Description (3)",
+   315964,
+   "+2",
+   8.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice/Description (2)",
+   313381,
+   "\"While drafting, you may use  .\\nto draft a random floorplan instead\\nof one of your presented options.\\n\\nIf the room is <color=#FF2323>red</color>, lose 5 \\nOtherwise, gain 5  \"",
+   3.6
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Prescription (2)",
+   314334,
+   "A PAIR OF",
+   3.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/First Letter (4)",
+   308259,
+   "I",
+   16.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Item Name (4)",
+   307825,
+   "VOR",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Item Name (6)",
+   312486,
+   "Y",
+   12.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/First Letter (5)",
+   314912,
+   "D",
+   17.3
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Item Name (5)",
+   309585,
+   "ICE",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Description (3)",
+   318755,
+   "+2",
+   8.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/new dice (1)/Description (2)",
+   319656,
+   "\"While drafting, instead of selecting\\na floorplan, you may use      to\\nchoose your floorplan for you.\\n\\nIf you do, gain  <size=5>5     </size>and ignore\\nany additional      costs of the floorplan.\\n\"",
+   3.6
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Prescription (2)",
+   315550,
+   "A PAIR OF",
+   3.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/First Letter (4)",
+   315776,
+   "I",
+   16.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Item Name (4)",
+   315303,
+   "VOR",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Item Name (6)",
+   315039,
+   "Y",
+   12.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/First Letter (5)",
+   309911,
+   "D",
+   17.3
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Item Name (5)",
+   309603,
+   "ICE",
+   11.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Description (3)",
+   315021,
+   "+2",
+   8.0
+  ],
+  [
+   "/You Found Ivory Dice/Text/reroll dice/Description (2)",
+   318841,
+   "\"While drafting, you may use \\n      to roll new floorplans.\\n\\n\"",
+   4.0
+  ]
+ ],
+ "You Found Coin Purse": [
+  [
+   "/You Found Coin Purse/Text/GameObject/Prescription (2)",
+   315230,
+   "A SMALL",
+   3.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/First Letter (4)",
+   310669,
+   "C",
+   20.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/Item Name (4)",
+   317010,
+   "OIN",
+   11.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/First Letter (5)",
+   311644,
+   "P",
+   15.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/Item Name (5)",
+   315204,
+   "URSE",
+   11.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/Description (2)",
+   308864,
+   "\"Each time you collect         ,\\nearn an additional          in interest.\"",
+   3.6
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/5",
+   315200,
+   "3",
+   6.0
+  ],
+  [
+   "/You Found Coin Purse/Text/GameObject/1",
+   316301,
+   "1",
+   6.0
+  ]
+ ]
+}

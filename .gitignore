@@ -1,0 +1,11 @@
+backup/
+data/
+_old_v1/
+*.zip
+__pycache__/
+*.pyc
+obj/
+out/
+# never upload the 999 cheat plugin
+*Cheat999*
+*cheat999*
