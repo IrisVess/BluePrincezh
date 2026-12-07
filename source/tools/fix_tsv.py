@@ -952,6 +952,10 @@ sys.path.insert(0, TOOLS)
 import v6_fixes
 v6_fixes.apply(globals())
 
+# --- v8 (2026-12-07): accepted QA fixes (tools/v8_fixes.py + tools/v8_accept.json) ---
+import v8_fixes
+v8_fixes.apply(globals())
+
 # Write output TSV deterministically
 out_path = sys.argv[1]
 os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)

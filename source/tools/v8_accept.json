@@ -1,0 +1,512 @@
+[
+{
+"line": 282,
+"en": "Terrace",
+"old": "平台",
+"new": "阳台"
+},
+{
+"line": 295,
+"en": "Vestibule",
+"old": "门厅",
+"new": "门廊"
+},
+{
+"line": 337,
+"en": "A quaint floral sitting room surrounded entirely by tinted glass panes. The Solarium is ideal for tea in the afternoons or getting some sun without the hassle of going outside.",
+"old": "一间别致的花卉起居室，四周全是有色玻璃窗。阳光房最适合午后饮茶，或者不用出门就能晒晒太阳。",
+"new": "一间别致的花卉起居室，四周全是有色玻璃窗。日光室最适合午后饮茶，或者不用出门就能晒晒太阳。"
+},
+{
+"line": 441,
+"en": "<size=1.3>DATE: APR. 5 1987                        RE: freezer access\\n\\nChef,\\nPlease don't worry too much about freezer access. The experiments\\nwe’re doing aren’t very sensitive and they are already accounting\\nfor normal variations due to expected use and staff traffic.\\nHowever, surprisingly, we did see a major temperature rise on\\nFriday which I believe may be related, not to your freezer visit,\\nbut to the use of furnace in close proximity.\\n\\nIn the future, you should try to draft that a bit further away,\\nas the temperature rise from drafting that room has a major\\neffect on temperature in the house and even more so in rooms in\\nclose proximity to it.\\n",
+"old": "<size=1.3>日期：1987 年 4 月 5 日                        事由：冷冻室使用\\n\\n主厨：\\n请不必太担心冷冻室的使用问题。我们正在做的实验\\n并不是很敏感，而且已经考虑到了正常使用和员工进出\\n造成的常规波动。\\n不过，出人意料的是，我们在星期五确实观测到一次大幅升温。\\n我认为这可能与你去冷冻室无关，\\n而是与附近使用了熔炉房室有关。\\n\\n今后，你应该尽量把那个房间抽选在离这里远一点的地方，\\n因为抽选那个房间所带来的升温会对整座宅子的温度\\n产生很大影响，对邻近房间的影响更甚。\\n",
+"new": "<size=1.3>日期：1987 年 4 月 5 日                        事由：冷冻室使用\\n\\n主厨：\\n请不必太担心冷冻室的使用问题。我们正在做的实验\\n并不是很敏感，而且已经考虑到了正常使用和员工进出\\n造成的常规波动。\\n不过，出人意料的是，我们在星期五确实观测到一次大幅升温。\\n我认为这可能与你去冷冻室无关，\\n而是与附近使用了熔炉房有关。\\n\\n今后，你应该尽量把那个房间抽选在离这里远一点的地方，\\n因为抽选那个房间所带来的升温会对整座宅子的温度\\n产生很大影响，对邻近房间的影响更甚。\\n"
+},
+{
+"line": 463,
+"en": "\\n<size=4.4>WEST WING ONLY</size>\\n- Garage            - West Wing Hall\\n- Her Ladyship's Chamber <size=2.5>(from south facing doors)</size>\\n\\n<size=4.4>EAST WING ONLY</size>\\n- East Wing Hall      - Master Bedroom\\n\\n<size=4.4>OTHER SPECIAL CASES</size>\\n- Conservatory <size=2.5>(only draftable in a corner)</size>\\n- Bookshop <size=2.5>(only draftable from Library)</size>",
+"old": "<line-height=219%>\\n<size=4.4>仅限西翼</size>\\n- 车库            - 西翼大厅\\n- 夫人寝室 <size=2.5>（从朝南的门）</size>\\n\\n<size=4.4>仅限东翼</size>\\n- 东翼大厅      - 主卧室\\n\\n<size=4.4>其他特殊情况</size>\\n- 暖房 <size=2.5>（只能在角落抽选）</size>\\n- 书店 <size=2.5>（只能从图书馆抽选）</size>",
+"new": "<line-height=219%>\\n<size=4.4>仅限西翼</size>\\n- 车库            - 西翼大厅\\n- 夫人寝室 <size=2.5>（从朝南的门）</size>\\n\\n<size=4.4>仅限东翼</size>\\n- 东翼大厅      - 主卧室\\n\\n<size=4.4>其他特殊情况</size>\\n- 温室花房 <size=2.5>（只能在角落抽选）</size>\\n- 书店 <size=2.5>（只能从图书馆抽选）</size>"
+},
+{
+"line": 464,
+"en": "TOMB isn't the only dead end you'll find on the grounds. There are a total of eight OUTER ROOMS, which are rooms that are draftable  outside of the house.              \\n  These floorplans are unique, not only in where they can be drafted but also in the fact that they are floorplans that cannot lead to the expansion of further rooms, making them the perfect candi-dant for dead ends. They are also able to be drafted at the very beginning of the day which allows architects to plan out",
+"old": "墓室并不是你在庭院区能找到的唯一一处死路。总共有八个外部房间，也就是可以在房子外面抽选的房间。              \\n  这些平面图之所以独特，不仅在于它们可以抽选的位置，还在于它们无法通向更多房间的扩建，因此是死路的完美候选。它们还可以在一天刚开始时就抽选，这让建筑师能够规划",
+"new": "墓室并不是你在庭院区能找到的唯一一处死路。总共有八个外屋，也就是可以在房子外面抽选的房间。              \\n  这些平面图之所以独特，不仅在于它们可以抽选的位置，还在于它们无法通向更多房间的扩建，因此是死路的完美候选。它们还可以在一天刚开始时就抽选，这让建筑师能够规划"
+},
+{
+"line": 502,
+"en": "<size=1.3>DATE: APR. 4 1987                   SUBJECT: freezer access\\n\\nRandolph, \\nAs I know you’ve been conducting temperature-related experiments\\nthis past week, I’ve tried my best to avoid accessing my frozen\\nstock during your normal working hours, however, on Friday\\nI was making my famous black truffle pizza and had to visit the\\nfreezer for a few ingredients. I hope I didn’t mess anything up!\\n\\n-Chef DeCamp\\n",
+"old": "<size=1.3>日期：1987 年 4 月 4 日                   主题：冷库使用\\n\\n伦道夫：\\n我知道你上周一直在做与温度相关的实验，\\n所以我尽量避免在你的正常工作时间\\n去取冷冻库存。不过周五\\n我在做我拿手的黑松露披萨，不得不\\n去冷库取几样食材。希望我没把什么弄乱！\\n\\n——德坎普主厨\\n",
+"new": "<size=1.3>日期：1987 年 4 月 4 日                   主题：冷冻室使用\\n\\n伦道夫：\\n我知道你上周一直在做与温度相关的实验，\\n所以我尽量避免在你的正常工作时间\\n去取冷冻库存。不过周五\\n我在做我拿手的黑松露披萨，不得不\\n去冷冻室取几样食材。希望我没把什么弄乱！\\n\\n——德坎普主厨\\n"
+},
+{
+"line": 582,
+"en": "HAS BEEN<b><size=2.5> PERMANENTLY</size></b> UNLOCKED\\n\\n\\n<size=2>\\nThe <b>WEST GATE PATH</b> allows access\\nto the <b>OUTER ROOM</b> each day.\\n\\n\\n<i>(Permanent changes do not reset each day)",
+"old": "已被<b><size=2.5>永久</size></b>解锁\\n\\n\\n<size=2>\\n<b>西门小径</b>让你每天都能\\n进入<b>外部房间</b>。\\n\\n\\n<i>（永久改变不会每天重置）",
+"new": "已被<b><size=2.5>永久</size></b>解锁\\n\\n\\n<size=2>\\n<b>西门小径</b>让你每天都能\\n进入<b>外屋</b>。\\n\\n\\n<i>（永久改变不会每天重置）"
+},
+{
+"line": 590,
+"en": "IN THE CONSERVATORY, YOU WILL BE ABLE TO <i><b>PERMANENTLY</b></i> ADJUST THE RARITY AND RATES THAT DETERMINE HOW OFTEN CERTAIN FLOORPLANS ARE DRAWN.",
+"old": "在暖房中，你将能够<i><b>永久</b></i>调整决定某些平面图被抽到频率的稀有度和概率。",
+"new": "在温室花房中，你将能够<i><b>永久</b></i>调整决定某些平面图被抽到频率的稀有度和概率。"
+},
+{
+"line": 613,
+"en": "<nobr>Ballroom</nobr>         <nobr>Music Room</nobr>         <nobr>Conservatory</nobr>",
+"old": "<nobr>舞厅</nobr>         <nobr>音乐室</nobr>         <nobr>暖房</nobr>",
+"new": "<nobr>舞厅</nobr>         <nobr>音乐室</nobr>         <nobr>温室花房</nobr>"
+},
+{
+"line": 619,
+"en": "\\nwhen you draft a\\n<size=2>MUSIC ROOM, BALLROOM\\nor CONSERVATORY",
+"old": "\\n当你抽选\\n<size=2>音乐室、舞厅\\n或暖房时",
+"new": "\\n当你抽选\\n<size=2>音乐室、舞厅\\n或温室花房时"
+},
+{
+"line": 744,
+"en": "The last Outer Room is a floorplan with a function that isn't as straightforward as the others. Just what is a blessing? How much gold do I need to give? How long does it last? The SHRINE is a space of rev-erence, a  mystical cavern filled with the glow of candlelight, and those that show respect and pay tribute are blessed by the unseen forces that guide this world. BLESSINGS are persistent benefits that last several days, and are ",
+"old": "最后一个外部房间是一张功能不如其他房间那样直观的平面图。祝福到底是什么？我需要献上多少金币？它能持续多久？神龛是一处令人肃然起敬的空间，一个闪烁着烛光的神秘洞穴，那些表达敬意、献上供奉的人，会得到引导这个世界的无形力量的祝福。祝福是一种持续性的增益，可维持数天，并且",
+"new": "最后一个外屋是一张功能不如其他房间那样直观的平面图。祝福到底是什么？我需要献上多少金币？它能持续多久？神龛是一处令人肃然起敬的空间，一个闪烁着烛光的神秘洞穴，那些表达敬意、献上供奉的人，会得到引导这个世界的无形力量的祝福。祝福是一种持续性的增益，可维持数天，并且"
+},
+{
+"line": 830,
+"en": "Simon, <br>Last weekend, I started making a list of Upgrade disks I knew of. It’s only half of them, but hopefully it will be of some help!  <br><br>Her Ladyship’s Chamber - Mechanarium - Freezer - Morning Room - Tomb - Great Hall - Vault - Garage <br><br>-Kimberly",
+"old": "西蒙，<br>上周末，我开始列一份我知道的升级光盘清单。虽然只有一半，但希望能帮上点忙！<br><br>夫人寝室 - 机械馆 - 冷冻室 - 晨间起居室 - 墓室 - 大厅 - 金库 - 车库<br><br>——金伯莉",
+"new": "西蒙，<br>上周末，我开始列一份我知道的升级磁盘清单。虽然只有一半，但希望能帮上点忙！<br><br>夫人寝室 - 机械馆 - 冷冻室 - 晨间起居室 - 墓室 - 大厅 - 金库 - 车库<br><br>——金伯莉"
+},
+{
+"line": 929,
+"en": "preferred strategies but also enables them to adapt their creations to evolving project require-ments. Furthermore, the UPGRADE DISK's array of plans ensures that no two architects will follow the same path, forstering a landscape of diverse      architectural designs.",
+"old": "偏好的策略，还能让他们根据不断变化的项目需求调整自己的作品。此外，升级光盘中丰富多样的方案确保了没有两位建筑师会走上同一条路，从而造就了一片多元的      建筑设计天地。",
+"new": "偏好的策略，还能让他们根据不断变化的项目需求调整自己的作品。此外，升级磁盘中丰富多样的方案确保了没有两位建筑师会走上同一条路，从而造就了一片多元的      建筑设计天地。"
+},
+{
+"line": 930,
+"en": "preferred strategies but also enables them to adapt their creations to evolving project requirements. Furthermore, the UPGRADE DISK's array of plans ensures that no two architects will follow the same path, fostering a landscape of diverse      architectural designs.",
+"old": "偏好的策略，还能让他们根据不断变化的项目需求调整自己的作品。此外，升级光盘中丰富多样的方案确保了没有两位建筑师会走上同一条路，从而造就了一片多元的      建筑设计天地。",
+"new": "偏好的策略，还能让他们根据不断变化的项目需求调整自己的作品。此外，升级磁盘中丰富多样的方案确保了没有两位建筑师会走上同一条路，从而造就了一片多元的      建筑设计天地。"
+},
+{
+"line": 1017,
+"en": "A charming spot granting guests a bit of fresh air and open skies within the privacy of the manor walls. You can’t quite put your finger on it, but this room now really reminds you of the Corridor.",
+"old": "一处迷人的地方，让客人在宅邸围墙的私密之中也能享受些许新鲜空气和开阔的天空。你说不清为什么，但这个房间现在真的让你想起了长廊。",
+"new": "一处迷人的地方，让客人在宅邸围墙的私密之中也能享受些许新鲜空气和开阔的天空。你说不清为什么，但这个房间现在真的让你想起了过道。"
+},
+{
+"line": 1031,
+"en": "Another aspect to consider when planning your house is the order in which you draft rooms. For instance, if you draft CLOISTER before TERRACE, you will be down 3 gems. But, if you draft them in the reverse order, CLOISTER would",
+"old": "规划宅邸时另一个需要考虑的方面，是抽选房间的顺序。例如，如果你在露台之前抽选回廊，你会少 3 颗宝石。但如果你按相反的顺序抽选，回廊就会",
+"new": "规划宅邸时另一个需要考虑的方面，是抽选房间的顺序。例如，如果你在阳台之前抽选回廊，你会少 3 颗宝石。但如果你按相反的顺序抽选，回廊就会"
+},
+{
+"line": 1263,
+"en": "the grounds and is considered one of the <b>Outer Rooms</b>. As such, it can be drafted at the very start of the day, allowing architects to know immediately whether their strategy should be",
+"old": "庭院区抽选，属于<b>外部房间</b>之一。因此，它在一天刚开始时就可以被抽选，让建筑师立刻知道他们的策略是否应该",
+"new": "庭院区抽选，属于<b>外屋</b>之一。因此，它在一天刚开始时就可以被抽选，让建筑师立刻知道他们的策略是否应该"
+},
+{
+"line": 1340,
+"en": "You dug up a secret Floorplan!\\n\\n<size=1>Would you like to <b><size=1.2>permanently</b></size> add\\n</size><size=1.5><b>CONSERVATORY</b></size>\\nto your drafting pool?",
+"old": "你挖出了一张秘密平面图！\\n\\n<size=1>你想要<b><size=1.2>永久</b></size>将\\n</size><size=1.5><b>暖房</b></size>\\n加入你的抽选池吗？",
+"new": "你挖出了一张秘密平面图！\\n\\n<size=1>你想要<b><size=1.2>永久</b></size>将\\n</size><size=1.5><b>温室花房</b></size>\\n加入你的抽选池吗？"
+},
+{
+"line": 1481,
+"en": "Would you like to use the <color=#49AB2E>CONSERVATORY</color> to\\nRESET this floorplan's rarity to                 ? ",
+"old": "你想使用<color=#49AB2E>暖房</color>吗？\\n<pos=9.77>将此平面图的稀有度重置为<pos=37.89><color=#00000000>.</color>",
+"new": "你想使用<color=#49AB2E>温室花房</color>吗？\\n<pos=9.77>将此平面图的稀有度重置为<pos=37.89><color=#00000000>.</color>"
+},
+{
+"line": 1585,
+"en": "\\n   [Test 205] at Atmospheric Pressure 93kpa\\n<size=2>in Mt. Holly Freezer</size>\\n\\nLab Technician : ______________",
+"old": "\\n   [测试 205] 大气压 93kpa\\n<size=2>于霍利山冰柜中</size>\\n\\n实验室技术员：______________",
+"new": "\\n   [测试 205] 大气压 93kpa\\n<size=2>于霍利山冷冻室中</size>\\n\\n实验室技术员：______________"
+},
+{
+"line": 1614,
+"en": "When you reach Rank 8 each day, you may\\nchoose Knight, Bishop, Rook or Queen.\\n\\nGain the power of that piece \\nuntil the end of the day.",
+"old": "每天当你抵达第 8 排时，你可以\\n选择骑士、主教、城堡或王后。\\n\\n获得该棋子的能力，\\n直到当天结束。",
+"new": "每天当你抵达第 8 排时，你可以\\n选择马、象、车或后。\\n\\n获得该棋子的能力，\\n直到当天结束。"
+},
+{
+"line": 1722,
+"en": "<nobr>Gallery</nobr>         <nobr>Closed Exhibit</nobr>",
+"old": "<nobr>画廊</nobr>         <nobr>闭馆展区</nobr>",
+"new": "<nobr>画廊</nobr>         <nobr>闭馆展厅</nobr>"
+},
+{
+"line": 1723,
+"en": "<nobr>The Kennel</nobr>         <nobr>Dovecote</nobr>         <nobr>Aquarium</nobr>",
+"old": "<nobr>狗舍</nobr>         <nobr>鸽舍</nobr>         <nobr>水族馆</nobr>",
+"new": "<nobr>犬舍</nobr>         <nobr>鸽舍</nobr>         <nobr>水族馆</nobr>"
+},
+{
+"line": 1807,
+"en": "Guide to Outer Rooms  . . . . . . . . . . . . . . .   8",
+"old": "外部房间指南  . . . . . . . . . . . . . . .   8",
+"new": "外屋指南  . . . . . . . . . . . . . . .   8"
+},
+{
+"line": 1818,
+"en": "An Introduction to the Shrine  . . . . . . . . . .   10",
+"old": "圣坛简介  . . . . . . . . . .   10",
+"new": "神龛简介  . . . . . . . . . .   10"
+},
+{
+"line": 2322,
+"en": "\\nthe red shade he was aware.\\n He never caught a glimpse,",
+"old": "\\n他察觉到了那抹红影。\\n 却始终未能瞥见一眼，",
+"new": "\\n他所知晓的那抹红之外。\\n 他始终未能瞥见一眼，"
+},
+{
+"line": 2452,
+"en": "You cannot use REPELLENT on this room's floorplan.",
+"old": "你不能对这个房间的平面图使用驱避剂。",
+"new": "你不能对这个房间的平面图使用驱虫剂。"
+},
+{
+"line": 2493,
+"en": "<color=#4C6138>OUTER ROOMS</color> OF NOTE",
+"old": "值得注意的<color=#4C6138>外部房间</color>",
+"new": "值得注意的<color=#4C6138>外屋</color>"
+},
+{
+"line": 2511,
+"en": "Architectural Digest's Guide to Outer Rooms",
+"old": "《建筑文摘》外部房间指南",
+"new": "《建筑文摘》外屋指南"
+},
+{
+"line": 2623,
+"en": "<color=#5693A4>SHRINE</color>\\nBLESSINGS",
+"old": "<color=#5693A4>圣坛</color>\\n祝福",
+"new": "<color=#5693A4>神龛</color>\\n祝福"
+},
+{
+"line": 2683,
+"en": "<nobr>Furnace</nobr>         <nobr>Freezer</nobr>",
+"old": "<nobr>熔炉房室</nobr>         <nobr>冷冻室</nobr>",
+"new": "<nobr>熔炉房</nobr>         <nobr>冷冻室</nobr>"
+},
+{
+"line": 2982,
+"en": "<color=#52B74F>Conservatory</color> ",
+"old": "<color=#52B74F>暖房</color> ",
+"new": "<color=#52B74F>温室花房</color> "
+},
+{
+"line": 2996,
+"en": "<color=#52B74F>Terrace</color>",
+"old": "<color=#52B74F>露天平台</color>",
+"new": "<color=#52B74F>阳台</color>"
+},
+{
+"line": 3009,
+"en": "<color=#C20F00>Closed Exhibit</color>",
+"old": "<color=#C20F00>闭馆展区</color>",
+"new": "<color=#C20F00>闭馆展厅</color>"
+},
+{
+"line": 3011,
+"en": "<color=#C20F00>Furnace</color>",
+"old": "<color=#C20F00>熔炉房室</color>",
+"new": "<color=#C20F00>熔炉房</color>"
+},
+{
+"line": 3025,
+"en": "<color=#E78F52>Corridor</color>",
+"old": "<color=#E78F52>通廊</color>",
+"new": "<color=#E78F52>过道</color>"
+},
+{
+"line": 3157,
+"en": "An introduction to the SHRINE",
+"old": "圣坛简介",
+"new": "神龛简介"
+},
+{
+"line": 3185,
+"en": "A permanent addition\\nto THE SHRINE",
+"old": "圣坛的\\n一项永久扩建",
+"new": "神龛的\\n一项永久扩建"
+},
+{
+"line": 4555,
+"en": "\\nOf the world I had to share",
+"old": "\\n那个我不得不与人分享的世界",
+"new": "\\n那个我想与他分享的世界"
+},
+{
+"line": 4580,
+"en": "\\nFor all things Blue,",
+"old": "\\n为一切蓝色之物，",
+"new": "\\n一切蓝色之物，"
+},
+{
+"line": 4642,
+"en": "  He couldn’t see beyond",
+"old": "  他看不清远方",
+"new": "  他望不见……"
+},
+{
+"line": 4843,
+"en": "The prince had a love,",
+"old": "王子有一位爱人，",
+"new": "王子热爱"
+},
+{
+"line": 4962,
+"en": "12 -  X - 8:49  - ARCHIVES",
+"old": "12 -  X - 8:49  - 档案馆",
+"new": "12 -  X - 8:49  - 档案室"
+},
+{
+"line": 5134,
+"en": "TYPE : <color=#9A8932>Shops</color>\\n\\nCOLOR : <color=#9A8932>Gold</color>\\n\\nAssociated Resource : <color=#9A8932>Coins</color>\\n\\nAverage Number of doors : 2\\n\\nExtra Items? : Never for Free!\\n\\nSynergies: \\n\\n\\t• Coin Purse\\n\\t• Coupon Book\\n\\t• Vault",
+"old": "类型 : <color=#9A8932>商店房间</color>\\n\\n颜色 : <color=#9A8932>金色</color>\\n\\n关联资源 : <color=#9A8932>硬币</color>\\n\\n平均门数 : 2\\n\\n额外物品？ : 从不免费！\\n\\n协同: \\n\\n\\t• 零钱包\\n\\t• 优惠券册\\n\\t• 金库",
+"new": "类型：<color=#9A8932>商店房间</color>\\n\\n颜色：<color=#9A8932>金色</color>\\n\\n关联资源：<color=#9A8932>硬币</color>\\n\\n平均门数：2\\n\\n额外物品？ : 从不免费！\\n\\n协同： \\n\\n\\t• 零钱包\\n\\t• 优惠券册\\n\\t• 金库"
+},
+{
+"line": 5135,
+"en": "TYPE : <color=#C80000>Red Rooms</color>\\n\\nCOLOR : <color=#C80000>Red</color>\\n\\nAssociated Resource : <color=#C80000>Vexation</color>\\n\\nAverage Number of doors : 3-4\\n\\nExtra Items? : Seldom\\n\\nSynergies: \\n\\n\\t• Shelter\\n\\t• Tomato Soup\\n\\t• Skilled Players",
+"old": "类型 : <color=#C80000>红色房间</color>\\n\\n颜色 : <color=#C80000>红色</color>\\n\\n关联资源 : <color=#C80000>烦恼</color>\\n\\n平均门数 : 3-4\\n\\n额外物品？ : 很少\\n\\n协同: \\n\\n\\t• 防空洞\\n\\t• 番茄汤\\n\\t• 高手玩家",
+"new": "类型：<color=#C80000>红色房间</color>\\n\\n颜色：<color=#C80000>红色</color>\\n\\n关联资源：<color=#C80000>烦恼</color>\\n\\n平均门数：3-4\\n\\n额外物品？ : 很少\\n\\n协同： \\n\\n\\t• 防空洞\\n\\t• 番茄汤\\n\\t• 高手玩家"
+},
+{
+"line": 5350,
+"en": "Her Ladyship's Spare Room",
+"old": "夫人的空房",
+"new": "夫人备用寝室"
+},
+{
+"line": 5759,
+"en": "GROTTO!!!!",
+"old": "岩洞!!!!",
+"new": "岩洞！！！！"
+},
+{
+"line": 18438,
+"en": "   Secondly, the box was secured by a rusted yet robust padlock and would not open easily without a key. Jesper looked over to see the driver quietly observing from his indentured position.\\n\\n   “Do you perhaps have a key you can provide me to open this box?”\\n\\n   Without emotion the driver replied, “There is no key to that box.”\\n\\n    Jesper stood up, “Easy enough then.”",
+"old": "   其次，箱子被一把生锈但结实的挂锁锁着，没有钥匙不易打开。杰斯珀转头看去，只见车夫正从他那卑微的位置上静静地注视着。\\n   “你能不能给我一把钥匙，好让我打开这个盒子？”\\n   司机面无表情地答道：“那个盒子没有钥匙。”\\n\\n    杰斯珀站起身来：“那就好办了。”",
+"new": "   其次，箱子被一把生锈但结实的挂锁锁着，没有钥匙不易打开。杰斯珀转头看去，只见车夫正从他那卑微的位置上静静地注视着。\\n   “你能不能给我一把钥匙，好让我打开这个盒子？”\\n   车夫面无表情地答道：“那个盒子没有钥匙。”\\n\\n    杰斯珀站起身来：“那就好办了。”"
+},
+{
+"line": 18456,
+"en": "(and an additional +5    if you have\\na furnace in yo",
+"old": "（若你庄园内有锅炉房，\\n还可额外 +5 步）",
+"new": "（若你庄园内有锅熔炉房，\\n还可额外 +5 步）"
+},
+{
+"line": 21534,
+"en": "1. PICK SOUND AMPLIFIER",
+"old": "1. PICK SOUND AMPLIFIER",
+"new": "1. 撬锁扩音器"
+},
+{
+"line": 26398,
+"en": "2. PICK SOUND AMPLIFIER",
+"old": "2. PICK SOUND AMPLIFIER",
+"new": "2. 撬锁扩音器"
+},
+{
+"line": 31238,
+"en": "3. PICK SOUND AMPLIFIER",
+"old": "3. PICK SOUND AMPLIFIER",
+"new": "3. 撬锁扩音器"
+},
+{
+"line": 33288,
+"en": "<size=1.32>DATE: FEB. 10 1987                    SUBJECT: stop recording\\n\\r\\nKirk,\\r\\n\\r\\nPer our last meeting, effective immediately, please suspend all\\nsecurity camera recordings. Live surveillance has been approved,\\nbut the Baron no longer wishes to have tape logs of activity\\non the estate. I know this might seem like a security risk, but I\\npromise, good reasoning is behind this seemingly unsound decision. \\r\\n\\r\\n-Randolph Moore\\r",
+"old": "<size=1.32>日期：1987 年 2 月 10 日                    主题：停止录音\\n\\n柯克：\\n\\n根据上次会议的决定，即日起，请暂停所有\\n安保摄像头的录像。实时监控已获批准，\\n但男爵不再希望保留庄园内活动的\\n录像记录。我知道这看起来可能有安全隐患，但我\\n保证，这个看似不妥的决定背后自有充分的理由。 \\n\\n——伦道夫·摩尔",
+"new": "<size=1.32>日期：1987 年 2 月 10 日                    主题：停止录像\\n\\n柯克：\\n\\n根据上次会议的决定，即日起，请暂停所有\\n安保摄像头的录像。实时监控已获批准，\\n但男爵不再希望保留庄园内活动的\\n录像记录。我知道这看起来可能有安全隐患，但我\\n保证，这个看似不妥的决定背后自有充分的理由。 \\n\\n——伦道夫·摩尔"
+},
+{
+"line": 33291,
+"en": "<size=1.32>DATE: NOV. 5 1986                   Subject: Another Request\\n\\nMr. Darren,\\r\\nIf you have any more of those red and blue memo-sheets, the\\nBaron has requested a handful of each for a new project he is\\nworking on in the Clock Tower.\\r\\n\\r\\nFor my part, I can’t understand for the life of me why you and\\nthe Baron continually insist on confounding my staff and every\\nother person who stumbles upon one of your colored memos. I’m\\nnot confident confusion is the best security, but it's not my\\ndepartment so I’ll leave that up to you and the Baron\\r.\\n\\r\\n-Anne Babbage\\r\\n",
+"old": "<size=1.32>日期：1986 年 11 月 5 日                   主题：又一项请求\\n\\n达伦先生：\\n如果你那里还有红色和蓝色的便笺纸，\\n男爵想每种各要一小沓，用于他在\\n钟楼里进行的一个新项目。\\n\\n就我而言，我怎么也想不明白，为什么你和男爵总要坚持\\n让我的员工，以及其他每一个偶然撞见你们那些彩色便笺的人\\n摸不着头脑。我不太相信制造混乱\\n就是最好的安保，不过这不归我管，\\n所以就交给你和男爵定夺吧.\\n\\n——安妮·巴贝奇\\n",
+"new": "<size=1.32>日期：1986 年 11 月 5 日                   主题：又一项请求\\n\\n达伦先生：\\n如果你那里还有红色和蓝色的便笺纸，\\n男爵想每种各要一小沓，用于他在\\n钟楼里进行的一个新项目。\\n\\n就我而言，我怎么也想不明白，为什么你和男爵总要坚持\\n让我的员工，以及其他每一个偶然撞见你们那些彩色便笺的人\\n摸不着头脑。我不太相信制造混乱\\n就是最好的安保，不过这不归我管，\\n所以就交给你和男爵定夺吧。\\n\\n——安妮·巴贝奇\\n"
+},
+{
+"line": 33292,
+"en": "<size=1.36>DATE: FEB. 22 1987                      RE: electronic mail\\n\\n\\r\\nYes, and don’t worry - this communication method is fully\\nsecure. I am the only lab technician with network access and\\nthe only one who uses this terminal. I’m working to get you\\nsome more supplies, but I’m not focusing on essentials as I\\nbelieve there’s enough food in the shelter to last for the\\nduration. Though I think it’d be wise if you can do a quick\\ninventory to confirm that.\\r\\n",
+"old": "<size=1.36>日期：1987 年 2 月 22 日                      事由：电子邮件\\n\\n\\n是的，别担心——这种通信方式完全\\n安全。我是唯一一个能访问网络的实验室技术员，\\n也是唯一一个使用这台终端的人。我正在设法给你们弄\\n更多补给，不过我没把重点放在必需品上，因为我\\n相信防空洞里的食物足够撑过\\n这段时间。不过我觉得你们最好能快速\\n清点一下，确认这一点。\\n",
+"new": "<size=1.36>日期：1987 年 2 月 22 日                      事由：电子邮件\\n\\n\\n是的，别担心——这种通信方式完全\\n安全。我是唯一一个能访问网络的实验室技术员，\\n也是唯一一个使用这台终端的人。我正在设法给你们弄\\n更多补给，不过我没把重点放在必需品上，因为我\\n相信避难所里的食物足够撑过\\n这段时间。不过我觉得你们最好能快速\\n清点一下，确认这一点。\\n"
+},
+{
+"line": 33293,
+"en": "<size=1.3>DATE: APR. 5 1987                        RE: freezer access\\n\\nChef,\\nPlease don't worry too much about freezer access. The experiments\\nwe’re doing aren’t very sensitive and they are already accounting\\nfor normal variations due to expected use and staff traffic.\\nHowever, surprisingly, we did see a major temperature rise on\\nFriday which I believe may be related, not to your freezer visit,\\nbut to the use of furnace in close proximity.\\n\\nIn the future, you should try to draft that a bit further away,\\nas the temperature rise from drafting that room has a major\\neffect on temperature in the house and even more so in rooms in\\nclose proximity to it.\\n\\r\\n-Randolph\\r\\n\\n",
+"old": "<size=1.3>日期：1987 年 4 月 5 日                        事由：冷冻室使用\\n\\n主厨：\\n请不必太担心冷冻室的使用问题。我们正在做的实验\\n并不是很敏感，而且已经考虑到了正常使用和员工进出\\n造成的常规波动。\\n不过，出人意料的是，我们在星期五确实观测到一次大幅升温。\\n我认为这可能与你去冷冻室无关，\\n而是与附近使用了熔炉房室有关。\\n\\n今后，你应该尽量把那个房间抽选在离这里远一点的地方，\\n因为抽选那个房间所带来的升温会对整座宅子的温度\\n产生很大影响，对邻近房间的影响更甚。\\n\\n——伦道夫\\n\\n",
+"new": "<size=1.3>日期：1987 年 4 月 5 日                        事由：冷冻室使用\\n\\n主厨：\\n请不必太担心冷冻室的使用问题。我们正在做的实验\\n并不是很敏感，而且已经考虑到了正常使用和员工进出\\n造成的常规波动。\\n不过，出人意料的是，我们在星期五确实观测到一次大幅升温。\\n我认为这可能与你去冷冻室无关，\\n而是与附近使用了熔炉房有关。\\n\\n今后，你应该尽量把那个房间抽选在离这里远一点的地方，\\n因为抽选那个房间所带来的升温会对整座宅子的温度\\n产生很大影响，对邻近房间的影响更甚。\\n\\n——伦道夫\\n\\n"
+},
+{
+"line": 33384,
+"en": "BLACKPRINTS",
+"old": "黑色平面图",
+"new": "黑图"
+},
+{
+"line": 33462,
+"en": "Dead End Contest",
+"old": "尽头房间大赛",
+"new": "死路房间大赛"
+},
+{
+"line": 33486,
+"en": "Enter Time...",
+"old": "输入时长...",
+"new": "输入时长……"
+},
+{
+"line": 33500,
+"en": "FIT THE LOCK",
+"old": "与锁孔不匹配",
+"new": "匹配此锁孔"
+},
+{
+"line": 33521,
+"en": "Geist Bedroom",
+"old": "幽灵卧室",
+"new": "幽灵客房"
+},
+{
+"line": 33535,
+"en": "Guess Bedroom",
+"old": "猜谜卧室",
+"new": "猜谜客房"
+},
+{
+"line": 33549,
+"en": "He looked and he looked under beds and in nooks,\\nHe questioned the maids, he questioned the cooks,\\nIt was already over when he spoke to the chauffeur, \\nWho told him new clues were found only in books.\\n",
+"old": "他看了又看，床底下和角落里都找遍了，\\n他询问了女仆，又询问了厨师，\\n当他找司机问话时，一切都已经结束了， \\n是谁告诉他，新线索只能在书里找到。",
+"new": "他看了又看，床底下和角落间里都找遍了，\\n他询问了女仆，又询问了厨师，\\n当他找司机问话时，一切都已经结束了， \\n是谁告诉他，新线索只能在书里找到。"
+},
+{
+"line": 33550,
+"en": "He looked and he looked under beds and in nooks,\\nhe questioned the maids, he questioned the cooks,\\nIt was already over, when he spoke to the chauffeur, \\nWho told him new clues were found only in books.\\n",
+"old": "他看了又看，床底下和角落里都找遍了，\\n他询问了女仆，又询问了厨师，\\n当他找司机问话时，一切已经结束了， \\n是谁告诉他，新线索只能在书里找到。",
+"new": "他看了又看，床底下和角落间里都找遍了，\\n他询问了女仆，又询问了厨师，\\n当他找司机问话时，一切已经结束了， \\n是谁告诉他，新线索只能在书里找到。"
+},
+{
+"line": 33558,
+"en": "Hey Simon,\\n<size=1.5> </size>\\nI’m going to assume at this point, you’ve likely reached the upper ranks of the house and run into our keycard security doors. These are actually a fairly new addition to the house that were designed by Kirk Darren and myself and were installed after an unfortunate incident two years ago when some of your Uncle’s correspondence was stolen by a member of the staff who had somehow managed to reach a room that they should not have been able to find. We’re still not 100% sure how he got past the antechamber seals, but it was clear after that episode, that not every member of the staff should have unchecked access to the higher ranks of the estate. \\n\\nIt’s important to note here, that in my own experience, I have found every other member of the staff to be extremely trustworthy and unwavering in their loyalty to your uncle.",
+"old": "嘿，西蒙：\\n<size=1.5> </size>\\n我猜，到这时你很可能已经到达了宅子的高排，遇到了我们的门禁卡安保门。这其实是宅子里相当新的设施，由柯克·达伦和我一同设计。两年前发生了一起不幸的事件：一名员工不知怎么找到了一个他本不该找到的房间，偷走了你叔叔的一些信件，之后我们才装上了这些门。我们至今仍不能百分之百确定他是怎么通过前厅封印的，但那件事之后，有一点很清楚：并不是每位员工都应该不受限制地进入庄园的高排区域。\\n\\n这里需要特别指出的是，就我自己的经验而言，我发现其他每一位员工都极其值得信赖，对您的舅舅忠贞不渝。",
+"new": "嘿，西蒙：\\n<size=1.5> </size>\\n我猜，到这时你很可能已经到达了宅子的高排，遇到了我们的门禁卡安保门。这其实是宅子里相当新的设施，由柯克·达伦和我一同设计。两年前发生了一起不幸的事件：一名员工不知怎么找到了一个他本不该找到的房间，偷走了你叔叔的一些信件，之后我们才装上了这些门。我们至今仍不能百分之百确定他是怎么通过前厅封印的，但那件事之后，有一点很清楚：并不是每位员工都应该不受限制地进入庄园的高排区域。\\n\\n这里需要特别指出的是，就我自己的经验而言，我发现其他每一位员工都极其值得信赖，对你叔叔忠贞不渝。"
+},
+{
+"line": 33575,
+"en": "IF WE SPEND A MIN OR TEN\\nLOUNGING IN THE DEN\\nYOU’LL KNOW WHICH BIN\\nI’M OFTEN IN\\n",
+"old": "若我们在起居室里\\n闲坐上十来分钟\\n你便会明白我常待在\\n哪一个箱格之中\\n",
+"new": "若我们在小书房里\\n闲坐上十来分钟\\n你便会明白我常待在\\n哪一个箱格之中\\n"
+},
+{
+"line": 33576,
+"en": "IF WE SPEND A MIN OR TEN\\nSITTING IN THE DEN\\nYOU’LL KNOW WHICH BIN\\nI’M OFTEN IN\\n",
+"old": "若我们在起居室里\\n静坐上十来分钟\\n你便会明白我常待在\\n哪一个箱格之中\\n",
+"new": "若我们在小书房里\\n静坐上十来分钟\\n你便会明白我常待在\\n哪一个箱格之中\\n"
+},
+{
+"line": 33605,
+"en": "January 8th, 1991\\n\\nMy ambition has been reignited! I overheard, perhaps with some prodding, that the employee contracts for the staff are kept within the Baron's private office on the tenth rank. A fact that I found quite remarkable considering that the house only has nine ranks. This all but confirms the long held suspicion that the rumored forty-sixth room is in fact, north of the <size=2.4>ANTECHAMBER. A suspicion that I had always considered too obvious to be plausible.\\n\\nAs much as I wish to abandon all pretense of caring about \\nmy job to focus on this new project, I fear I must resume my gardening duties for the sake of appearances. It has, after all, been a long time since the north side of the house has received the groundskeeper's undivided attention. Let's trim the hedges and see what we find.\\n",
+"old": "1991 年 1 月 8 日\\n我的雄心又被点燃了！我无意中听说（或许是旁敲侧击打听来的），员工的雇佣合同保存在男爵位于第十排的私人办公室里。考虑到这栋房子只有九排，我觉得这一点相当耐人寻味。这几乎证实了长久以来的猜测：传闻中的第四十六个房间其实就在<size=2.4>前厅的北边。这个猜测我一直觉得太过显而易见，反而不太可信。\\n尽管我很想彻底放下一切伪装，不再假装在乎 \\n辞去工作专心投入这个新项目，但为了掩人耳目，恐怕我还得继续做园丁的活。毕竟，宅邸北侧已经很久没有得到园丁的全心照料了。我们去修剪树篱，看看能发现什么吧。",
+"new": "1991 年 1 月 8 日\\n我的雄心又被点燃了！我无意中听说（或许是旁敲侧击打听来的），员工的雇佣合同保存在男爵位于第十排的私人办公室里。考虑到这栋房子只有九排，我觉得这一点相当耐人寻味。这几乎证实了长久以来的猜测：传闻中的第四十六个房间其实就在<size=2.4>前厅的北边。这个猜测我一直觉得太过显而易见，反而不太可信。\\n尽管我很想彻底放下一切伪装，不再假装在乎\\n我的工作，好专心投入这个新项目，但为了掩人耳目，恐怕我还得继续做园丁的活。毕竟，宅邸北侧已经很久没有得到园丁的全心照料了。我们去修剪树篱，看看能发现什么吧。"
+},
+{
+"line": 33643,
+"en": "MORE...",
+"old": "更多...",
+"new": "更多……"
+},
+{
+"line": 33663,
+"en": "Mr. Ruota,\\r\\nMrs. Babbage has told me that you will be overseeing network maintenance over the next few weeks while I will be gone and I apologize in advance for the extra workload. I believe I will be back in Reddington by the middle of February but even that is not a certainty. Either way, I do not anticipate there \\n\\r",
+"old": "鲁奥塔先生：\\n巴贝奇夫人告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n",
+"new": "鲁奥塔先生：\\n巴贝奇太太告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n"
+},
+{
+"line": 33712,
+"en": "PICK SOUND AMPLIFIER",
+"old": "拾取声音放大器",
+"new": "撬锁扩音器"
+},
+{
+"line": 33744,
+"en": "Quest Bedroom",
+"old": "探索卧室",
+"new": "任务客房"
+},
+{
+"line": 33821,
+"en": "Spare Patio",
+"old": "备用天井",
+"new": "备用露台"
+},
+{
+"line": 33824,
+"en": "Spare Veranda",
+"old": "备用走廊露台",
+"new": "备用游廊"
+},
+{
+"line": 33836,
+"en": "TERMINAL TIMEOUT SETTINGS",
+"old": "<line-height=72%>终端超时设置\\n\\n电",
+"new": "<line-height=72%>终端超时设置"
+},
+{
+"line": 33845,
+"en": "THE KEY DOES",
+"old": "这把钥匙",
+"new": "这把钥匙可以"
+},
+{
+"line": 33846,
+"en": "THE KEY DOES NOT",
+"old": "这把钥匙",
+"new": "这把钥匙无法"
+},
+{
+"line": 33874,
+"en": "The prince had a love,\\nFor all things Blue,\\n“It’s the only true color,\\nIn my humble view.”\\n",
+"old": "王子有一位爱人，\\n为一切蓝色之物，\\n“它是唯一真正的颜色，\\n依我拙见。”",
+"new": "王子热爱\\n一切蓝色之物，\\n“它是唯一真正的颜色，\\n依我拙见。”"
+},
+{
+"line": 33886,
+"en": "Top Five Dead Ends",
+"old": "五大尽头房间",
+"new": "五大死路房间"
+},
+{
+"line": 33965,
+"en": "bandits melt away when presented with a berry basket. Any suspicions that the driver might have had instantly evaporated, for even the notion of a member of the Unholy Hounds picking berries seemed farcical.\\n\\n   The softened expression even made allowances for a smile, “Berries, eh? Say, you couldn’t have picked a better spot for them, could you? I used to pick berries here as a boy!”\\n\\n   Jesper took his cue to finally step forward out from behind the bush, proudly brandishing his basket, “I know, and what luck I found them! I have only just begun picking, and look how many I have! It would have taken me four-fold the time back home to procure this number.”\\n\\n   The driver bent down for a closer look, “And where is your home, boy? It must be quite far?”",
+"old": "强盗们一见到一篮浆果便悄然散去。司机心中原有的任何怀疑也随即烟消云散，因为光是想象「邪恶猎犬帮」的成员去采浆果，就已经荒唐可笑了。\\n   那张缓和下来的脸甚至挤出了一丝笑意：“浆果，是吧？哎，你可真会挑地方啊！我小时候就常在这儿摘浆果！”\\n   杰斯珀借机终于从灌木丛后面走了出来，得意地挥舞着他的篮子，「我知道，我找到它们真是运气好！我才刚开始摘，瞧瞧我已经摘了多少！要是在老家，得花四倍的时间才能采到这么多。」\\n   司机弯下腰凑近看了看：“那你的家在哪儿，孩子？一定很远吧？”",
+"new": "对强盗的恐惧，一见到一篮浆果便化为乌有。车夫心中原有的任何怀疑也随即烟消云散，因为光是想象「邪恶猎犬帮」的成员去采浆果，就已经荒唐可笑了。\\n   那张缓和下来的脸甚至挤出了一丝笑意：“浆果，是吧？哎，你可真会挑地方啊！我小时候就常在这儿摘浆果！”\\n   杰斯珀借机终于从灌木丛后面走了出来，得意地挥舞着他的篮子：“我知道，我找到它们真是运气好！我才刚开始摘，瞧瞧我已经摘了多少！要是在老家，得花四倍的时间才能采到这么多。”\\n   车夫弯下腰凑近看了看：“那你的家在哪儿，孩子？一定很远吧？”"
+},
+{
+"line": 33989,
+"en": "gain 1 key for every 2\\n         Hallways in your house.\\n",
+"old": "宅邸中每有 2 条走\\n         宅邸中的走廊。",
+"new": "宅邸中每有 2 条走廊，\\n         便获得 1 把钥匙。\\n"
+},
+{
+"line": 34074,
+"en": "Mr. Ruota,\\nMrs. Babbage has told me that you will be overseeing network maintenance over the next few weeks while I will be gone and I apologize in advance for the extra workload. I believe I will be back in Reddington by the middle of February but even that is not a certainty. Either way, I do not anticipate there",
+"old": "鲁奥塔先生：\\n巴贝奇夫人告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n",
+"new": "鲁奥塔先生：\\n巴贝奇太太告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n"
+},
+{
+"line": 34075,
+"en": "Mr. Ruota,\\nMrs. Babbage has told me that you will be overseeing network maintenance over the next few weeks while I will be gone and I apologize in advance for the extra workload. I believe I will be back in Reddington by the middle of February but even that is not a certainty. Either way, I do not anticipate there\\n",
+"old": "鲁奥塔先生：\\n巴贝奇夫人告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n",
+"new": "鲁奥塔先生：\\n巴贝奇太太告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n"
+},
+{
+"line": 34076,
+"en": "Mr. Ruota,\\nMrs. Babbage has told me that you will be overseeing network maintenance over the next few weeks while I will be gone and I apologize in advance for the extra workload. I believe I will be back in Reddington by the middle of February but even that is not a certainty. Either way, I do not anticipate there\\n\\n",
+"old": "鲁奥塔先生：\\n巴贝奇夫人告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n",
+"new": "鲁奥塔先生：\\n巴贝奇太太告诉我，接下来几周我离开期间将由您负责网络维护工作，先为额外增加的工作量向您致歉。我想我大概二月中旬就会回到雷丁顿，但这也不敢打包票。无论如何，我预计届时不会有\\n"
+}
+]

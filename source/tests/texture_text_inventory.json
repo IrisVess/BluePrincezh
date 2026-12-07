@@ -183,8 +183,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "9eaca38ec062cf541368f38b060fa546",
-   "expected_md5": "e7feb35d58942951844dbca5998ebd31",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "d8831b364fcd35b9e7e4383c22806026",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07c"
   },
   {
    "name": "hallway-1key-w",
@@ -273,8 +274,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "d8050c29c39a7cb64c4689da3fea1ff2",
-   "expected_md5": "8aa862b47345ee40fb517deb747c7a48",
-   "note": "Missed room card: Cloister of Joya"
+   "expected_md5": "5ea38c14ab78d1723cc8460a9f2c8305",
+   "note": "Missed room card: Cloister of Joya",
+   "v9": "2026-12-07b"
   },
   {
    "name": "herladyshipschamber-n",
@@ -303,8 +305,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "249dc3ac8e3da447b1d96003ea33f576",
-   "expected_md5": "81041982f2b700a4a5b9b3c68c8be574",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "27c55fc95bb4e86ca8a46edcefb265b0",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07c"
   },
   {
    "name": "greenhouse-s",
@@ -333,8 +336,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "ace5b0b09a0ce6e3523e131c3e4bd45b",
-   "expected_md5": "c6fc9861788b52880ac62b859e6859f1",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "ea29739af471f3ba0b8cee6d62ed2c07",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "vestibule-4",
@@ -348,8 +352,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "ba2a34361880a23b7415c0774d1897a5",
-   "expected_md5": "4246867c8c1f1c76022cb46a5f5d424b",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "282168813868d69a42f254203367563f",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "office-e",
@@ -363,8 +368,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "d9646d37bb8f3f0bc54c4b7bcbae03c3",
-   "expected_md5": "a66adc7a7715aaf81606986fc3a4db7c",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "9e40d520abcb44716b86b5b84bfe3a4f",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "thefoundation-w",
@@ -1098,8 +1104,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "c3aa2b991a7443148598ec33227a8875",
-   "expected_md5": "986489de0a1796f8f6cb9fe662f2dad7",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "3b735efdeb8f83344302c3a9044dbc56",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "billiardroom-speakeasy-w",
@@ -1173,8 +1180,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "1510b5ea72d571447cc8e8a9bfe1f267",
-   "expected_md5": "485f2ef2aa1e5531568985134eeadbb0",
-   "note": "Missed room card: Cloister of Rynna"
+   "expected_md5": "f0460797bc254c657deca1a0d94971d4",
+   "note": "Missed room card: Cloister of Rynna",
+   "v9": "2026-12-07b"
   },
   {
    "name": "mailroom-intransit-w",
@@ -1293,8 +1301,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6d4994953ecf4f0b700c14f68c90728b",
-   "expected_md5": "13e31b1abcfecae11c223ee866b0929d",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "a1bcac240a9a47f8fe873598447ed9cf",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "guestbedroom-guess-e",
@@ -1473,8 +1482,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6e957264e9d1016932bf24282ad60703",
-   "expected_md5": "0f5f40bccbe1c59278a473fcae3d9d32",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "9105d93bc9dfc86330ea105e3843bd9a",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "walkincloset-n",
@@ -1653,8 +1663,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "4a04587fe0ed2019b902075f56fdb779",
-   "expected_md5": "49f1231b287cdbb971948c76ad3eefcb",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "a95a29adff4280351ba9a07e2a1ddd34",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "locksmith-s",
@@ -1683,8 +1694,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "a6de31d2549f2a86faec6d4b5da6bf08",
-   "expected_md5": "b2b6be016c2d976e7b9f74e3deefc2f6",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "d062e72beb723fc623075c2c3fe28d4b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "guestbedroom-quest-e",
@@ -1713,8 +1725,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "78e6ce43e3a76e830ea22f7b277a111f",
-   "expected_md5": "31f8a4e7f70e0ffdc4141ed1dc888bf8",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "8da56e6e2eaedf78e6ab9b276b04a84b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "drawingroom-n",
@@ -1863,8 +1876,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "e21bec09ee28583f6afd67b2b216146f",
-   "expected_md5": "e9be7f701161adf1358b02e2f4cb541b",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "59f50a0c5edcd59a288498b3fd556cdd",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "utilitycloset-w",
@@ -2358,8 +2372,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6c3b1804540554b6a97b5815aee8eec9",
-   "expected_md5": "fffe21145fcfdb7bde5c5addc27d8587",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "0ea1477b6dd2b3e106ed920a284644e9",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "herladyshipschamber-s",
@@ -2778,8 +2793,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "8a7230b810bbe224cf3ac7f0b9d30566",
-   "expected_md5": "e9d8d9681144aef4fc7187a609376ddc",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "142a4e02b2953ac30017abc8a026312b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "rumpusroom-s",
@@ -2823,8 +2839,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "96f3640bbf09dd7627320f68ce30783c",
-   "expected_md5": "294f6988dbaeb07e383f095ce3ea3577",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "6b0876eafa35123eeb8c5aec8c4710d8",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "workshop-s",
@@ -2883,8 +2900,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "bdd0e8daf4b7dd1538f54d7a5dbdc89e",
-   "expected_md5": "303aeea8d45fad0d86cfa95910a0cc44",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "860969c06b928755114295440b3efafb",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "boudoir-par-e",
@@ -2913,8 +2931,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "35a3dc432fdcdef872a8af16f74844a0",
-   "expected_md5": "45a0efc44c2dbcce7fe48318e20339e8",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "1143226d9e266a38f08425139a2c65f4",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "billiardroom-poolhallB-s",
@@ -2928,8 +2947,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "68e11dff4cf226516b6b76c50a204d3a",
-   "expected_md5": "33c03940a5170c9b61d2722ada6f5d21",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "36440e560cf4bbb04f09f0706d78931e",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "rotunda-w",
@@ -2973,8 +2993,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "354a8f85dc8e6be01861bcc12a61fef9",
-   "expected_md5": "db7b8c9ff71da8292aa243dc910cbea5",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "9502634e26bc70eb2e599bb4bc5e16de",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "monringroom-w",
@@ -3048,8 +3069,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "db3968320597ae617032d9d98dfc21b3",
-   "expected_md5": "923efc03fc06d98369a67dd7a8e631ff",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "a3cdfd48af8c02e907b72f27e8621e9f",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "nook-breakfast-n",
@@ -3393,8 +3415,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6d4994953ecf4f0b700c14f68c90728b",
-   "expected_md5": "89b58448ee5c1b0b6e297c22a820f0b6",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "923ca4b61187d5ff9fd3d4e37b6572d0",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "vault-e",
@@ -3483,8 +3506,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "354a8f85dc8e6be01861bcc12a61fef9",
-   "expected_md5": "b30edb44d97f8c44bed4d057e1244be4",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "b174b122091dd3642449e98c006ddf33",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "mailroom-w-deliv",
@@ -3588,8 +3612,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "0378e21c59462682e28d9809dbcca43d",
-   "expected_md5": "7af49b68cd5b4162b18c89122bb8cf95",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "39dd2a9338c878204a65844e0cd07a52",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "closet-hall-n",
@@ -3873,8 +3898,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "bd744df8d5f1fe8ea1661c1710b71f99",
-   "expected_md5": "b912d8481472351fc04f759413c3338e",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "d1503bcb390a7516fd6c22ee9d85fda6",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "boudoir-obs-s",
@@ -4786,8 +4812,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "e82d133aa3a39b81f49fc79a8442ce99",
-   "expected_md5": "715300ab7e96ad36008930587ef02442",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "ba72bf468829bf24f0a3d00377b6a37b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "mailroom-intransit-s",
@@ -4981,8 +5008,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "4c10ba2300955e31e18675602f006cd9",
-   "expected_md5": "e9bba1c1200b6d9f7c88206147cffba1",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "fd4f29065ec9de45a2b7fa6944c90601",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "corriyard-e",
@@ -5386,8 +5414,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "8810b20fab8d8b9a38d6bd88814db847",
-   "expected_md5": "5bee60635b45ccba2c21a29a7e590c0a",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "6376e6b8785a59d9c5ba448bb7a144cb",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "locksmith-e",
@@ -5626,8 +5655,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "c889928648adfe5b04ced96fff0b65a0",
-   "expected_md5": "42a65bd164e00e655834ee398cb90773",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "4e180b0761da6d029af35f15cb006ffb",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "cloister-of-orinda",
@@ -5641,8 +5671,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "bc11b9c52dfb267c8d9c1803c863b235",
-   "expected_md5": "996e735c16093c264c4e4b9254389db5",
-   "note": "Missed room card: Cloister of Orinda"
+   "expected_md5": "53cac647f7da8dc920f900fa169ac046",
+   "note": "Missed room card: Cloister of Orinda",
+   "v9": "2026-12-07"
   },
   {
    "name": "guestbedroom-n",
@@ -6059,8 +6090,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6e4d1c68206f4eb75c952c4f8bc9d268",
-   "expected_md5": "e2b444486b6d52856b89895a053cdc6d",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "b300fd74bc8e456c512623edb57e3ba2",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "nook-w",
@@ -6194,8 +6226,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "58c741295cff85315de85dde3bed3ee8",
-   "expected_md5": "c779f8db80cef98758fa26abbec28a27",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "54c26dee47d038029d6951821e223769",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "room8-e",
@@ -6254,8 +6287,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6f98bb909782d66d230eba6bf64de905",
-   "expected_md5": "8d2268de19fcbf68f13f9cb4e94e6662",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "9f0d235ca15f58b438d7610f4bb5ef6c",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07c"
   },
   {
    "name": "billiardroom-breakroom-e",
@@ -6464,8 +6498,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "c31b155d333e688c61b3bd8452b6d39b",
-   "expected_md5": "7958b7da8180209319d09ef297185ce8",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "06939404ff15e9912f1ebc93b6b614e9",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "office-w",
@@ -6479,8 +6514,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "8351d0ae2da9866aad2fe4f03823c026",
-   "expected_md5": "1073f33dcf81919ce6b4deb8fdaf7555",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "66b3c10764cfe26528ef357f49bc28f1",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "courtyard-digs-w",
@@ -6719,8 +6755,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "ab1c92694dfeaee088409a139094a4f3",
-   "expected_md5": "3f477d64599f317f672811fe14f5483a",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "1a15e4738aa6942daa15043cd7f4afe6",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "study-s",
@@ -6734,8 +6771,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "5aecf55ea214b6e31386be6b577c938f",
-   "expected_md5": "e02ef7c16ac26c286f82cb7866ac7dc3",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "03e7d81b7f3f5be3dcb6aa176219eefa",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "secretgarden-n",
@@ -6779,8 +6817,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "c4973481d275517c3d7b92fb11ad4ce3",
-   "expected_md5": "c257edbc0f98e5906df5495ed9aa86b9",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "b0fb6831f49d155603698be3fc25032d",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "giftshop-e",
@@ -6959,8 +6998,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "8b83db60642e4a8164b69f6494d40ffb",
-   "expected_md5": "e1001ac55b0ce62ac5e291e69b6d902f",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "403217ffa9cda4260d7449da61536eca",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "courtyard-digs-w",
@@ -7199,8 +7239,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "183fde25de7c302c0cd30541f09be6ae",
-   "expected_md5": "8468813faf0f7f6f5da73cad71fbb63f",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "0fc4fccca10cbf9e3fb2333de2650c1f",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "closet-hall-e",
@@ -8022,8 +8063,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "35a3dc432fdcdef872a8af16f74844a0",
-   "expected_md5": "dd0b858497b3e65047175ffff9bec281",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "5c5afd77fde81dc5004d0372a7838644",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "planetarium-w",
@@ -8412,8 +8454,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "1d14c0e38a90a57bfe970bad3f9762ae",
-   "expected_md5": "e06122623e6282b4469135b3818aaf00",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "49bfa0e50884db39d9734ef35c1889ce",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "bunkroom-gold-e",
@@ -9117,8 +9160,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "9a7ebe4e48abe45e9ff43402dfe64b28",
-   "expected_md5": "f39f5c1a8d5ea962265ad77219b02a65",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "f0407ce85012dfab3b3e742833cbddc1",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "boudoir-par-e",
@@ -9642,8 +9686,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "78e6ce43e3a76e830ea22f7b277a111f",
-   "expected_md5": "5cf73f5029ca0a658538a7b5a17af201",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "edca6261819c3ef5e7f05eee7a9b7b66",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "utilitycloset-s",
@@ -9717,8 +9762,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "2609f0bd69493801fb2f6a54101447b4",
-   "expected_md5": "6d2734b4f9d8d4bcb3b48959d5c23836",
-   "note": "Missed room card: Cloister of Lydia"
+   "expected_md5": "759b53261d5e3835f5c4bd7337006dd2",
+   "note": "Missed room card: Cloister of Lydia",
+   "v9": "2026-12-07"
   },
   {
    "name": "nook-2keys-e",
@@ -9942,8 +9988,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "510a623935d031528b2fca900763b760",
-   "expected_md5": "f254fc994c736054198aa61760a8b411",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "e4c1d5959b5907d6e67b290c3cd268d5",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "trophyroom-w",
@@ -10212,8 +10259,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "814adb50737a638968fe395e90656b39",
-   "expected_md5": "5b144319e8bb095d5826a4c62def80d4",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "c478de88c9b8683b54530ae202ea5b62",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "conferenceroom-s",
@@ -10497,8 +10545,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "4431272847256b14b2ce3ab38495178c",
-   "expected_md5": "7533a73e4cc32fbb734fab9e14d7af25",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "9d9ed20261ecf4071fa7cd21054179f1",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "bunkroom-keys-n",
@@ -10512,8 +10561,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "5f5aee1ec4a23b5608b55ddbbb65d34e",
-   "expected_md5": "32064a5ded204f6a3e3c1ae69ae354c0",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "c899abb3ad6ea0c19c0373d591767f67",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "nook-e",
@@ -10587,8 +10637,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "5140c097572a87185524ca108520caa2",
-   "expected_md5": "6ab8590ddf88ce8b4eced9fbfe1564ea",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "e88b85fdc899765dff3bdca108f0aa92",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "mailroom-freight-w",
@@ -10692,8 +10743,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "354a8f85dc8e6be01861bcc12a61fef9",
-   "expected_md5": "b111b206a18e2ec8d1f6880ba2d9ad55",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "62c2c782bbc69ee2419db6e72aff7156",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "freezer-s",
@@ -10812,8 +10864,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "c297daeb65c20c178bfc1e8eaa7bd87d",
-   "expected_md5": "53ebbc1fb576203088d0ad205ba24b80",
-   "note": "Missed room card: Cloister of Lydia"
+   "expected_md5": "1d94d98d9120a1db795e9f8015570e45",
+   "note": "Missed room card: Cloister of Lydia",
+   "v9": "2026-12-07b"
   },
   {
    "name": "hallway-4keys-n",
@@ -10947,8 +11000,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "cadc0db298aa06ab91c43a2fe4ddcd24",
-   "expected_md5": "8a9ce7e31a3654c95d33cc0a19e798a0",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "c821b9f194dd5e5df04dd86ecc572f7d",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "closedexhibit-e",
@@ -11187,8 +11241,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "ac80c7ecb9a10187eb43af72c387202e",
-   "expected_md5": "afb9c4e07fee4f6dbc3a42f89e4c117d",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "61b5f47cb3664663286092dd41d62172",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "spareroom-foyer-n",
@@ -11202,8 +11257,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "3a8d1c92be4378881429f3608edc3ee7",
-   "expected_md5": "de6e865d518c2c5d222b79382be6f4dd",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "ea010e1428cc5daa983c85eb43bdd9fe",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "parlor-windup-n",
@@ -11322,8 +11378,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "66ed6661ee4e8b4bb2a50215dc83acd4",
-   "expected_md5": "a726e697539fc77d2404735efc300ea3",
-   "note": "Missed room card: Cloister of Dauja"
+   "expected_md5": "b5f1396e7d7704b62b87a17992dc537f",
+   "note": "Missed room card: Cloister of Dauja",
+   "v9": "2026-12-07b"
   },
   {
    "name": "workshop-n",
@@ -11517,8 +11574,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "827d7c19d874dc206741b3e5e5886ed5",
-   "expected_md5": "56fd812354519bb9b0159888d87ded90",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "a7e90b28a35a985dd12bacfe3d7488d5",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "dormitory-w",
@@ -11592,8 +11650,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "b4f8664cd8b53ef7f762c0e0791a3260",
-   "expected_md5": "06f8e48a8bdef0f8eead7ab771381da1",
-   "note": "Missed room card: Cloister of Orinda"
+   "expected_md5": "c26d9c7cd50b99bc366e91a77c6618da",
+   "note": "Missed room card: Cloister of Orinda",
+   "v9": "2026-12-07b"
   },
   {
    "name": "parlor-windup-n",
@@ -11772,8 +11831,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "b01bf92c05a90525e9f1ae5f86943b6a",
-   "expected_md5": "23bcfb705a90d558265cdf45525ad56f",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "1b11160eaeb1d68359d7f3911d358cd6",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "storeroom-keys-n",
@@ -12820,8 +12880,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "f44326ff2fd9d44f636aa144bb9c07f8",
-   "expected_md5": "ce641c58c24d3c57de362e215f8bb63c",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "3fe13442ff53b34cadfac59b86c66a0d",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "security-e",
@@ -13435,8 +13496,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "7fb649150b1382d340b79313659f446b",
-   "expected_md5": "c9e4d3e1266712346b9fe81de969f201",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "fe3e2b5ae2125499ce9293712693af27",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "furnace-w",
@@ -13510,8 +13572,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "1530ff6d984b7b601dc15190901360bc",
-   "expected_md5": "ec6d184de8731f20a80ddf4e57a2e6cf",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "25e2da2774c2ec73d6b22df7669b9ce4",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "draftingstudio-w",
@@ -13735,8 +13798,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "fa7fb6ff39ac64db4abca4fd05c68ab4",
-   "expected_md5": "474c285dff622c776d2cbb7e3b8ec2fb",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "d3a89ccc5a6ef4d7897e72e0532243ab",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "sauna-s",
@@ -13810,8 +13874,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "cbdabf2db6e1a28da3903e297dcf5ec5",
-   "expected_md5": "4c14c0aa2b6599bf47543537cfa9dc0a",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "74865e9cfe4205e4207647c43a3d444e",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "westwinghall-s",
@@ -13960,8 +14025,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "78e6ce43e3a76e830ea22f7b277a111f",
-   "expected_md5": "7966c9a00f5c02df75c5c30d711c0ae1",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "de5aa8cc18c307d4677bccfcbc1df4b7",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "rotunda-w",
@@ -14140,8 +14206,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "9929e9aa689f530d9687bba4afaddbc0",
-   "expected_md5": "8e75591e99522acef79628af267db1a8",
-   "note": "Missed room card: Cloister of Joya"
+   "expected_md5": "cd59c17b4592dc17690b0ec49815ff25",
+   "note": "Missed room card: Cloister of Joya",
+   "v9": "2026-12-07"
   },
   {
    "name": "spareroom-secret-n",
@@ -14200,8 +14267,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "35a3dc432fdcdef872a8af16f74844a0",
-   "expected_md5": "74784228cb46e86b6827a8bf6dcc85c1",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "b7b23d427c38bfade1c70b5f3ed88c86",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "maidschambers-w",
@@ -14380,8 +14448,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "b6730642a45a1c8b7c3947fc0ee5c444",
-   "expected_md5": "1f147b18fc61c0365a628948a415b65a",
-   "note": "Missed room card: Cloister of Draxus"
+   "expected_md5": "ff912b0d417bf4a744669f3a3f8dfe85",
+   "note": "Missed room card: Cloister of Draxus",
+   "v9": "2026-12-07b"
   },
   {
    "name": "lost&found-nw",
@@ -14575,8 +14644,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "78bc2e13d71af7b8f26236c46d4b4a4e",
-   "expected_md5": "89d61a053c855a15819d46b4a0a466ce",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "c4ca03a0c174146c71294f7bc0f522be",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "throneroom-b-w",
@@ -14875,8 +14945,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "07cd80f23e56f51c74236bb2a8e0e9e2",
-   "expected_md5": "ba8cd30e120a71234faa0f40a43b199a",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "1fc96c197813d4d3d70e8f4bf20eabbb",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07c"
   },
   {
    "name": "parlor-windup-e",
@@ -14995,8 +15066,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "ecc22f115d910c84e6c6bd640dc2802e",
-   "expected_md5": "8e214274a03b2d1a40cdbec16d265a0e",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "b4d31b8a9a0ab516293fc3f91f17b88a",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "library-w",
@@ -15160,8 +15232,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "fe2bd3f0241ce6a79413ad520c3136e3",
-   "expected_md5": "b1c2309b2b4170278a79fec00dba27a7",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "984dbf817b3b6851f6256b2fd5fdb7db",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "spareroom-veranda-e",
@@ -15190,8 +15263,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "d4b70ece9473195f28e49cb263d00ef5",
-   "expected_md5": "763b99b533a1dac1fde627070ed41d86",
-   "note": "Missed room card: Cloister of Mila"
+   "expected_md5": "2e3a1b0ffbb3476c1ccdac638f6b624a",
+   "note": "Missed room card: Cloister of Mila",
+   "v9": "2026-12-07b"
   },
   {
    "name": "giftshop-e",
@@ -15325,8 +15399,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "dd2b2a769bb52f5cb4e50cf3942d4466",
-   "expected_md5": "45001d43028f3603a714d9803454e7c4",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "f0c6a92a3e075d71c38f0860624eb0f8",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "thefoundation-w",
@@ -15385,8 +15460,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "6d4994953ecf4f0b700c14f68c90728b",
-   "expected_md5": "700185e5630b471d63d011c455c2bc2c",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "714540ca3d5f87ba04c70e28ef3ec94a",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "spareroom-n",
@@ -15805,8 +15881,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "1b93b90932efb9687233973b7971f3e2",
-   "expected_md5": "b97995f1d049ad1039fab689c404a6b8",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "0f61b8642dea6cb7f187dbed58e1a8de",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "attic-e",
@@ -16015,8 +16092,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "47a5a94d4f31c632f7029c55c2aeff0f",
-   "expected_md5": "0aac635b5794d3ff2beb4101309541cf",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "73c772f5e8aa12c16269f958ec43c85f",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "parlor-funeral-w",
@@ -16045,8 +16123,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "d09f523cc561b28503d6d512b881acaf",
-   "expected_md5": "b824463ae3f8b54348fae3699a227bbf",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "89f676b04cf45dc031858d47a3942dc8",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "maidschambers-n",
@@ -16180,8 +16259,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "07927cbd4b8a1ff659f7a31adeee311d",
-   "expected_md5": "88f4bf78e1a0d591b9daca2967151770",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "ca189cb4f2b08972b2b9b1cd1d470bc1",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "walkincloset-s",
@@ -16210,8 +16290,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "f43f399622c4e1a6cf1e8346bca566e8",
-   "expected_md5": "b341f74c4cd5cd0c7a237be98dc6f937",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "fb0ffacbc5b2fdb183a1b1f5836f5128",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "greathall-ew",
@@ -16538,8 +16619,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "f260867723dc722a533b871a1c1c2101",
-   "expected_md5": "9ae7f678f4919b0e32a353b775c8a02f",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "09c5c22d01f90df1089665201a31d59b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "secretgarden-n",
@@ -16613,8 +16695,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "c478d2dcf7f19b068a69c1603d8dce61",
-   "expected_md5": "c5f79ec7f5d7669cab845e0e25a22528",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "5dc2730664271d69d22d990810331513",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "courtyard-digs-e",
@@ -17243,8 +17326,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "2278bec22fe27a030225d2ed4c43c216",
-   "expected_md5": "05c01ca5c614dfaa4fc472f19ef4606b",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "5ae7f471d9d218dd660fbbc4b5bb066c",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "thefoundation-n",
@@ -17333,8 +17417,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "6bb378226406bd4a93f775163c44cf46",
-   "expected_md5": "b72f4e3bc20517f8e19ae0033ad0c728",
-   "note": "Missed room card: Cloister of Veia"
+   "expected_md5": "983f9c7203720ca62ca3c2eaf594f557",
+   "note": "Missed room card: Cloister of Veia",
+   "v9": "2026-12-07b"
   },
   {
    "name": "guestbedroom-geist-w",
@@ -17363,8 +17448,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "854de63300f950d9db18dd6fab98cbc9",
-   "expected_md5": "54faa79f758f82ec8a2dc042e123c5a9",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "df770418f9369b817789da3878db3fb3",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "den-w",
@@ -17468,8 +17554,9 @@
    "mips": 1,
    "status": "localized_v5",
    "bak_md5": "92f096fa544e202ecd38820f3cd80403",
-   "expected_md5": "ff6a5dd5dcb47cdaa183a1b3467f9e34",
-   "note": "Missed room card: Cloister of Veia"
+   "expected_md5": "760f342f1bc42a8faf138be50a2d5e9a",
+   "note": "Missed room card: Cloister of Veia",
+   "v9": "2026-12-07"
   },
   {
    "name": "spareroom-master-e",
@@ -17618,8 +17705,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "bbbe5798e0a79902fbf2fe4eb0e8a126",
-   "expected_md5": "6672444b36beda36291fbf4ba737e8f7",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "e0e9fa679363654a8846cbbcbea3d47b",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "commissary-s",
@@ -17648,8 +17736,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "02a4db471224181439a0d55f36c1a913",
-   "expected_md5": "f6e116c7f2c98ac79636a7b49a7e1e89",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "c1f2f0c5ecb25e5e091a298231fdfc1c",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07b"
   },
   {
    "name": "guestbedroom-geist-s",
@@ -17693,8 +17782,9 @@
    "mips": 1,
    "status": "localized_v4",
    "bak_md5": "56321ceaf8df6212aa1f5fe9c1133b0a",
-   "expected_md5": "1f37474b555db1a839b453499fd11621",
-   "note": "Localized in v4 texture pass"
+   "expected_md5": "970b8d9875ac3db1f69285b936cd44aa",
+   "note": "Localized in v4 texture pass",
+   "v9": "2026-12-07"
   },
   {
    "name": "dogubombslate",

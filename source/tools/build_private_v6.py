@@ -129,9 +129,7 @@ class Packer:
 
 def pack(group):
     os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
-    for f in os.listdir(os.path.join(OUT, 'data')):
-        if f.startswith(group + '_'):
-            os.remove(os.path.join(OUT, 'data', f))
+    _retire(lambda f: f.startswith(group + '_'))
     P = Packer(group)
     if group in ('tex', 'assets'):
         files = [f for f in RANGE_FILES if (f.endswith('.resS')) == (group == 'tex')]
@@ -154,9 +152,37 @@ def pack(group):
     P.done()
 
 
+def _retire(pred):
+    """Move old part files to data/_old/ (the mounted drive does not allow deleting)."""
+    d = os.path.join(OUT, 'data'); od = os.path.join(d, '_old')
+    os.makedirs(od, exist_ok=True)
+    for f in os.listdir(d):
+        if os.path.isfile(os.path.join(d, f)) and pred(f):
+            dst = os.path.join(od, f)
+            k = 1
+            while os.path.exists(dst):
+                dst = os.path.join(od, f'{f}.{k}'); k += 1
+            os.replace(os.path.join(d, f), dst)
+
+
+def packvid(name):
+    """One deployed video per group (vid_<slug>), so each call stays short."""
+    reg = json.load(open(VIDREG, encoding='utf-8'))['videos'][name]
+    slug = 'vid_' + ''.join(c if c.isalnum() else '' for c in name.lower())
+    os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
+    _retire(lambda f: f.startswith(slug + '_'))
+    new = open(os.path.join(WORK, reg['new_file']), 'rb').read()
+    orig_p = os.path.join(WORK, 'ExportedProject', 'Assets', 'VideoClip', name + '.m4v')
+    assert read(os.path.join(DATA, 'resources.resource'), reg['offset'], len(new)) == new, name + ': game bytes differ'
+    P = Packer(slug)
+    P.range_entry('resources.resource', reg['offset'], read(orig_p, 0, len(new)), new)
+    P.done()
+
+
 def manifest():
     entries, parts = [], []
-    for g in ('tex', 'assets', 'video', 'level2'):
+    vids = sorted(f[6:-5] for f in os.listdir(TMP) if f.startswith('group_vid_') and f.endswith('.json'))
+    for g in ['tex', 'assets', 'video', 'level2'] + vids:
         d = json.load(open(os.path.join(TMP, f'group_{g}.json')))
         entries += d['entries']
         parts += d['parts']
@@ -165,7 +191,7 @@ def manifest():
         b = open(os.path.join(OUT, 'data', p['name']), 'rb').read()
         assert sha(b) == p['sha'] and len(b) == p['size'], p['name']
     stale = [f for f in os.listdir(os.path.join(OUT, 'data')) if f not in on_disk]
-    m = {'game': 'Blue Prince', 'version': 'v6 2026-12-06', 'author': 'Iris',
+    m = {'game': 'Blue Prince', 'version': 'v6.1 2026-12-08', 'author': 'Iris',
          'note': 'private backup of personal image/video localisation',
          'entries': entries, 'parts': parts}
     json.dump(m, open(os.path.join(OUT, 'manifest.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -181,5 +207,7 @@ if __name__ == '__main__':
         videos()
     elif cmd == 'pack':
         pack(sys.argv[2])
+    elif cmd == 'packvid':
+        packvid(sys.argv[2])
     elif cmd == 'manifest':
         manifest()
