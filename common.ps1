@@ -83,3 +83,31 @@ function Find-Game([string]$GamePath, [string]$Root) {
         Write-Host "这个目录里没有 BLUE PRINCE_Data，请重新输入。" -ForegroundColor Yellow
     }
 }
+
+# 覆盖安装：新版本解压到旧版本文件夹里，用旧版本留下的 backup 先把旧补丁还原成原版。
+# 旧版本的清单在 old_manifests 里；备份按内容（SHA-256）对应，校验不过的不写。
+function Restore-OldPatch($Root, $Data) {
+    $bk = Join-Path $Root "backup"
+    $od = Join-Path $Root "old_manifests"
+    if (-not (Test-Path $bk) -or -not (Test-Path $od)) { return 0 }
+    $pool = @{}
+    foreach ($f in (Get-ChildItem -LiteralPath $bk -Filter "*.bin" -File)) { $pool[(Get-FileSha $f.FullName)] = $f.FullName }
+    $done = 0
+    foreach ($mf in (Get-ChildItem -LiteralPath $od -Filter "*.json" -File)) {
+        $om = Get-Content -Raw -Encoding UTF8 -LiteralPath $mf.FullName | ConvertFrom-Json
+        foreach ($e in @($om.entries)) {
+            if (-not $pool.ContainsKey($e.origSha)) { continue }
+            if (-not (Test-Path (Join-Path $Data $e.file))) { continue }
+            try { $s = Get-EntryState $Data $e } catch { continue }
+            if ($s -ne "new") { continue }
+            $target = Join-Path $Data $e.file
+            if ($e.mode -eq "file") {
+                Copy-Item -LiteralPath $pool[$e.origSha] -Destination $target -Force
+            } else {
+                Write-Range $target ([long]$e.offset) ([System.IO.File]::ReadAllBytes($pool[$e.origSha]))
+            }
+            $done++
+        }
+    }
+    return $done
+}
