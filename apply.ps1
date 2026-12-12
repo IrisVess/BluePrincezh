@@ -31,15 +31,23 @@ try {
     # 2. 检查游戏文件：原版 / 已汉化 / 对不上（游戏更新过）
     Write-Host "[2/5] 检查游戏文件..."
     $state = New-Object System.Collections.ArrayList
-    for ($i = 0; $i -lt $entries.Count; $i++) {
-        $e = $entries[$i]
+    foreach ($e in $entries) {
         if (-not (Test-Path (Join-Path $Data $e.file))) { Write-Host "找不到游戏文件 $($e.file)" -ForegroundColor Red; exit 1 }
-        $s = Get-EntryState $Data $e
-        if ($s -eq "other") {
-            Write-Host "游戏文件 $($e.file) 和补丁对不上（游戏可能更新过），已停止，什么都没改。" -ForegroundColor Red
-            exit 1
-        }
-        [void]$state.Add($s)
+        [void]$state.Add((Get-EntryState $Data $e))
+    }
+    if ($state -contains "other") {
+        # 装着旧版本：先用旧版本留下的 backup 还原成原版，再重新检查
+        $k = Restore-OldPatch $Root $Data
+        if ($k -gt 0) { Write-Host "      检测到旧版本汉化，已用 backup 还原 $k 项，继续安装新版本。" }
+        $state = New-Object System.Collections.ArrayList
+        foreach ($e in $entries) { [void]$state.Add((Get-EntryState $Data $e)) }
+    }
+    if ($state -contains "other") {
+        $bad = $entries[$state.IndexOf("other")]
+        Write-Host "游戏文件 $($bad.file) 和补丁对不上，已停止，没有写入新补丁。" -ForegroundColor Red
+        Write-Host "装过旧版本的话：把新版本解压到旧版本的文件夹里（重名文件全部替换），再运行 apply.bat；" -ForegroundColor Yellow
+        Write-Host "旧版本文件夹已经删了的话：先在 Steam 里「验证游戏文件完整性」，再运行 apply.bat。" -ForegroundColor Yellow
+        exit 1
     }
 
     # 3. 文字汉化：BepInEx (be.793) + 原版 BluePrinceJP + 三个修复插件 + 中文翻译表 + 字体，逐个文件复制到游戏目录
@@ -79,7 +87,7 @@ try {
             if ($state[$i] -ne "orig") { continue }
             $e = $entries[$i]
             $f = Join-Path $bk ("{0:D3}.bin" -f $i)
-            if (Test-Path $f) { continue }
+            if ((Test-Path $f) -and ((Get-FileSha $f) -eq $e.origSha)) { continue }   # 旧版本留下的同名备份内容不同，重写
             if ($e.mode -eq "file") {
                 Copy-Item -LiteralPath (Join-Path $Data $e.file) -Destination $f -Force
             } else {

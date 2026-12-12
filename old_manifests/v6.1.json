@@ -1,0 +1,5099 @@
+{
+ "game": "Blue Prince",
+ "version": "v6.1 2026-12-08",
+ "author": "Iris",
+ "note": "private backup of personal image/video localisation",
+ "entries": [
+  {
+   "file": "resources.assets.resS",
+   "offset": 25162192,
+   "length": 16,
+   "origSha": "d244b1ea73cea7e1d40f3e128592dc86f16947e2897db1d0f86b4716b51d012c",
+   "newSha": "5fd78786c0a264a787671fc0ab18dc619d3e51bf8f40afd15f139772aebad4f6",
+   "segments": [
+    [
+     "tex_00.bin",
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25170128,
+   "length": 272,
+   "origSha": "7177978840c3938b6a7379548f0fadb9d41d69eebd2170ced1a614d6954cb31d",
+   "newSha": "1ce7faec552cbc4ac06b57bd66623f4df4ef7d367ae78f32ad0fe9555571c8da",
+   "segments": [
+    [
+     "tex_00.bin",
+     16,
+     272
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25178320,
+   "length": 272,
+   "origSha": "635b01f4fbdd211639dcada863211f5f77b50f5313fe679d008a2eee315ae708",
+   "newSha": "12282e4ca5e3fae91fd3ab24e6a7d4e32b2e55fa1c9a7aec9ea25b25b81df9d2",
+   "segments": [
+    [
+     "tex_00.bin",
+     288,
+     272
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25186512,
+   "length": 288,
+   "origSha": "a6e6816a34977d201fb7245bc0daf1bab8e6c9fb147eb18d2b68805967bc20f2",
+   "newSha": "2d8eea3fa2a438f0de43c017d0a5984c5e2f5b71ac6ead01d214eb5d93c7fc83",
+   "segments": [
+    [
+     "tex_00.bin",
+     560,
+     288
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25194704,
+   "length": 464,
+   "origSha": "0bba1b589b27fb7c45bc4366357cbc9b02d4d797a7b26615dd5c5f66afc196f1",
+   "newSha": "352e306ae76d553220fc482e436451ea052c9b638c0d7a16e9a44b7a8d1c6f4a",
+   "segments": [
+    [
+     "tex_00.bin",
+     848,
+     464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25202896,
+   "length": 512,
+   "origSha": "44e8989890da6e4acf40d6a2eef741592f1d1fd421effb368250c6ad70dc6942",
+   "newSha": "becc5bee2d9a814ffe0cbbf2eccead26766201ca55ad99acb97da75121f236ca",
+   "segments": [
+    [
+     "tex_00.bin",
+     1312,
+     512
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25211088,
+   "length": 608,
+   "origSha": "d6ad8525a1299748b64d405ce059bec69950f63682465c91d25e8aa67b8264d6",
+   "newSha": "d59585077e94333c02093db652407e9c109a7906cad74d315b548e838d2b3deb",
+   "segments": [
+    [
+     "tex_00.bin",
+     1824,
+     608
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25219296,
+   "length": 688,
+   "origSha": "d4a115a160aaad7fe2351a09e9acd909bead699534e7d11a1732c0b4227c7474",
+   "newSha": "6ab517516fa3f214c3c6c3fad2dac684d4e024b55d43393d4f203cd08ea470a1",
+   "segments": [
+    [
+     "tex_00.bin",
+     2432,
+     688
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25227488,
+   "length": 832,
+   "origSha": "8ba75fd0c8346621271e7e6285ea85890cadda08f334c17b383421dd52e15762",
+   "newSha": "7a8f668be48e2fc282886685e3686ecf8221ef03e3fcf9be1f7a8c21504eb3e2",
+   "segments": [
+    [
+     "tex_00.bin",
+     3120,
+     832
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25235680,
+   "length": 848,
+   "origSha": "301a6bb2a95abbaf5f3a3aff8819a1832fcd656e8761bc9b0c629193d2a6e23a",
+   "newSha": "2badec4067b55e7c8e0748389c6b1f005009b7c9750f269d2bf28401361a1d24",
+   "segments": [
+    [
+     "tex_00.bin",
+     3952,
+     848
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25243840,
+   "length": 880,
+   "origSha": "f8246e12eeb23a0c25129ff66b9fe7727f25b24c20d7fa494558cee74af0a99c",
+   "newSha": "9e832a0188767be28f32bcbc69fe3c823f63947defcbfc3637378e28176124ab",
+   "segments": [
+    [
+     "tex_00.bin",
+     4800,
+     880
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25252032,
+   "length": 896,
+   "origSha": "48d31060f0fe6393b1288225acd289155fb9c69d1bea03e7d9c0c2bf7221cb06",
+   "newSha": "5663b805c4841005100f613873e9f5540a1dd26fca2f74baca1174ba6ebee3b8",
+   "segments": [
+    [
+     "tex_00.bin",
+     5680,
+     896
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25260288,
+   "length": 832,
+   "origSha": "33dfed697068f1444cfeb2d9fd8923324962985b36e9f8a2554a598f65ab38e0",
+   "newSha": "04d6ed921eb0160f19d0a643b31d96ac91c81611b5537aa243fc8e7b253507fe",
+   "segments": [
+    [
+     "tex_00.bin",
+     6576,
+     832
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25268496,
+   "length": 816,
+   "origSha": "579f561996be8b1f0cfb744414b8abb5f29a76d0c635c90d7f5ea22523af0cda",
+   "newSha": "147e18f9ffd4a4b2d18c4e5428cb670377c0ecb9a15cb31dceaa35eb094e2255",
+   "segments": [
+    [
+     "tex_00.bin",
+     7408,
+     816
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25276736,
+   "length": 768,
+   "origSha": "41e94b8755c08e9b1cdd09b6e11d9dae6c49e6adf90f39fe3004f3498f5519ac",
+   "newSha": "fb38ce880602bd85b7df80c9c08fb5c6ddb4a02fe9c4faad455018c30ba7b209",
+   "segments": [
+    [
+     "tex_00.bin",
+     8224,
+     768
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25285040,
+   "length": 656,
+   "origSha": "c3fff4d48c1549760b2ba441f73324273739c8595699566bb94e981615546d98",
+   "newSha": "2d1331c6c2769d47dc0507107eee259f83a781297431a273d79fc3876110c968",
+   "segments": [
+    [
+     "tex_00.bin",
+     8992,
+     656
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25293008,
+   "length": 880,
+   "origSha": "430f3b417657c69533a8acf57148c6dedf546d2e9f4ef4a714cff74c6f4a3825",
+   "newSha": "aa24c74fe0cb9a8bda6e6bb519366a118c5d56e59d5d4d09ab4cd5e9167132fc",
+   "segments": [
+    [
+     "tex_00.bin",
+     9648,
+     880
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25301184,
+   "length": 960,
+   "origSha": "eac07698d556602e84bc3d08b6b49a4557f820a2a925a8eb256b9fca5555e612",
+   "newSha": "9d3e3ea9dce0fd2530c38303cf6ba7d6686b417bae7423488ff804a151471fad",
+   "segments": [
+    [
+     "tex_00.bin",
+     10528,
+     960
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25309376,
+   "length": 960,
+   "origSha": "50a7e0a67093a79f408b7344a9a7bf7fa5a759a0a2ebdf8143417ade3b0f3656",
+   "newSha": "03e7a67bb19526bb3e847bb7260d5629f592a540fae0823555b6e9299d5f5dca",
+   "segments": [
+    [
+     "tex_00.bin",
+     11488,
+     960
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25317584,
+   "length": 944,
+   "origSha": "64b5aa3de0fb2658db7159c9bba0db8aa01ea9c7fa99baf9f330bc826e628a68",
+   "newSha": "5c4ad8a0d92686b9b1cb7a510338b777ffb999a37d0bf777ea15e399b149d083",
+   "segments": [
+    [
+     "tex_00.bin",
+     12448,
+     944
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25325776,
+   "length": 944,
+   "origSha": "f3003418bca5215728ebb553c3742d77b33b37fac2b306ce214eddaaf6efd361",
+   "newSha": "d2b29a552fec55333b1e99c8240998b3f4f6d31614e9dec4ff11c88d29afd6cb",
+   "segments": [
+    [
+     "tex_00.bin",
+     13392,
+     944
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25333968,
+   "length": 928,
+   "origSha": "69bdb737468884630fc30e78c3348a40c6f601e7ff01a85faffb9cbf8f5b0af7",
+   "newSha": "1aa08b2869132462dc56ebd17d7e16de8eb9e49ee7f5051e96c1be09e394a779",
+   "segments": [
+    [
+     "tex_00.bin",
+     14336,
+     928
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25339056,
+   "length": 4032,
+   "origSha": "be02449e0b5c8cf4ff6468db40bd8a694de2b3823cc56dbf3004911fcec956ec",
+   "newSha": "27a7a700b6b2bd34db6d285fb9cbba2ace638341d0025b0aee521a46e611ba26",
+   "segments": [
+    [
+     "tex_00.bin",
+     15264,
+     4032
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25347248,
+   "length": 4064,
+   "origSha": "cce81a6bb3a8d0b7f8355aae9993886d363925981df4bf46d04e330bcb3d7c07",
+   "newSha": "59f83585c6121fcb84f49fd4781806da8c2d18e3ad124c6c169499026c675429",
+   "segments": [
+    [
+     "tex_00.bin",
+     19296,
+     4064
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25355440,
+   "length": 20352,
+   "origSha": "1505cbedaae839ed7a2275dd78cd514509d213f81bfac9ec8d4c27a6384556e6",
+   "newSha": "914c3dd4ca94fc909a99b18f2fc0e828d89ada390394ddbc404294b536bab026",
+   "segments": [
+    [
+     "tex_00.bin",
+     23360,
+     20352
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25379952,
+   "length": 4032,
+   "origSha": "a26d3fb5a29b33f2d0addd5ed4b63d8efa2c1755838809995b14aff9a2f1a65e",
+   "newSha": "e9616051b5537809821340ab42e290632df17461896241022c15e99dd3db4d4b",
+   "segments": [
+    [
+     "tex_00.bin",
+     43712,
+     4032
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25388144,
+   "length": 3968,
+   "origSha": "56183d35af7f01db387fa7982c0ec2100d1cdc57b641058987655ac080ab5343",
+   "newSha": "80747d7cdc30e28a64d0f8316a61d1dc0cf4a51fec7e5decc0e26d4fd14f613b",
+   "segments": [
+    [
+     "tex_00.bin",
+     47744,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25396336,
+   "length": 3968,
+   "origSha": "96c7fda9593bdc1e4e15466ab920f9a7f5d16dff733ff290501d9e7df18bf54e",
+   "newSha": "6afce48034aa1ef808e19307c3018809db65d03afa567cf7f5fc5dfd10b77ded",
+   "segments": [
+    [
+     "tex_00.bin",
+     51712,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25404528,
+   "length": 3968,
+   "origSha": "9117cae36f7765e1463424e4d0450a9a02daf6273528a2a55396f92d85687a79",
+   "newSha": "e767c04542154b1516bde054d26bcf73288ffbe52a385747b4a3ae28b53bb697",
+   "segments": [
+    [
+     "tex_00.bin",
+     55680,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25412720,
+   "length": 3968,
+   "origSha": "6148fd37c685269c803e87e4433c995a5fb44cdf29a36f67be1e571ee77594c0",
+   "newSha": "f49bc192e6d9b14dc60447eaa14166881ffff38f577e3f1fd7d2e029df5dd5e1",
+   "segments": [
+    [
+     "tex_00.bin",
+     59648,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25420912,
+   "length": 3968,
+   "origSha": "85d86243ebaa1ab6f0395c96e72a684197b0da4819702f07b83afbf36111448b",
+   "newSha": "c55fc9281e3c1375fc8b331ce97c17918abf01c2727da14bc763d70619d02f1e",
+   "segments": [
+    [
+     "tex_00.bin",
+     63616,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25429136,
+   "length": 3936,
+   "origSha": "03fe4345f2f33cec362b0eeffc0afbfc26d7f91e3f1a812e02f0d4efc7aabcf9",
+   "newSha": "2ed59f7ff9fd167b965e6f053d99ce19c7e9bb95eb41e86dd16cb47f21442820",
+   "segments": [
+    [
+     "tex_00.bin",
+     67584,
+     3936
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25440848,
+   "length": 448,
+   "origSha": "33f1dce03710be7e17d562be89b5fcc6da11bfa4a81ec44b9281dbfd736f7b94",
+   "newSha": "ca9fb5f4ba2ad76d09bd2a8e06e641b18c0ba0b74e21bdd9922cb8441894d8c8",
+   "segments": [
+    [
+     "tex_00.bin",
+     71520,
+     448
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25445472,
+   "length": 4016,
+   "origSha": "6bc71196f412566be68850ef0355abd27620efc8595c540ec7e95f8d718ed85b",
+   "newSha": "67cedad1da9b0a447aeeb1715cbcfb56af6ce492fee8fdf93efd9ba18bddaf4a",
+   "segments": [
+    [
+     "tex_00.bin",
+     71968,
+     4016
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25453680,
+   "length": 3920,
+   "origSha": "01edbb3a4c1ee19b69a7cf58130b21a9036b96e38aa45114bb54b75bb89d67e2",
+   "newSha": "48da1850d3e76acfd4b59c11d4884a58f6df6cf722ad6f482c7850fb5cdf3db0",
+   "segments": [
+    [
+     "tex_00.bin",
+     75984,
+     3920
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25461872,
+   "length": 3952,
+   "origSha": "ef27184c87efe1709980272526d104ef39136a0dc2265f28c3032c6211c3ebcc",
+   "newSha": "9d56fe9687c1b08732da311e777dc1ddf5f86344a8f2374b7e4616bf3455cf9c",
+   "segments": [
+    [
+     "tex_00.bin",
+     79904,
+     3952
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25470064,
+   "length": 3968,
+   "origSha": "dd7eab58b26bddae4eb7110866e9c0fd70d5e200c47cdf13d358500be393bfe1",
+   "newSha": "689d3c3ef05b9cc8cb6f27167a1371e8937c321a1dab3cd852517018bda2261a",
+   "segments": [
+    [
+     "tex_00.bin",
+     83856,
+     3968
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25478400,
+   "length": 3824,
+   "origSha": "1a945860aaa85ac57a28e6488ee7d9aa239de55f1192abedff2e8493dda15002",
+   "newSha": "b788a06a5c3f3e44f4ab4c17a437f5558fcad28679c5fceba541b3a13ac83849",
+   "segments": [
+    [
+     "tex_00.bin",
+     87824,
+     3824
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25486592,
+   "length": 2960,
+   "origSha": "321e987d5600e03bb6937c95f623d6f816f87930329631f9a4d32d317c241474",
+   "newSha": "ffa475d781d2ee7b0cab0a0e1de166beb5fc3d9238758124ae08ad668132b2f6",
+   "segments": [
+    [
+     "tex_00.bin",
+     91648,
+     2960
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25494800,
+   "length": 3040,
+   "origSha": "8422c4db2ecd4befc2f2eaf4667ed7171b3af4c06fbbbabdf0d1820f4390b583",
+   "newSha": "00f9f51ab333c85019f0d7948a2f417788a4a2e00d7585210d16b4354c6e20c7",
+   "segments": [
+    [
+     "tex_00.bin",
+     94608,
+     3040
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25505888,
+   "length": 192,
+   "origSha": "f14f4dc0f8fed60698d078d03a780837dfc049af4cd1da438770cc91fef877cd",
+   "newSha": "fe7c7198d4b89b81064b131c9448e2e34658b1eecbb355521ff2669423f1bc9f",
+   "segments": [
+    [
+     "tex_00.bin",
+     97648,
+     192
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25514096,
+   "length": 224,
+   "origSha": "fb8873d19d976ebfcb3731bb7de1339b87bc095e4cb0bc5dc8e8271a9aa7db07",
+   "newSha": "174339074fd53e653f00f6d874c7f062639ca36f942aaa700fec6dda36e9b144",
+   "segments": [
+    [
+     "tex_00.bin",
+     97840,
+     224
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25522304,
+   "length": 240,
+   "origSha": "0fca6ea7448bcbf177c804cf361121d28d8905efe0bab92c5591f11320c497d8",
+   "newSha": "c3913d5c41df3d50bcbac8eb78c7d572343d9988ca3ae840780dda295e532df7",
+   "segments": [
+    [
+     "tex_00.bin",
+     98064,
+     240
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 25530512,
+   "length": 240,
+   "origSha": "d7c1123a9f874c53d90cf80d2fda56872631f1af22fd3ffd7b7c12d6a9f6203f",
+   "newSha": "590fda545835c0f41fe4b61d3f3cd5639acbff427319cd26b564ff9df269c36b",
+   "segments": [
+    [
+     "tex_00.bin",
+     98304,
+     240
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26404112,
+   "length": 2464,
+   "origSha": "e2736177acb8bd89d5947e0c6e8c4246b4c3bdd334256eb31c497c46da6ea1ef",
+   "newSha": "2137975cad93639859721f8f5eb305dda873f8842128bcc216e4472855d6c643",
+   "segments": [
+    [
+     "tex_00.bin",
+     98544,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26412304,
+   "length": 2464,
+   "origSha": "02447f7db983c9ab4a112c52ea9c12b21b3a5494e413fc02f4f7e97dcf1e568d",
+   "newSha": "c220ac29b2452e770466bf3dee5b1153873187a0e8be8fddf8191bfa363cf8ad",
+   "segments": [
+    [
+     "tex_00.bin",
+     101008,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26420496,
+   "length": 2464,
+   "origSha": "7e1aadd40194ba42327ed14a09fa23d643f08b91a6657b2cbd35f5c8434a94ba",
+   "newSha": "c4207b0246a4c3b87187f82d93fa77095207c9d292da87b66e4db657c7780555",
+   "segments": [
+    [
+     "tex_00.bin",
+     103472,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26428688,
+   "length": 2464,
+   "origSha": "e9bb6714183f7953461c079dbf545308f0fac6ae52ac7b587ac4457968d81952",
+   "newSha": "7f98b5e9a5f0fd9fece8055041c379064de835610d76b2ccc3c0630f0fd1b4df",
+   "segments": [
+    [
+     "tex_00.bin",
+     105936,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26436880,
+   "length": 2464,
+   "origSha": "2b64594fd18e28ef5f9874480d9753a2b30db227eb16c609be732ba4e3e6a487",
+   "newSha": "29616dd9389590a96f9a29a7a3ffeaf134199da37150ea131fad98d5006a9d46",
+   "segments": [
+    [
+     "tex_00.bin",
+     108400,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26445072,
+   "length": 2464,
+   "origSha": "21bf4a0362a45a16d8eca5b31769a536caebb16734201efd0dfcbed48936878d",
+   "newSha": "144d663b00f8ab41587b22810791e09350146e975199c2d6b981f73b3e645817",
+   "segments": [
+    [
+     "tex_00.bin",
+     110864,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26453264,
+   "length": 2464,
+   "origSha": "8d673dd3b58e0ce9a06293ee0a781b0fb4dcc51ee07e5e55fef1486440899919",
+   "newSha": "8cf391d22ab69840335557d05449dcf9bbc28917df874569047e279982d46749",
+   "segments": [
+    [
+     "tex_00.bin",
+     113328,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26461456,
+   "length": 2464,
+   "origSha": "46d911b88509501d43793e6e5c3b3fb146006cbc083a4f2169bbd7ace6d6ab67",
+   "newSha": "f2ad6391bd3436a4604e3fdd6bf8c857df463059c61c5895a27f9f10a1511e2c",
+   "segments": [
+    [
+     "tex_00.bin",
+     115792,
+     2464
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets.resS",
+   "offset": 26469664,
+   "length": 2368,
+   "origSha": "0ba6e75eaff6d27602042217e98a08909be8a7d1a6b052473fe52190f6dbd685",
+   "newSha": "b14d05ccca121fa7d821a595a262754fd4b9d0f139b9f36247c12fdb45e3933a",
+   "segments": [
+    [
+     "tex_00.bin",
+     118256,
+     2368
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 32800,
+   "length": 753664,
+   "origSha": "5e74c23de12e85e963a69c73fb890202b4286f71024e2732e9c47fde49b44bbc",
+   "newSha": "5a7be2536fe3bf047a10196448fbe53c242738fa85f868e851a3e8ca868b5c74",
+   "segments": [
+    [
+     "tex_00.bin",
+     120624,
+     753664
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 809498,
+   "length": 37198,
+   "origSha": "f7dc1d3e7c92adc315ab1fa84014756b126c223813bfa0fc799376c7d396f9b1",
+   "newSha": "cab8105784b005262397a715eda9026e9ec133690f333b0be78029b1c9f90b9d",
+   "segments": [
+    [
+     "tex_00.bin",
+     874288,
+     37198
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 864552,
+   "length": 35094,
+   "origSha": "499f47ab9eed326be6b110e409743bb6e340c5fe7f9d4e4b0bab4ed32f35dfa8",
+   "newSha": "6e6f98320ba541a2c783eb0fc7694a13c38f3a668d51a88675f9b9dbd9329a31",
+   "segments": [
+    [
+     "tex_00.bin",
+     911486,
+     35094
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 917536,
+   "length": 2719744,
+   "origSha": "c03131fae735b776fc43690d848fa90bb6c36779432bcbec7db8be8781c92c03",
+   "newSha": "b0e6eea61051faca17120764283df469edd01243a18af18da36cd82cc7035950",
+   "segments": [
+    [
+     "tex_00.bin",
+     946580,
+     2719744
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 3653664,
+   "length": 4784128,
+   "origSha": "ea11e667c9e6dc2b6604c4544b76a275e0ed4e663d6838a9a43d3d0055cc234e",
+   "newSha": "7cc54c74f6a3daf33725f64a46f063ba208b0b5d3f8479fcf6926f7513f837da",
+   "segments": [
+    [
+     "tex_00.bin",
+     3666324,
+     4784128
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8919856,
+   "length": 144,
+   "origSha": "ad361d3ff9788ca6b9d7901c75a78e620a42160345d00895a0a6a527bccebe09",
+   "newSha": "3cdc328234cc0a157d4a63caecb6a2cc53c5923bcc7677bd1f25e18bc74fc7dc",
+   "segments": [
+    [
+     "tex_00.bin",
+     8450452,
+     144
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8928016,
+   "length": 1264,
+   "origSha": "9784013b489f727475b4c53566d0d44d23b65ef819bf0669c929ed7ec2e44a8a",
+   "newSha": "142a33c6f21c588d1dacb324b70eab27afe213f79c79c16d2067359eb3258c2c",
+   "segments": [
+    [
+     "tex_00.bin",
+     8450596,
+     1264
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8936192,
+   "length": 1294,
+   "origSha": "cacae5fe62266b72736f0911eeb0cb5f404799340b22161098c07bd622fdfc16",
+   "newSha": "5a2f518a9d20f2c421a572c2f39fb9fb8c76db69700a2e6321e528b13eebec57",
+   "segments": [
+    [
+     "tex_00.bin",
+     8451860,
+     1294
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8944368,
+   "length": 1312,
+   "origSha": "9a7f45319c6c7a3994184333c723ccdb26c608a1b268ed0ce82026130159e143",
+   "newSha": "870b418bc483f111964e20e40bb6f008f815472b44989cec254e5844d1673865",
+   "segments": [
+    [
+     "tex_00.bin",
+     8453154,
+     1312
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8952544,
+   "length": 1328,
+   "origSha": "54c4bfc59815c8d2c434f191f131c1db53b8c169a854db3a60054242cd349e51",
+   "newSha": "2524a5e7a687e66ffbc2ac839e847e3c32f4da7eb90ff1a7c63f287af37a375a",
+   "segments": [
+    [
+     "tex_00.bin",
+     8454466,
+     1328
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8960720,
+   "length": 1344,
+   "origSha": "f05a66f6cfe7b0ad10d3ed7c8334dac7660d63b4a003c4b90ac056fc9b0a60ff",
+   "newSha": "f3470b99d8fa6caa9c19d469a0031ab194d953eef261b99a89ee910b98488dbf",
+   "segments": [
+    [
+     "tex_00.bin",
+     8455794,
+     1344
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8968912,
+   "length": 1344,
+   "origSha": "8f605946a5d07160697adfaab4e51e2fe365f886cfd7367db97a6ace485218fb",
+   "newSha": "c8aa8a240d36ff5b616c90fe348d32f68a8fb4e4be36f1655c2c5acb52fdabf8",
+   "segments": [
+    [
+     "tex_00.bin",
+     8457138,
+     1344
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8977088,
+   "length": 1360,
+   "origSha": "1c2acabe7aad1c291bd82601bec294e71097b06883fbd0256a7d5a262535c5f8",
+   "newSha": "73698f422fbd854f20af2d1e310d6ab9ec827aca4c12f7396d1bc2e2a303ce01",
+   "segments": [
+    [
+     "tex_00.bin",
+     8458482,
+     1360
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8985280,
+   "length": 1360,
+   "origSha": "28d78f1c8b1b8e7ec9c7b9a98decb5295a7b9a944358423207e75e0ab360872c",
+   "newSha": "b861d2cd3c850dcb3bbeaff64c0e4a879d49afc06d9cb6e1febb53e3148378c0",
+   "segments": [
+    [
+     "tex_00.bin",
+     8459842,
+     1360
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 8993472,
+   "length": 1344,
+   "origSha": "f89ac571e472c1890d86d40f79223cdd57f80c467aff68d37c94e17f57b2b958",
+   "newSha": "93724dfc96bc9206c121c2f65fe4b7ec83f7b0ababf2bbc7d66ff70b01afac9c",
+   "segments": [
+    [
+     "tex_00.bin",
+     8461202,
+     1344
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9001664,
+   "length": 1264,
+   "origSha": "aafe666b198150ec8c96e0c9521846b3fdc1c87f110c994dcf5dacc7e75de444",
+   "newSha": "478e471a9b95a3febdb811d4c0dd54aa7dd295877d73adebe040fe01f31b7ec6",
+   "segments": [
+    [
+     "tex_00.bin",
+     8462546,
+     1264
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9009856,
+   "length": 1280,
+   "origSha": "9a7e2d3b165ab8efe25799d7f40060c562f14867cb505f8a285ea74860c90d13",
+   "newSha": "f32c7423bcfc13e36e6e90a1bd860778d79eeb509ad6d13c0332a1c0e3bdb28f",
+   "segments": [
+    [
+     "tex_00.bin",
+     8463810,
+     1280
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9018048,
+   "length": 1328,
+   "origSha": "298001b18bf043a30037dc809db21ce2f8bea98d6c0e937895d4921f6dc30c98",
+   "newSha": "baec07f5b5ebd73a10ca1dacc228451ce13e69e739647babc87b3069f5b2d3b6",
+   "segments": [
+    [
+     "tex_00.bin",
+     8465090,
+     1328
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9026240,
+   "length": 1328,
+   "origSha": "684e0745eeb514284cff20293fdb05c00660e38eb893645fce896ee189f40aaf",
+   "newSha": "6c8e61f7534780e0b102be0835033b71c1c4a0a5888c064df44ed03bb73ae6e1",
+   "segments": [
+    [
+     "tex_00.bin",
+     8466418,
+     1328
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9034448,
+   "length": 1264,
+   "origSha": "1d1fd6513872f3c970c8008f54d216f1a91cee9ac3c7451ba4e0e3aeb88abd81",
+   "newSha": "89821f8958f82dee3c8b7bd15d79a15cfe85746563d5bc9c1651c981a6b742cf",
+   "segments": [
+    [
+     "tex_00.bin",
+     8467746,
+     1264
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9042640,
+   "length": 2704,
+   "origSha": "e8aeee3a06fd7ce3411004ebf234bf258b25debcfcd89b7ca2e464ccda6f7c42",
+   "newSha": "9e2cc19d774f222b0f4481f5d3b9bf9bd5d3eba0a86bc0a23b018e566aac3974",
+   "segments": [
+    [
+     "tex_00.bin",
+     8469010,
+     2704
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9050848,
+   "length": 3120,
+   "origSha": "fd96b30c16310ebb72d82998542a7407f73f7bfeddf8ab516dbb2a863d88c74e",
+   "newSha": "8bb6ec4eda376af620079ea4939959d7313da04b14bbab31780fa631809759d0",
+   "segments": [
+    [
+     "tex_00.bin",
+     8471714,
+     3120
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9059040,
+   "length": 3136,
+   "origSha": "c3d41440d1e99f098eb22477dae23112f0a9a3d873a552a8919573160ed79001",
+   "newSha": "79d8cf1f1ac543041265a438f4311651380f9ca212c48b76bed8d99bb40822f8",
+   "segments": [
+    [
+     "tex_00.bin",
+     8474834,
+     3136
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9067248,
+   "length": 3120,
+   "origSha": "50847916b1a25e04eb7388dd2470aeb3c07eab2965d84ac2ca5a2e7eab32607c",
+   "newSha": "0fc8e8ecdaf6af9b65fed1e36f69e8335aae7a96664570e5e8910421ba9d8652",
+   "segments": [
+    [
+     "tex_00.bin",
+     8477970,
+     3120
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9075456,
+   "length": 3119,
+   "origSha": "05ff4aa9433f828bab8134a7102dfbdb4fee9d4b47c9fc6edb744fdbd19b59dd",
+   "newSha": "8fe4c6dd7fd6cec6ef0ecca7633a0d2007ccd934896c311ec655cec151eccace",
+   "segments": [
+    [
+     "tex_00.bin",
+     8481090,
+     3119
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9083680,
+   "length": 3088,
+   "origSha": "5137e4efbfe6515ae6762ff336ce8d1aa5dd62daa56c26a393c8189dc57badff",
+   "newSha": "46f7e26d41861ce653d2bca8321153e27e0dee0429833330e7102e3266930d71",
+   "segments": [
+    [
+     "tex_00.bin",
+     8484209,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9092352,
+   "length": 2608,
+   "origSha": "a025af47a40321a64c675089d9bc5d7915705f67707c0c895f6fc7ba634496d1",
+   "newSha": "4de3c93a3f9204641b14fbbb188d209cd5e3ae4199745512e69e7a6bca37b695",
+   "segments": [
+    [
+     "tex_00.bin",
+     8487297,
+     2608
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9100544,
+   "length": 2608,
+   "origSha": "6439de97f0a54891e70366054ee10fbd01c63c7350649857bf2edbd21dc5c694",
+   "newSha": "58b415f86584c15fc7ee17804d7d2467ecc7d23671f3ab751285b831329a652e",
+   "segments": [
+    [
+     "tex_00.bin",
+     8489905,
+     2608
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9108768,
+   "length": 2576,
+   "origSha": "2e8e74f96ceaca1959c7b6f48a0a065b0bd6c65b3b9d4b0100b458363fd8130a",
+   "newSha": "d720c9e8d4e0d5051749ef883022ea1475b42204c79110c567061d1264d0c89f",
+   "segments": [
+    [
+     "tex_00.bin",
+     8492513,
+     2576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9115904,
+   "length": 3632,
+   "origSha": "b43ffc872c814119b57eae2783a39d02eba762de6189a8eca6dd7f242597d7e7",
+   "newSha": "96f7b00254b9bea5d255a673d4adc96ff0ee52414be0a51cec7189bedc166965",
+   "segments": [
+    [
+     "tex_00.bin",
+     8495089,
+     3632
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9124112,
+   "length": 3616,
+   "origSha": "d457bd55aa726a7f7a4af6256b78c02cd6235db45c56d5faf7784f85521488bb",
+   "newSha": "14223d6097c333e7a1686117cb759fe4b6cbc979347261996a05f31298477b35",
+   "segments": [
+    [
+     "tex_00.bin",
+     8498721,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9132304,
+   "length": 3616,
+   "origSha": "8a7a4c4c7626e643548289d0eb5336d064ff7f33a111bee2e294620d238b3e9d",
+   "newSha": "6ace583e0299058dd44fe7ba87161d922f4a38d3a1f70c8d5e189e89f2d3c4aa",
+   "segments": [
+    [
+     "tex_00.bin",
+     8502337,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9140496,
+   "length": 3616,
+   "origSha": "69033d653e51a38af98c19d22dff4608386b2a21aaff9bd1c692e6d768f7cd9a",
+   "newSha": "7da4a2069d1e4263cb6e030a859709156d6a74199611a7d5b51d5b5eb22e24a7",
+   "segments": [
+    [
+     "tex_00.bin",
+     8505953,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9148688,
+   "length": 3616,
+   "origSha": "68f192437a85a14876eccc7e15302491b256bb7e2a31ceed9b8d9514d2d0cceb",
+   "newSha": "41e2658187da953ef0cc41f1425527fe70d5e435526b277c8fff62f2a9febfea",
+   "segments": [
+    [
+     "tex_00.bin",
+     8509569,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9156864,
+   "length": 3632,
+   "origSha": "3923ece74b4636935d61c4b6559848c715bb36ca2e282bd5351b3e251238cf86",
+   "newSha": "e694ca5bd75f8531951975ebe37f33122159573dec3cd7237b71b736a7a3a986",
+   "segments": [
+    [
+     "tex_00.bin",
+     8513185,
+     3632
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9165072,
+   "length": 3616,
+   "origSha": "7782a2b27aaf56299c99aec0f7342da46692ff5d417bd6d399fb26b3fd6933a0",
+   "newSha": "14259a993820a045454776da1d29475e3ab9b6688573538825ac8b83f2d0c009",
+   "segments": [
+    [
+     "tex_00.bin",
+     8516817,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9173232,
+   "length": 3648,
+   "origSha": "d3d77f03db6dd31791171bcf86d05e5df665b4c79d41451cae8c2ec84f4a3409",
+   "newSha": "c5808060a1a085abea425ffad916690d05f6c5ff34bc0db857fc7b6dcaff444f",
+   "segments": [
+    [
+     "tex_00.bin",
+     8520433,
+     3648
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9181424,
+   "length": 3648,
+   "origSha": "59d67063049c0487b3f5145c0b4aaf75f940ba9e0a32ed1bf093de2a125c330c",
+   "newSha": "960f3a2e8faf0da0a16046d1f3ca4c0d1a1a6dd6d1df84a5e32df7fb9840121b",
+   "segments": [
+    [
+     "tex_00.bin",
+     8524081,
+     3648
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9189648,
+   "length": 3616,
+   "origSha": "4e94ea00e05b5a6b7cddb94e0868751e1ea75ac861a93faa07422994fbc0dfa4",
+   "newSha": "fa872535ccbb702d9c82cdbee3667717e4c37de7d87742b5e2eaf7cc07361938",
+   "segments": [
+    [
+     "tex_00.bin",
+     8527729,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9197840,
+   "length": 3616,
+   "origSha": "296ca51c65224a90178f287b2fffd6594ff50d84cd239943c1b2aa49c51496aa",
+   "newSha": "6025c887f609cf1a49ffee98b94ae7f060be72c2b71550b13ac660b6de1fddd6",
+   "segments": [
+    [
+     "tex_00.bin",
+     8531345,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9206048,
+   "length": 3600,
+   "origSha": "96a3defdbf861db2e9dba0a464274d262676037a3c3a6f1164fcb88a5e7b1712",
+   "newSha": "78bb0f24993517f4e2785a0152d05316c49464cecc44981b37b6f4596b5832a6",
+   "segments": [
+    [
+     "tex_00.bin",
+     8534961,
+     3600
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9214256,
+   "length": 3584,
+   "origSha": "c17977f8438120e300a4928894da984a345ac789e4228d9d343b71720287242f",
+   "newSha": "122874617fbcf2bdd8b4a6f13fa9dad78a7f975e98ffc4c606cc37557e90e0ee",
+   "segments": [
+    [
+     "tex_00.bin",
+     8538561,
+     3584
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9222448,
+   "length": 3584,
+   "origSha": "6c5b1667e37b644007908d7a42dcab1029f09181dece613f24878675cae6a3dd",
+   "newSha": "e07eeb7d2cfc2f732cb9f758c4fbe00fe5cf47b662e4752ec6f376f1251894b2",
+   "segments": [
+    [
+     "tex_00.bin",
+     8542145,
+     3584
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9230656,
+   "length": 3568,
+   "origSha": "74039bec35c52b9fa961cc73759ca0d8c12694870e2387cbf97062b2b3f3720b",
+   "newSha": "b27a166d4332d94bdd507632f5aea83302adc372bbbc2f9f02386121c43dfa47",
+   "segments": [
+    [
+     "tex_00.bin",
+     8545729,
+     3568
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9238848,
+   "length": 3568,
+   "origSha": "51bf387169908f01ebd322835d626c7214f2e3bfb3a17e91a6364af3c877d2be",
+   "newSha": "15e91c932b5f0e638629033a56bc82cbebb9d43752a1bd852fc70d66758cb23c",
+   "segments": [
+    [
+     "tex_00.bin",
+     8549297,
+     3568
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9247056,
+   "length": 3552,
+   "origSha": "3cf01b8514ef54c11ec2b19759e11e50581476e560a1153e85e96f54cd765399",
+   "newSha": "558e995b031265b9339db5fca4b3dcdcab3fea32502f9267ae3314aee62cef6b",
+   "segments": [
+    [
+     "tex_00.bin",
+     8552865,
+     3552
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9255696,
+   "length": 3104,
+   "origSha": "c2753d4d06192b6613dde45cacee6784c6ee09fd43bfc69d13ee452877245c69",
+   "newSha": "ea082b1a62932cbb8219b177eb74bd10d08b745ba8a07db0d8c501390d29ef9e",
+   "segments": [
+    [
+     "tex_00.bin",
+     8556417,
+     3104
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9263904,
+   "length": 3088,
+   "origSha": "35489c1490938572e1a6251871ba3f87481946c6b04574b2beb50c6d037a6d19",
+   "newSha": "5931db73733cf96ab001684d9b9f426c32be8b15410f0567e3a62bf75e4abbc8",
+   "segments": [
+    [
+     "tex_00.bin",
+     8559521,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9272096,
+   "length": 3088,
+   "origSha": "61d4baa4eded05926e8a61d1189c3f9ed1cd5e9dd77cfcfa501a52ca829f47e6",
+   "newSha": "4d78a01cf803e5c62b7ba7071989ef537b3b0772945db20e60bdc91439585022",
+   "segments": [
+    [
+     "tex_00.bin",
+     8562609,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9280288,
+   "length": 3088,
+   "origSha": "de0133792b472360cad118bfaa4563b02997dea183f48a8cd1e8e25fa0805074",
+   "newSha": "b2908c4a94e7d062cd3ea237220c5a9ced368d76ca1da0e8ba42ec1c8a87fbe2",
+   "segments": [
+    [
+     "tex_00.bin",
+     8565697,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9288480,
+   "length": 3072,
+   "origSha": "31674e52e7b5d13232eb7425d3fb179baa5aceb58e0887e47ae8b5e153a80881",
+   "newSha": "0f8f794ffece3c2bef6a2d38f4920a8c6b3b41055b48e3daa5393b94c4fa780b",
+   "segments": [
+    [
+     "tex_00.bin",
+     8568785,
+     3072
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9296688,
+   "length": 3056,
+   "origSha": "8d07092c78f4f65359f78f421c165237c101267f446c546ef8808c8007a97027",
+   "newSha": "a594f2fd01b3438bd1a32c95f5e1e4ab9084d6781e017bad1e4175f6e0a7490c",
+   "segments": [
+    [
+     "tex_00.bin",
+     8571857,
+     3056
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9305008,
+   "length": 2928,
+   "origSha": "7d0a25bb92ddfbce077559a88ecf191f17b8d14930c24bc7b8032a49dbbabe46",
+   "newSha": "d998eba8dcfdb78f189dd735c0145d3c434e50aedf926376eca31fe3ea2d93f6",
+   "segments": [
+    [
+     "tex_00.bin",
+     8574913,
+     2928
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9313248,
+   "length": 2880,
+   "origSha": "f85dcd83eb1e23b818bd2f6c0af18870aa5a0ef15d25803b001470852ede9a3c",
+   "newSha": "20bb9d69ec2fc5128e9fe93ba255bf0f93022beb3376e68552e04bb1896b8db4",
+   "segments": [
+    [
+     "tex_00.bin",
+     8577841,
+     2880
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9321440,
+   "length": 2880,
+   "origSha": "f789dcfd21683e54132f022b1bbe254bfe4028cd0db281426d36370b9a3c409c",
+   "newSha": "fe8d51b406336ab5e85887c3c35e4655045934b17a10437a836afe50117547ed",
+   "segments": [
+    [
+     "tex_00.bin",
+     8580721,
+     2880
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9329984,
+   "length": 2528,
+   "origSha": "c8a7cad3b5d0aa85f84bb82eec53a3b7c67d969a5f28232c99437b482c1e98e2",
+   "newSha": "2fc2f6bc9bd4283b26d5e253642e4aa6eff5c84598b8484ec337998ec9fdd485",
+   "segments": [
+    [
+     "tex_00.bin",
+     8583601,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9338176,
+   "length": 2528,
+   "origSha": "124c8a0bc17c806aba11d659a446896ac23922c3252f7f57d52177b8e970cce4",
+   "newSha": "76e6822885e39bc0c2100b24b4223f206420e04ba82b2109e954f1b01772e094",
+   "segments": [
+    [
+     "tex_00.bin",
+     8586129,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9346368,
+   "length": 2528,
+   "origSha": "59439c1c41b72f95ea0949bbe43b5d420376509f47f5d3872749c9ca6aa71624",
+   "newSha": "660deee22ab3708f58e5553d6f9722d0072f399fb37473ccbf9625bb0b27829f",
+   "segments": [
+    [
+     "tex_00.bin",
+     8588657,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9354560,
+   "length": 2528,
+   "origSha": "d8975ff3986df8f0a35c5dde838fab69dc83b137e4a6a1af7e0f69f937c654a2",
+   "newSha": "c9d278b4f9e8b11addb7c8969b60c89ab005dfeb770da43d273699ea6a98f368",
+   "segments": [
+    [
+     "tex_00.bin",
+     8591185,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9362752,
+   "length": 2528,
+   "origSha": "81e27101d96cd6c8de4aedda0542b45086e4afc75f81db3257f153188e5f64dd",
+   "newSha": "e97f694ee18d1659fa9259282534625c55b75da0c8423626c6015504b2bd437d",
+   "segments": [
+    [
+     "tex_00.bin",
+     8593713,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9370928,
+   "length": 2544,
+   "origSha": "673b9d658682b516834c1b548d4fc7a479ba4ac97c5f9191b2288bd021a7a248",
+   "newSha": "731c2756c639dd449d193c143a0241c801ab4ba95e2111103c29cb0e2bdcbac2",
+   "segments": [
+    [
+     "tex_00.bin",
+     8596241,
+     2544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9379120,
+   "length": 2544,
+   "origSha": "c4502563eadf0e37bbea96540a826fcbbe311b8752811f70ba91b62df40b55ab",
+   "newSha": "964f1900769c1534bb99557d7cad4af3a42f50a9cbb41000b26c98332c85d75b",
+   "segments": [
+    [
+     "tex_00.bin",
+     8598785,
+     2544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9387280,
+   "length": 2576,
+   "origSha": "3c8095c98e07e627f0465a1aa8873d89e452ac6e4c83086f63abd7b1897704aa",
+   "newSha": "868aea80627a02316dc973e31bbbd85ae51a30f54a76d96df419e72dc7baafc0",
+   "segments": [
+    [
+     "tex_00.bin",
+     8601329,
+     2576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9395472,
+   "length": 2560,
+   "origSha": "a2609a499d3a84469d89e11eeba7f4f2d297cabe0f57fcf27842faf0f6ff9cc2",
+   "newSha": "cf799cf9278455393d7db5930fbe111739e144aabe55ae867380f5e7f6cc25be",
+   "segments": [
+    [
+     "tex_00.bin",
+     8603905,
+     2560
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9403680,
+   "length": 12496,
+   "origSha": "1a9570e0ba6d5bff46d6664ac22179920fdb5370b891beb7afd6c61dcd1f92d4",
+   "newSha": "d76b3ff6d98bbc52d0d8cdb6c46f82f16b8c83d7188511fd6162e9954f517fcb",
+   "segments": [
+    [
+     "tex_00.bin",
+     8606465,
+     12496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9420368,
+   "length": 356160,
+   "origSha": "f1e365cb1e4fe329afa871c88e143bc587a4814b772aa2643900fee2daa73640",
+   "newSha": "39206e400d6e2ffd2f1339746aa9915b979c4512295a06b67ffb7ac15afd03fa",
+   "segments": [
+    [
+     "tex_00.bin",
+     8618961,
+     356160
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 9780624,
+   "length": 331024,
+   "origSha": "d31a1de7288502332f0a9fc84b267ec74354b0af35f473f56e5c1b720604f3bc",
+   "newSha": "a315ee4819224f2961ea48100e5eccb0c19e6fb3fb852fcf4f41a1979a9893eb",
+   "segments": [
+    [
+     "tex_00.bin",
+     8975121,
+     331024
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10116192,
+   "length": 2096,
+   "origSha": "8f10d358c65c7853490d020e3add4c0119b0e4eae41f283df16939828ea90cd6",
+   "newSha": "378931260f7cb29a3acdf59963f786af7852b835030fa353aee0413bddf67e03",
+   "segments": [
+    [
+     "tex_00.bin",
+     9306145,
+     2096
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10123904,
+   "length": 2304,
+   "origSha": "c6e044c9d23695df605f62e1027a9050b10093257690cae827972e727bfe85c2",
+   "newSha": "d59da0db85975574ac5edbc96f48c6cee2a02f5a9a49c8cf032ec22ce07c5e38",
+   "segments": [
+    [
+     "tex_00.bin",
+     9308241,
+     2304
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10132032,
+   "length": 2368,
+   "origSha": "0e93a56b264e17f6eca2b4330b00f191f8f1ad86d8d95c5e23fb456d28d09ca1",
+   "newSha": "46c964f6b827a0682c9612882adca66057cb8667d58c411192d39b4f89f0407c",
+   "segments": [
+    [
+     "tex_00.bin",
+     9310545,
+     2368
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10140208,
+   "length": 2368,
+   "origSha": "ededab6a18e26b4effcaee59bb6147c3959e3113cd61f9598b95091dd95c78d3",
+   "newSha": "f46e770d598424061dcf5b96ef54ea9d8b08d7e2997dfa705722b921a8c679f8",
+   "segments": [
+    [
+     "tex_00.bin",
+     9312913,
+     2368
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10148368,
+   "length": 1472,
+   "origSha": "f495f068a1cda0b3669421c7b5da0be1d6e569edb9e6d3e13b54fcc0d305cc05",
+   "newSha": "2ec8aa2dfadf80f131451802fb2b04085f939394f2559ff96cac7df316be7ba6",
+   "segments": [
+    [
+     "tex_00.bin",
+     9315281,
+     1472
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10156560,
+   "length": 320768,
+   "origSha": "c992f54b420c23e9f57ac9c096a5b54b9833de7263e1f1cb13431a4bd8d960ac",
+   "newSha": "53f9e9a01d19fae6da7353d83ea6dab7a450cdecf08572b9379a52b6f7ba537b",
+   "segments": [
+    [
+     "tex_00.bin",
+     9316753,
+     320768
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10485040,
+   "length": 464,
+   "origSha": "60ea1870d2861aea33837e91a6aae98bb9e6f4d7981d69f10305ac34bc03532a",
+   "newSha": "de104906bdc2121e842b1a1720786eb3a4a21bc031c2826283ae7e2fbad31462",
+   "segments": [
+    [
+     "tex_00.bin",
+     9637521,
+     464
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10493200,
+   "length": 480,
+   "origSha": "91f79687dd92eeb64e897798a71b3b72aa017f2ed8cb52d7a1e6cad45170e490",
+   "newSha": "4d193c493212907cccba056a70cf69415f6d13807b581357cbae3d4795b468ac",
+   "segments": [
+    [
+     "tex_00.bin",
+     9637985,
+     480
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10501360,
+   "length": 496,
+   "origSha": "0b8b7393eb879abe65b455fc7cfbe9e59ebacbe8ceb84f2b1cdf896237ac058d",
+   "newSha": "c5e1371d3137d7a06c8beaa03420e98cf5ae02b71e4b9ed79a213f36329ad08d",
+   "segments": [
+    [
+     "tex_00.bin",
+     9638465,
+     496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10509520,
+   "length": 416,
+   "origSha": "f52d87b78dc8cff8db0bc01cfe2e6db4c99f4c6f62cff74301edd69d250d2ac0",
+   "newSha": "bf84a34dd0c1b90f3254b6bd8b49aff0fb5d34450192452e531b567eb4eadacd",
+   "segments": [
+    [
+     "tex_00.bin",
+     9638961,
+     416
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10517664,
+   "length": 464,
+   "origSha": "03dbd3ca2d848488962e8d0d999fc545afa36dd4818baa4564a247ca65268f51",
+   "newSha": "1d6a0002be582b0d762ffa08c9942a6ba6b1441b0e4e2d21c0cf01123c98b4da",
+   "segments": [
+    [
+     "tex_00.bin",
+     9639377,
+     464
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10525824,
+   "length": 496,
+   "origSha": "a5a60fa316fdb15083579ed270a77cff70ea67bdc12a95b65924d9cb1f8497b5",
+   "newSha": "b3a7343b1e7eee6b1b7f58dc810ab129def2190a632eba2575df85ad043a2a0c",
+   "segments": [
+    [
+     "tex_00.bin",
+     9639841,
+     496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10533184,
+   "length": 1312,
+   "origSha": "162c6456aacdac6c4321b743aab29bb501642680894c67051b85c62eeba82f1c",
+   "newSha": "30cae551e7b9b3534a6cd146f5fb36739491a3f91ba51c7e210690d7bba95beb",
+   "segments": [
+    [
+     "tex_00.bin",
+     9640337,
+     1312
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10540848,
+   "length": 1792,
+   "origSha": "a83c183a2d58304a564836e32e5d17158acea10f4f9664dec184b3ddbf4db3ee",
+   "newSha": "e206cc22f7994386a6343328f5cb5902c70e396b37254b64aa7e2f2cfcd03eef",
+   "segments": [
+    [
+     "tex_00.bin",
+     9641649,
+     1792
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10549040,
+   "length": 321600,
+   "origSha": "f1d454c6ca4926873ee08082daf3a460cfe8d30c5eb63dd12ec0be3cc17f904f",
+   "newSha": "34fc793e31da042009ad84ae46378485722a4292b0964877a1f05e955a80941a",
+   "segments": [
+    [
+     "tex_00.bin",
+     9643441,
+     321600
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10875664,
+   "length": 3136,
+   "origSha": "caf046c1e729a06e2f5cff0779c02dd4ecb7e515c75cb3e27a344267bf76b546",
+   "newSha": "62cea442d9027cae5f0f3a28b0ccda97f75ea45d7c38ccbd2e3d3255e6726edb",
+   "segments": [
+    [
+     "tex_00.bin",
+     9965041,
+     3136
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10886352,
+   "length": 448,
+   "origSha": "3bc092006e8e50450feb84b3f5b478d4dac55a1dce363ccaa8e1224a71856666",
+   "newSha": "428c36d53294877479529380517c5f408a3d896e3a4d64f7abb27664e5fdbcc9",
+   "segments": [
+    [
+     "tex_00.bin",
+     9968177,
+     448
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 10893152,
+   "length": 346160,
+   "origSha": "73f95401b1e40cc95edd6acf0d9ab6ea432f722a31d13db0816a4f745007fee5",
+   "newSha": "bfa253838a90a5fa3d9aa0fa36dc733d6b5b2b6115ab785a552ad66c8c6136c1",
+   "segments": [
+    [
+     "tex_00.bin",
+     9968625,
+     346160
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 11243408,
+   "length": 4096,
+   "origSha": "c39e824c6f745ae726c3cc9f0112536f81fa775a45b619a8a76bac20c9bdd17d",
+   "newSha": "b5a0c1194ef3206c0cc263b020b248124345c2f2555028c08e2f5430ca41a819",
+   "segments": [
+    [
+     "tex_00.bin",
+     10314785,
+     4096
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 11251616,
+   "length": 678336,
+   "origSha": "5cda96981e79c317ee1a50ff007c6b2cc355aaa77f1fc5ad29c5555d7853403f",
+   "newSha": "d62ab19edd07a29e6815a6267ff18b81ac850634dadb01288f36cff320f6a3c2",
+   "segments": [
+    [
+     "tex_00.bin",
+     10318881,
+     678336
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 11934096,
+   "length": 3440,
+   "origSha": "8f88a4efb866c6c1be9fae1107fec793049d97e78e6e85511b1c9feec5b23924",
+   "newSha": "00c77fd560413ba29ed75c1172ff27a3f0d64bbb66c89f556195a0f1f3b8cd66",
+   "segments": [
+    [
+     "tex_00.bin",
+     10997217,
+     3440
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 11941984,
+   "length": 321872,
+   "origSha": "83577ffb84b5479750d8b3534110d8d777bd396fd458644f204076d13b695e98",
+   "newSha": "9f15b0444bdcaa1da4948f082d056b024d5f3270a3d67e73db27251997c8399a",
+   "segments": [
+    [
+     "tex_00.bin",
+     11000657,
+     321872
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 12269616,
+   "length": 3392,
+   "origSha": "83d796286e404348348968031486bc03ed03d841e1f5ec71f19b4f2b6ebb072c",
+   "newSha": "49840e2c981a66aaee219a678b5fbe61d5c48f3037be1bfd21ac3f199da5ed91",
+   "segments": [
+    [
+     "tex_00.bin",
+     11322529,
+     3392
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 12277872,
+   "length": 649136,
+   "origSha": "8f78b0855128765d3770724d2873dca97761a95051c7270fee78c9e5b785a914",
+   "newSha": "1793e3f977787fd06f192bee1c60350be646a1993f7eec435c37d1718d853921",
+   "segments": [
+    [
+     "tex_00.bin",
+     11325921,
+     649136
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 12943628,
+   "length": 4128532,
+   "origSha": "f7b7399c6addd927b220a402eec986d4bd4d4c53834b5e8f6035503c0adb5988",
+   "newSha": "f1e757af6755e879c93f5328133d41e4d8b2ef921ed2de11db79fdb788e9ce6d",
+   "segments": [
+    [
+     "tex_00.bin",
+     11975057,
+     4128532
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 17117840,
+   "length": 131072,
+   "origSha": "9c7de422d102f9094d9d395e4f5fab3dbbc4d90f216aa2dbaf569c2bbd816cbd",
+   "newSha": "e4f47f964739561150a334374b6800d5b8bb624278729e1bc5fa2213490545d2",
+   "segments": [
+    [
+     "tex_00.bin",
+     16103589,
+     131072
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 17283096,
+   "length": 17752,
+   "origSha": "bb205478a81462bde1eb68f96c69008777720b4244cca9f07573b63ec54f5890",
+   "newSha": "9f90a613bc498958bc447ba001142b60c148034a5794f1729b627a1044323dac",
+   "segments": [
+    [
+     "tex_00.bin",
+     16234661,
+     17752
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 17310352,
+   "length": 4689384,
+   "origSha": "b5f529f06262d69637a2729e8291753be60df2727fb175a36d651572f25859e3",
+   "newSha": "161ddfd7ea87831f0daf2fe91f168a13ae2af97e6225d539906e2f2f5577405e",
+   "segments": [
+    [
+     "tex_00.bin",
+     16252413,
+     4689384
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 22032855,
+   "length": 18448,
+   "origSha": "14505a65f0319efb8611e6c75d445fd3aa1b465e2d05671e953d9874b80b72ab",
+   "newSha": "c8e14b63dbacd27bfd2278f303d712efe73e8ca111b91d9b1d60bd5b571e828d",
+   "segments": [
+    [
+     "tex_00.bin",
+     20941797,
+     18448
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 22061712,
+   "length": 3805184,
+   "origSha": "3bc832cd125da6607e14bdde7d37e9eab8bafde934586f80e1c5b7e5d0c44385",
+   "newSha": "76a9e660a5cfb6f7e9d6cfa670333e401086916fb617764d93b9f9b8228e7273",
+   "segments": [
+    [
+     "tex_00.bin",
+     20960245,
+     3805184
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 25945170,
+   "length": 93278,
+   "origSha": "5c59dbede9e540481d014be1f7878b157c8fbd77215b86e95bc95e26b72f34f1",
+   "newSha": "763cd34c2405310ae671b68bd6a2de634245c97fdf4da33ae7c99859eaf3eeab",
+   "segments": [
+    [
+     "tex_00.bin",
+     24765429,
+     93278
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 26094978,
+   "length": 14886,
+   "origSha": "21fd9fc67e36f8509e948c6d48da14870f5785b5461e12a1137890ffa62f45d5",
+   "newSha": "f263affbc50faf24ea7197367675bb469288289a4394310426cffeb30bce63bf",
+   "segments": [
+    [
+     "tex_00.bin",
+     24858707,
+     14886
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 26129040,
+   "length": 3670016,
+   "origSha": "59b669ca2071e3e1dda9b227150ff56959096c7bea2237fdd02d4debfa1777ab",
+   "newSha": "eb462a2349c0f6515f1bddee1861ab93f212e984d3d69b27712b62b52c8fdb56",
+   "segments": [
+    [
+     "tex_00.bin",
+     24873593,
+     3670016
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 31197184,
+   "length": 2031616,
+   "origSha": "0e7cbe4623495f1a8096a25cc83b98bb1c7a83c81346a195cdeb4c914159f409",
+   "newSha": "bce0b16d6d96d2352adc294eb179543a3c42b4a79d55f3363b880fa601fe7596",
+   "segments": [
+    [
+     "tex_00.bin",
+     28543609,
+     2031616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 35700736,
+   "length": 1900544,
+   "origSha": "869121f0e79611ddf5ce69f17f87f669284c56bf405fd46cf0016fbe54301979",
+   "newSha": "c0679cbc84a5c9eaf4b0d4ac59fbeaa73100595366ecacc077d845d33754db67",
+   "segments": [
+    [
+     "tex_00.bin",
+     30575225,
+     1900544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38208800,
+   "length": 32,
+   "origSha": "7377e28b467be9a861296c0d459f48f502f6a5ded51ef30849a1511842216066",
+   "newSha": "e01d9334f594902d3078ebdb9f4c6a6dce3bc8e36b6c07dcc9762738acc2e5de",
+   "segments": [
+    [
+     "tex_00.bin",
+     32475769,
+     32
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38216864,
+   "length": 592,
+   "origSha": "ecd8dc23f35e257018cfd2edc167ce66a26af2ac9c4594e52cf95ee2aed90e19",
+   "newSha": "e69a3a856c7cd5cda855f491554991020c1dd4ef7a7b46c9ba32f1c4ea9c87a9",
+   "segments": [
+    [
+     "tex_00.bin",
+     32475801,
+     592
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38225056,
+   "length": 608,
+   "origSha": "40e80ab13c37536e9d65b2d18998b6baa54c7b6331fa3761692171304b036046",
+   "newSha": "a011f03b2188cea2a9e5ce4c73fd5a15b8a91d3c984c638bbecaa9bb10ce01f1",
+   "segments": [
+    [
+     "tex_00.bin",
+     32476393,
+     608
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38233248,
+   "length": 608,
+   "origSha": "ce926a6ec65feb9f301b856e64568ce61a213f503096bd24d810e84f36b710f8",
+   "newSha": "693fb11e7eb4f53ab58697b9582960a03f9fde5babe8f7ac893a9ec7bd4c7b1b",
+   "segments": [
+    [
+     "tex_00.bin",
+     32477001,
+     608
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38241456,
+   "length": 607,
+   "origSha": "fe92ea10f8ee5a1c359526754ae0d29602bea3a7c1fa1b9547ff61d441e5a6d8",
+   "newSha": "9ff3c0e6e8e32c38f6a94ea33e3fa028b6971ec66eb8386e035ab356eea9cce1",
+   "segments": [
+    [
+     "tex_00.bin",
+     32477609,
+     607
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38249664,
+   "length": 592,
+   "origSha": "d8e630fa4ea40b559c9efda06f963a1c5670e5c619168ffa0bffb9c1d78a5a55",
+   "newSha": "56ddc63cf088eb369348e5e29d8e470842c17883b17309cddae9d86032a04121",
+   "segments": [
+    [
+     "tex_00.bin",
+     32478216,
+     592
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38257872,
+   "length": 576,
+   "origSha": "b48b3caedfe577aa41465bfc524fab38484780e09b8d7e83ef13d18b8ea2a445",
+   "newSha": "5277ab12af92c0ea9745407e28c77e9ef1161633ec20367874d4b31a138284fd",
+   "segments": [
+    [
+     "tex_00.bin",
+     32478808,
+     576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38266080,
+   "length": 560,
+   "origSha": "d62b57d0bbccee0cf612165e444ae9ab6ff5edad55aa8c6aff1ac872cbd9309f",
+   "newSha": "902dd706345ccbadddb4a2453b50781396b4e9622c9b6f95447b56dc542ab857",
+   "segments": [
+    [
+     "tex_00.bin",
+     32479384,
+     560
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38274256,
+   "length": 576,
+   "origSha": "aba7d7fea532b4dd447aa1a80a1744999eb1268789a5b020db5c72fedcfa6eb3",
+   "newSha": "8575e482511361e34c2269a9e3f65dd75b2ec87a6f732d75c62d71df314870c8",
+   "segments": [
+    [
+     "tex_00.bin",
+     32479944,
+     576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38282448,
+   "length": 576,
+   "origSha": "a1ad327c8c3edf7a3c8a4d8c9988dbe283f4bbaa8c62197121cc93ebf1476af7",
+   "newSha": "853bdf5de40df7361d91305f5bb4d294052eaca4f9cc21f7730bfd98e89b6f6e",
+   "segments": [
+    [
+     "tex_00.bin",
+     32480520,
+     576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38290640,
+   "length": 576,
+   "origSha": "c209968599a10534b2ee22475f82a1e15286eb6505525c7b7a4abaf81a9b7981",
+   "newSha": "9e69953b16d730b7ea9e630dcd24d80f48ae44dec8d006ab52a6bedd912f1a94",
+   "segments": [
+    [
+     "tex_00.bin",
+     32481096,
+     576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38298832,
+   "length": 576,
+   "origSha": "15f0b9a0013e7a70733fb32f7c08b1cf5dabf30bb4b3295c91d421040b8e24d7",
+   "newSha": "86944fe0af5cf4b8b604d3069d451fbaa2228f4f680310c28f60161ce578402d",
+   "segments": [
+    [
+     "tex_00.bin",
+     32481672,
+     576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38307040,
+   "length": 560,
+   "origSha": "f170e3f77daa5e876f9c52911efe2a90b7c1f186ca89ba99f27405e7bea8bbe3",
+   "newSha": "e979c08e1eb905226d06c199a497fd928f12649fe4f59a8e74576c095701efeb",
+   "segments": [
+    [
+     "tex_00.bin",
+     32482248,
+     560
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38315248,
+   "length": 544,
+   "origSha": "8c164c13c67bbc77c21cf443075a30a40585b3c760f1b8bab888f43cfe3be721",
+   "newSha": "ec8b9aab58baa7e5859a2a64cd12a97afaca33dc3ba511d0ec67550afdf5e36d",
+   "segments": [
+    [
+     "tex_00.bin",
+     32482808,
+     544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38323440,
+   "length": 544,
+   "origSha": "7865ef5a85f8b7b75fc1e0876cfbf6baf1f9acad7aaf311fa6687c2fed26b390",
+   "newSha": "38d2dcb6512d01e332eba4eb6b5a38776e14cafe8e5efdb55cdc53dda5a6fefd",
+   "segments": [
+    [
+     "tex_00.bin",
+     32483352,
+     544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38331632,
+   "length": 544,
+   "origSha": "de669d27cc0af4ae8f19e75d2a1bdb5d44a7306b2390eb80a8a8bbb056cf2c7b",
+   "newSha": "509d08fdb306c9af6f302ee46893dee232a51d4c1fda19b08469d9f7ebd1512e",
+   "segments": [
+    [
+     "tex_00.bin",
+     32483896,
+     544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38336720,
+   "length": 3648,
+   "origSha": "d3d77f03db6dd31791171bcf86d05e5df665b4c79d41451cae8c2ec84f4a3409",
+   "newSha": "c5808060a1a085abea425ffad916690d05f6c5ff34bc0db857fc7b6dcaff444f",
+   "segments": [
+    [
+     "tex_00.bin",
+     32484440,
+     3648
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38344912,
+   "length": 3648,
+   "origSha": "59d67063049c0487b3f5145c0b4aaf75f940ba9e0a32ed1bf093de2a125c330c",
+   "newSha": "960f3a2e8faf0da0a16046d1f3ca4c0d1a1a6dd6d1df84a5e32df7fb9840121b",
+   "segments": [
+    [
+     "tex_00.bin",
+     32488088,
+     3648
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38353136,
+   "length": 3616,
+   "origSha": "4e94ea00e05b5a6b7cddb94e0868751e1ea75ac861a93faa07422994fbc0dfa4",
+   "newSha": "fa872535ccbb702d9c82cdbee3667717e4c37de7d87742b5e2eaf7cc07361938",
+   "segments": [
+    [
+     "tex_00.bin",
+     32491736,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38361328,
+   "length": 3616,
+   "origSha": "296ca51c65224a90178f287b2fffd6594ff50d84cd239943c1b2aa49c51496aa",
+   "newSha": "6025c887f609cf1a49ffee98b94ae7f060be72c2b71550b13ac660b6de1fddd6",
+   "segments": [
+    [
+     "tex_00.bin",
+     32495352,
+     3616
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38369536,
+   "length": 3600,
+   "origSha": "96a3defdbf861db2e9dba0a464274d262676037a3c3a6f1164fcb88a5e7b1712",
+   "newSha": "78bb0f24993517f4e2785a0152d05316c49464cecc44981b37b6f4596b5832a6",
+   "segments": [
+    [
+     "tex_00.bin",
+     32498968,
+     3600
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38377744,
+   "length": 3584,
+   "origSha": "c17977f8438120e300a4928894da984a345ac789e4228d9d343b71720287242f",
+   "newSha": "122874617fbcf2bdd8b4a6f13fa9dad78a7f975e98ffc4c606cc37557e90e0ee",
+   "segments": [
+    [
+     "tex_00.bin",
+     32502568,
+     3584
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38385936,
+   "length": 3584,
+   "origSha": "6c5b1667e37b644007908d7a42dcab1029f09181dece613f24878675cae6a3dd",
+   "newSha": "e07eeb7d2cfc2f732cb9f758c4fbe00fe5cf47b662e4752ec6f376f1251894b2",
+   "segments": [
+    [
+     "tex_00.bin",
+     32506152,
+     3584
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38394144,
+   "length": 3568,
+   "origSha": "74039bec35c52b9fa961cc73759ca0d8c12694870e2387cbf97062b2b3f3720b",
+   "newSha": "b27a166d4332d94bdd507632f5aea83302adc372bbbc2f9f02386121c43dfa47",
+   "segments": [
+    [
+     "tex_00.bin",
+     32509736,
+     3568
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38402336,
+   "length": 3568,
+   "origSha": "51bf387169908f01ebd322835d626c7214f2e3bfb3a17e91a6364af3c877d2be",
+   "newSha": "15e91c932b5f0e638629033a56bc82cbebb9d43752a1bd852fc70d66758cb23c",
+   "segments": [
+    [
+     "tex_00.bin",
+     32513304,
+     3568
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38410544,
+   "length": 3552,
+   "origSha": "3cf01b8514ef54c11ec2b19759e11e50581476e560a1153e85e96f54cd765399",
+   "newSha": "558e995b031265b9339db5fca4b3dcdcab3fea32502f9267ae3314aee62cef6b",
+   "segments": [
+    [
+     "tex_00.bin",
+     32516872,
+     3552
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38419184,
+   "length": 3104,
+   "origSha": "c2753d4d06192b6613dde45cacee6784c6ee09fd43bfc69d13ee452877245c69",
+   "newSha": "ea082b1a62932cbb8219b177eb74bd10d08b745ba8a07db0d8c501390d29ef9e",
+   "segments": [
+    [
+     "tex_00.bin",
+     32520424,
+     3104
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38427392,
+   "length": 3088,
+   "origSha": "35489c1490938572e1a6251871ba3f87481946c6b04574b2beb50c6d037a6d19",
+   "newSha": "5931db73733cf96ab001684d9b9f426c32be8b15410f0567e3a62bf75e4abbc8",
+   "segments": [
+    [
+     "tex_00.bin",
+     32523528,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38435584,
+   "length": 3088,
+   "origSha": "61d4baa4eded05926e8a61d1189c3f9ed1cd5e9dd77cfcfa501a52ca829f47e6",
+   "newSha": "4d78a01cf803e5c62b7ba7071989ef537b3b0772945db20e60bdc91439585022",
+   "segments": [
+    [
+     "tex_00.bin",
+     32526616,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38443776,
+   "length": 3088,
+   "origSha": "de0133792b472360cad118bfaa4563b02997dea183f48a8cd1e8e25fa0805074",
+   "newSha": "b2908c4a94e7d062cd3ea237220c5a9ced368d76ca1da0e8ba42ec1c8a87fbe2",
+   "segments": [
+    [
+     "tex_00.bin",
+     32529704,
+     3088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38451968,
+   "length": 3072,
+   "origSha": "31674e52e7b5d13232eb7425d3fb179baa5aceb58e0887e47ae8b5e153a80881",
+   "newSha": "0f8f794ffece3c2bef6a2d38f4920a8c6b3b41055b48e3daa5393b94c4fa780b",
+   "segments": [
+    [
+     "tex_00.bin",
+     32532792,
+     3072
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38460176,
+   "length": 3056,
+   "origSha": "8d07092c78f4f65359f78f421c165237c101267f446c546ef8808c8007a97027",
+   "newSha": "a594f2fd01b3438bd1a32c95f5e1e4ab9084d6781e017bad1e4175f6e0a7490c",
+   "segments": [
+    [
+     "tex_00.bin",
+     32535864,
+     3056
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38468496,
+   "length": 2928,
+   "origSha": "7d0a25bb92ddfbce077559a88ecf191f17b8d14930c24bc7b8032a49dbbabe46",
+   "newSha": "d998eba8dcfdb78f189dd735c0145d3c434e50aedf926376eca31fe3ea2d93f6",
+   "segments": [
+    [
+     "tex_00.bin",
+     32538920,
+     2928
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38476736,
+   "length": 2880,
+   "origSha": "f85dcd83eb1e23b818bd2f6c0af18870aa5a0ef15d25803b001470852ede9a3c",
+   "newSha": "20bb9d69ec2fc5128e9fe93ba255bf0f93022beb3376e68552e04bb1896b8db4",
+   "segments": [
+    [
+     "tex_00.bin",
+     32541848,
+     2880
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38484928,
+   "length": 2880,
+   "origSha": "f789dcfd21683e54132f022b1bbe254bfe4028cd0db281426d36370b9a3c409c",
+   "newSha": "fe8d51b406336ab5e85887c3c35e4655045934b17a10437a836afe50117547ed",
+   "segments": [
+    [
+     "tex_00.bin",
+     32544728,
+     2880
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38493472,
+   "length": 2528,
+   "origSha": "c8a7cad3b5d0aa85f84bb82eec53a3b7c67d969a5f28232c99437b482c1e98e2",
+   "newSha": "2fc2f6bc9bd4283b26d5e253642e4aa6eff5c84598b8484ec337998ec9fdd485",
+   "segments": [
+    [
+     "tex_00.bin",
+     32547608,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38501664,
+   "length": 2528,
+   "origSha": "124c8a0bc17c806aba11d659a446896ac23922c3252f7f57d52177b8e970cce4",
+   "newSha": "76e6822885e39bc0c2100b24b4223f206420e04ba82b2109e954f1b01772e094",
+   "segments": [
+    [
+     "tex_00.bin",
+     32550136,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38509856,
+   "length": 2528,
+   "origSha": "59439c1c41b72f95ea0949bbe43b5d420376509f47f5d3872749c9ca6aa71624",
+   "newSha": "660deee22ab3708f58e5553d6f9722d0072f399fb37473ccbf9625bb0b27829f",
+   "segments": [
+    [
+     "tex_00.bin",
+     32552664,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38518048,
+   "length": 2528,
+   "origSha": "d8975ff3986df8f0a35c5dde838fab69dc83b137e4a6a1af7e0f69f937c654a2",
+   "newSha": "c9d278b4f9e8b11addb7c8969b60c89ab005dfeb770da43d273699ea6a98f368",
+   "segments": [
+    [
+     "tex_00.bin",
+     32555192,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38526240,
+   "length": 2528,
+   "origSha": "81e27101d96cd6c8de4aedda0542b45086e4afc75f81db3257f153188e5f64dd",
+   "newSha": "e97f694ee18d1659fa9259282534625c55b75da0c8423626c6015504b2bd437d",
+   "segments": [
+    [
+     "tex_00.bin",
+     32557720,
+     2528
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38534416,
+   "length": 2544,
+   "origSha": "673b9d658682b516834c1b548d4fc7a479ba4ac97c5f9191b2288bd021a7a248",
+   "newSha": "731c2756c639dd449d193c143a0241c801ab4ba95e2111103c29cb0e2bdcbac2",
+   "segments": [
+    [
+     "tex_00.bin",
+     32560248,
+     2544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38542608,
+   "length": 2544,
+   "origSha": "c4502563eadf0e37bbea96540a826fcbbe311b8752811f70ba91b62df40b55ab",
+   "newSha": "964f1900769c1534bb99557d7cad4af3a42f50a9cbb41000b26c98332c85d75b",
+   "segments": [
+    [
+     "tex_00.bin",
+     32562792,
+     2544
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38550768,
+   "length": 2576,
+   "origSha": "3c8095c98e07e627f0465a1aa8873d89e452ac6e4c83086f63abd7b1897704aa",
+   "newSha": "868aea80627a02316dc973e31bbbd85ae51a30f54a76d96df419e72dc7baafc0",
+   "segments": [
+    [
+     "tex_00.bin",
+     32565336,
+     2576
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38558960,
+   "length": 2560,
+   "origSha": "a2609a499d3a84469d89e11eeba7f4f2d297cabe0f57fcf27842faf0f6ff9cc2",
+   "newSha": "cf799cf9278455393d7db5930fbe111739e144aabe55ae867380f5e7f6cc25be",
+   "segments": [
+    [
+     "tex_00.bin",
+     32567912,
+     2560
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38567168,
+   "length": 12496,
+   "origSha": "1a9570e0ba6d5bff46d6664ac22179920fdb5370b891beb7afd6c61dcd1f92d4",
+   "newSha": "d76b3ff6d98bbc52d0d8cdb6c46f82f16b8c83d7188511fd6162e9954f517fcb",
+   "segments": [
+    [
+     "tex_00.bin",
+     32570472,
+     12496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38583856,
+   "length": 356160,
+   "origSha": "f1e365cb1e4fe329afa871c88e143bc587a4814b772aa2643900fee2daa73640",
+   "newSha": "39206e400d6e2ffd2f1339746aa9915b979c4512295a06b67ffb7ac15afd03fa",
+   "segments": [
+    [
+     "tex_00.bin",
+     32582968,
+     356160
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 38944112,
+   "length": 331024,
+   "origSha": "d31a1de7288502332f0a9fc84b267ec74354b0af35f473f56e5c1b720604f3bc",
+   "newSha": "a315ee4819224f2961ea48100e5eccb0c19e6fb3fb852fcf4f41a1979a9893eb",
+   "segments": [
+    [
+     "tex_00.bin",
+     32939128,
+     331024
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39279680,
+   "length": 2096,
+   "origSha": "8f10d358c65c7853490d020e3add4c0119b0e4eae41f283df16939828ea90cd6",
+   "newSha": "378931260f7cb29a3acdf59963f786af7852b835030fa353aee0413bddf67e03",
+   "segments": [
+    [
+     "tex_00.bin",
+     33270152,
+     2096
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39287392,
+   "length": 2304,
+   "origSha": "c6e044c9d23695df605f62e1027a9050b10093257690cae827972e727bfe85c2",
+   "newSha": "d59da0db85975574ac5edbc96f48c6cee2a02f5a9a49c8cf032ec22ce07c5e38",
+   "segments": [
+    [
+     "tex_00.bin",
+     33272248,
+     2304
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39295520,
+   "length": 2368,
+   "origSha": "0e93a56b264e17f6eca2b4330b00f191f8f1ad86d8d95c5e23fb456d28d09ca1",
+   "newSha": "46c964f6b827a0682c9612882adca66057cb8667d58c411192d39b4f89f0407c",
+   "segments": [
+    [
+     "tex_00.bin",
+     33274552,
+     2368
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39303696,
+   "length": 2368,
+   "origSha": "ededab6a18e26b4effcaee59bb6147c3959e3113cd61f9598b95091dd95c78d3",
+   "newSha": "f46e770d598424061dcf5b96ef54ea9d8b08d7e2997dfa705722b921a8c679f8",
+   "segments": [
+    [
+     "tex_00.bin",
+     33276920,
+     2368
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39311856,
+   "length": 1472,
+   "origSha": "f495f068a1cda0b3669421c7b5da0be1d6e569edb9e6d3e13b54fcc0d305cc05",
+   "newSha": "2ec8aa2dfadf80f131451802fb2b04085f939394f2559ff96cac7df316be7ba6",
+   "segments": [
+    [
+     "tex_00.bin",
+     33279288,
+     1472
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39320048,
+   "length": 320768,
+   "origSha": "c992f54b420c23e9f57ac9c096a5b54b9833de7263e1f1cb13431a4bd8d960ac",
+   "newSha": "53f9e9a01d19fae6da7353d83ea6dab7a450cdecf08572b9379a52b6f7ba537b",
+   "segments": [
+    [
+     "tex_00.bin",
+     33280760,
+     320768
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39648528,
+   "length": 464,
+   "origSha": "60ea1870d2861aea33837e91a6aae98bb9e6f4d7981d69f10305ac34bc03532a",
+   "newSha": "de104906bdc2121e842b1a1720786eb3a4a21bc031c2826283ae7e2fbad31462",
+   "segments": [
+    [
+     "tex_00.bin",
+     33601528,
+     464
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39656688,
+   "length": 480,
+   "origSha": "91f79687dd92eeb64e897798a71b3b72aa017f2ed8cb52d7a1e6cad45170e490",
+   "newSha": "4d193c493212907cccba056a70cf69415f6d13807b581357cbae3d4795b468ac",
+   "segments": [
+    [
+     "tex_00.bin",
+     33601992,
+     480
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39664848,
+   "length": 496,
+   "origSha": "0b8b7393eb879abe65b455fc7cfbe9e59ebacbe8ceb84f2b1cdf896237ac058d",
+   "newSha": "c5e1371d3137d7a06c8beaa03420e98cf5ae02b71e4b9ed79a213f36329ad08d",
+   "segments": [
+    [
+     "tex_00.bin",
+     33602472,
+     496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39673008,
+   "length": 416,
+   "origSha": "f52d87b78dc8cff8db0bc01cfe2e6db4c99f4c6f62cff74301edd69d250d2ac0",
+   "newSha": "bf84a34dd0c1b90f3254b6bd8b49aff0fb5d34450192452e531b567eb4eadacd",
+   "segments": [
+    [
+     "tex_00.bin",
+     33602968,
+     416
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39681152,
+   "length": 464,
+   "origSha": "03dbd3ca2d848488962e8d0d999fc545afa36dd4818baa4564a247ca65268f51",
+   "newSha": "1d6a0002be582b0d762ffa08c9942a6ba6b1441b0e4e2d21c0cf01123c98b4da",
+   "segments": [
+    [
+     "tex_00.bin",
+     33603384,
+     464
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39689312,
+   "length": 496,
+   "origSha": "a5a60fa316fdb15083579ed270a77cff70ea67bdc12a95b65924d9cb1f8497b5",
+   "newSha": "b3a7343b1e7eee6b1b7f58dc810ab129def2190a632eba2575df85ad043a2a0c",
+   "segments": [
+    [
+     "tex_00.bin",
+     33603848,
+     496
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39696672,
+   "length": 1312,
+   "origSha": "162c6456aacdac6c4321b743aab29bb501642680894c67051b85c62eeba82f1c",
+   "newSha": "30cae551e7b9b3534a6cd146f5fb36739491a3f91ba51c7e210690d7bba95beb",
+   "segments": [
+    [
+     "tex_00.bin",
+     33604344,
+     1312
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39704336,
+   "length": 1792,
+   "origSha": "a83c183a2d58304a564836e32e5d17158acea10f4f9664dec184b3ddbf4db3ee",
+   "newSha": "e206cc22f7994386a6343328f5cb5902c70e396b37254b64aa7e2f2cfcd03eef",
+   "segments": [
+    [
+     "tex_00.bin",
+     33605656,
+     1792
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 39712528,
+   "length": 321600,
+   "origSha": "f1d454c6ca4926873ee08082daf3a460cfe8d30c5eb63dd12ec0be3cc17f904f",
+   "newSha": "34fc793e31da042009ad84ae46378485722a4292b0964877a1f05e955a80941a",
+   "segments": [
+    [
+     "tex_00.bin",
+     33607448,
+     321600
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 40039152,
+   "length": 3136,
+   "origSha": "caf046c1e729a06e2f5cff0779c02dd4ecb7e515c75cb3e27a344267bf76b546",
+   "newSha": "62cea442d9027cae5f0f3a28b0ccda97f75ea45d7c38ccbd2e3d3255e6726edb",
+   "segments": [
+    [
+     "tex_00.bin",
+     33929048,
+     3136
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 40049840,
+   "length": 448,
+   "origSha": "3bc092006e8e50450feb84b3f5b478d4dac55a1dce363ccaa8e1224a71856666",
+   "newSha": "428c36d53294877479529380517c5f408a3d896e3a4d64f7abb27664e5fdbcc9",
+   "segments": [
+    [
+     "tex_00.bin",
+     33932184,
+     448
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 40056640,
+   "length": 346160,
+   "origSha": "73f95401b1e40cc95edd6acf0d9ab6ea432f722a31d13db0816a4f745007fee5",
+   "newSha": "bfa253838a90a5fa3d9aa0fa36dc733d6b5b2b6115ab785a552ad66c8c6136c1",
+   "segments": [
+    [
+     "tex_00.bin",
+     33932632,
+     346160
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 40406896,
+   "length": 4096,
+   "origSha": "c39e824c6f745ae726c3cc9f0112536f81fa775a45b619a8a76bac20c9bdd17d",
+   "newSha": "b5a0c1194ef3206c0cc263b020b248124345c2f2555028c08e2f5430ca41a819",
+   "segments": [
+    [
+     "tex_00.bin",
+     34278792,
+     4096
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 40415104,
+   "length": 678336,
+   "origSha": "5cda96981e79c317ee1a50ff007c6b2cc355aaa77f1fc5ad29c5555d7853403f",
+   "newSha": "d62ab19edd07a29e6815a6267ff18b81ac850634dadb01288f36cff320f6a3c2",
+   "segments": [
+    [
+     "tex_00.bin",
+     34282888,
+     678336
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 41097584,
+   "length": 3440,
+   "origSha": "8f88a4efb866c6c1be9fae1107fec793049d97e78e6e85511b1c9feec5b23924",
+   "newSha": "00c77fd560413ba29ed75c1172ff27a3f0d64bbb66c89f556195a0f1f3b8cd66",
+   "segments": [
+    [
+     "tex_00.bin",
+     34961224,
+     3440
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 41105472,
+   "length": 321872,
+   "origSha": "83577ffb84b5479750d8b3534110d8d777bd396fd458644f204076d13b695e98",
+   "newSha": "9f15b0444bdcaa1da4948f082d056b024d5f3270a3d67e73db27251997c8399a",
+   "segments": [
+    [
+     "tex_00.bin",
+     34964664,
+     321872
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 41433104,
+   "length": 3392,
+   "origSha": "83d796286e404348348968031486bc03ed03d841e1f5ec71f19b4f2b6ebb072c",
+   "newSha": "49840e2c981a66aaee219a678b5fbe61d5c48f3037be1bfd21ac3f199da5ed91",
+   "segments": [
+    [
+     "tex_00.bin",
+     35286536,
+     3392
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 41441360,
+   "length": 1927088,
+   "origSha": "d6052a91bdf6c5f7c79dceb4c3b643934c813db448992107aaf552743f73eafb",
+   "newSha": "3a021dcf730822e68cb6d17db5821378f1980d547674620beb4e0c8eb04c08bb",
+   "segments": [
+    [
+     "tex_00.bin",
+     35289928,
+     1927088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 43384141,
+   "length": 45563,
+   "origSha": "8878c52babd8a98e771a54302d2999d37702d5947ade51fa08c09f080cecbe28",
+   "newSha": "47a1d83a3c8ebe962bf248b2563c396d84fb09ad57fb6726e5b28faedda85e2a",
+   "segments": [
+    [
+     "tex_00.bin",
+     37217016,
+     45563
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 43446498,
+   "length": 33356,
+   "origSha": "4b40823fa2953efc4e25110a86a1a06409b1c24788984dbe9cf061dd651f1098",
+   "newSha": "be335e28a90bc219a1f0971109d84ced94bb214ebbc2a6b7a806478a02bdb6f1",
+   "segments": [
+    [
+     "tex_00.bin",
+     37262579,
+     33356
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 43499520,
+   "length": 1310720,
+   "origSha": "8be0c12ff1aca24a32f080c7cd6afc18eb3e1f0e73053c0ac771e18a2aece7f6",
+   "newSha": "2b0cd8e4d8d7edca4fdc14e3756c3d709e0ded899663fffa84fd39f9cf61ca34",
+   "segments": [
+    [
+     "tex_00.bin",
+     37295935,
+     1310720
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 111919104,
+   "length": 3801088,
+   "origSha": "6d101af7a6c182766311ac0170f7ce2579d21b05db4a32816b97715ab2cbbc8f",
+   "newSha": "fdfe5289d51055d4d3d55fe556778f30c4673b87753a084649e645b857d2b12e",
+   "segments": [
+    [
+     "tex_00.bin",
+     38606655,
+     3801088
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 115982336,
+   "length": 720896,
+   "origSha": "61a9cad621c380d5fdeb39a56aa6e39ed7e2d4a3cb53591dd06098aa1bc77543",
+   "newSha": "9ddd2e57dda4df44e2679948658db4d8363e962f14233a2c36ae5eb4543c7a03",
+   "segments": [
+    [
+     "tex_00.bin",
+     42407743,
+     720896
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 116734455,
+   "length": 18696,
+   "origSha": "3c996cd320ff5abde76e31c41b50e600407515ef68a655fbb1f47811002f9d90",
+   "newSha": "7a6146a1b1b9b7a808840ff4ebca03066ea0ebb96bc2442026ffeb0ac7b4e781",
+   "segments": [
+    [
+     "tex_00.bin",
+     43128639,
+     18696
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 116764672,
+   "length": 2494464,
+   "origSha": "121845488336506f435c8f6f661cf9fe9a1c60a966bb9d200373e7a37fdf6459",
+   "newSha": "62725e392778e92e3be81e238cf169729b264f0ee85a20d2842c908b141afc8c",
+   "segments": [
+    [
+     "tex_00.bin",
+     43147335,
+     2494464
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 119291688,
+   "length": 19416,
+   "origSha": "c07816b9fe7133b42496cf3c5f92dab3d36ff772364b88bc88cd81bf90067991",
+   "newSha": "120b7dde7ef0b5aabf30cd4408e46a90a952d96b13a981777baf99269e8e5fd8",
+   "segments": [
+    [
+     "tex_00.bin",
+     45641799,
+     19416
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 119320576,
+   "length": 2723840,
+   "origSha": "192724bae843cdb9660414e1a6de2aba58a7ba39a63611d86db19856eda677fa",
+   "newSha": "9713aed8bd3fdcc604725e41bc733e4a737177244f79cebb76961eb96df3b0c7",
+   "segments": [
+    [
+     "tex_00.bin",
+     45661215,
+     1524705
+    ],
+    [
+     "tex_01.bin",
+     0,
+     1199135
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 123442544,
+   "length": 2424832,
+   "origSha": "5f02fd61d723001bdbf23401fa899568251c6611a0424872584d76d28f750295",
+   "newSha": "9b5593b0d32dae9b8b363be22c7f4633d5ed8239fcfad83dbeab2bb2939c8f64",
+   "segments": [
+    [
+     "tex_01.bin",
+     1199135,
+     2424832
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 126042160,
+   "length": 131072,
+   "origSha": "0afa95c2a8fc40ac0613c0864af04a74ec127b0b077f69e50f2997b93a5754cc",
+   "newSha": "3271bf55c208be562ccd3b62b17d65469e635c6858761e19dec42c25e50d5f4b",
+   "segments": [
+    [
+     "tex_01.bin",
+     3623967,
+     131072
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 126204206,
+   "length": 25256,
+   "origSha": "38408c56153e6efbf76433781dce71f3c68b07f985c00a4feacfe0f574df5d66",
+   "newSha": "6d43d9d6d30c041a4a3f4401549b5753491eb7eacbbfef07c433241ad056ec82",
+   "segments": [
+    [
+     "tex_01.bin",
+     3755039,
+     25256
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 126237744,
+   "length": 9470976,
+   "origSha": "e84e08f60d2409bf6a525b769203d1f436e4ae3f42363dfe5f4e3fda4c1efba8",
+   "newSha": "6209f794c822f954171088e8950804996bdf8ba2d476bbebc2bfe94cd8389023",
+   "segments": [
+    [
+     "tex_01.bin",
+     3780295,
+     9470976
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 135724488,
+   "length": 2295,
+   "origSha": "09061c98181a060c3c54ccaaa6620f4ec1e7827061b3dc8846507dada1aa7b26",
+   "newSha": "784096dc89941dd25bd43837685950a17e271e65824a8e1fc7049049c554c9ac",
+   "segments": [
+    [
+     "tex_01.bin",
+     13251271,
+     2295
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 135731698,
+   "length": 38278,
+   "origSha": "55c68e94dae48a3e047a7f78562f6d4dd53af2c4cf36550d371afa7fd652ea32",
+   "newSha": "2c73a6f6d0aa255440e2a7e9cbc917aa9c9a9994664daf28803ddf4b647404ae",
+   "segments": [
+    [
+     "tex_01.bin",
+     13253566,
+     38278
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 135786767,
+   "length": 33359,
+   "origSha": "a8771348c214cecf8b7c0e85278861684ea0dd52275beba774d2227f4a4d9e49",
+   "newSha": "70a26506f5d8fbf4f9048af5b2118345d5e6655d5dae1113ff3a47a541925277",
+   "segments": [
+    [
+     "tex_01.bin",
+     13291844,
+     33359
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 135839792,
+   "length": 360448,
+   "origSha": "4206e7142aef6ad663b3f94a395fa49d782b19378b2040b4e64a465a6d218a08",
+   "newSha": "91c5564abe341029d3f6ab5b0f0180494aa2682cfe6d14999cdc028fc36a44e4",
+   "segments": [
+    [
+     "tex_01.bin",
+     13325203,
+     360448
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 136217088,
+   "length": 43488,
+   "origSha": "f33ff3a7bbe3c4ee54f82036a8f78b29fb465e6df22d2c9630e0195deb41f0a8",
+   "newSha": "416491fd1a216112e925c2a287f790ddaeaf735666cb236219d78b5dffcb000f",
+   "segments": [
+    [
+     "tex_01.bin",
+     13685651,
+     43488
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 136278303,
+   "length": 34369,
+   "origSha": "d9b642496d7f161496c9db3c258cf504656aea9d2a92b21a130febf3dc70b18d",
+   "newSha": "3ca9e30b34e53922217147f3a193735af7e57143a76ab0b36f601340b741950f",
+   "segments": [
+    [
+     "tex_01.bin",
+     13729139,
+     34369
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 136331312,
+   "length": 1146880,
+   "origSha": "5bf5d87cfe9105e866c7fe12ca234abc6f1c7ed6cc427c6551d306e444d3d85f",
+   "newSha": "69cab1f996c6f4a53ddee266075b0e62a5e9180295f7dc4e6edd9057e78aa70d",
+   "segments": [
+    [
+     "tex_01.bin",
+     13763508,
+     1146880
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 137501000,
+   "length": 10069736,
+   "origSha": "9c65a28372540e882afbf3085cbd2a2f88cf1d2531f1dd71a017c2b6ecbec22b",
+   "newSha": "f6a894c9911f67b45ea5dcad17faafc8a5a69e6332336cb44a1eef7f465a9453",
+   "segments": [
+    [
+     "tex_01.bin",
+     14910388,
+     10069736
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 147865648,
+   "length": 3276800,
+   "origSha": "b5c45089f732b5a3102b6d511902142e83a675f9bfd69605dde018f48db59b07",
+   "newSha": "518295eef69585f99faed49a3a99b995ad66a27911bcdcdec63ee6f2f7c8961d",
+   "segments": [
+    [
+     "tex_01.bin",
+     24980124,
+     3276800
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 153124912,
+   "length": 7012352,
+   "origSha": "dbddb47c857d4e11a9715bab2786c9896cf54e6a94d224bc9c2948099e9840b2",
+   "newSha": "402400dc705d2d19e94e2271ddc3e1c7c8ce1f2bf6c1705be8449397054ca152",
+   "segments": [
+    [
+     "tex_01.bin",
+     28256924,
+     7012352
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 160160258,
+   "length": 37238,
+   "origSha": "a09bcb72a5fdd89d2589e138668218b218be6e754756cd5705259a3fb12fb6c1",
+   "newSha": "7d4c8e82bb0c97d564cf22a9e0e68de1e49d1e2c45651a80c839b4ddda9b0812",
+   "segments": [
+    [
+     "tex_01.bin",
+     35269276,
+     37238
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 160215344,
+   "length": 34350,
+   "origSha": "df9229ca97ff6c83c9eaf1d856f35ee93cd83ae5361813de46bac3559697ab67",
+   "newSha": "d5aeb52910e75ce4278c9d2ba7c3e482745b9e95524af84c34bbcf42531b97ab",
+   "segments": [
+    [
+     "tex_01.bin",
+     35306514,
+     34350
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 160268336,
+   "length": 1409024,
+   "origSha": "52b31d7ac540c240cdde2e60509b1ffc8620d1caa8ec86793b91268fa815d067",
+   "newSha": "a6899dccfda7c058d965b6eb1338dc2325590d884ac5c94aa01393d18ae531ed",
+   "segments": [
+    [
+     "tex_01.bin",
+     35340864,
+     1409024
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 161693071,
+   "length": 45545,
+   "origSha": "f02aac9dd23a22ea35f697258bcd01785067fa9a517f2f2971359e0224bb4316",
+   "newSha": "a859223f1ae203f9d5fe0f43ccb05e26d67df3db8200893101eabd4c7ffda171",
+   "segments": [
+    [
+     "tex_01.bin",
+     36749888,
+     45545
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 161755407,
+   "length": 35135,
+   "origSha": "e8f656ff4b97f3430030566392c511bb8e017850cf7a80b9adccf5c86cf5fab4",
+   "newSha": "080d60f988368528cfdfbf6c34c4d78ae3edf2c296a03f2defe5b9ed0a2cccc4",
+   "segments": [
+    [
+     "tex_01.bin",
+     36795433,
+     35135
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 161808432,
+   "length": 1736704,
+   "origSha": "8b20d7044d1a807615135388fe35576a6a8a53fb0bf138a021bf97a4b6087cf3",
+   "newSha": "3da6d382a59f879a0f09277931f1941a3f03cdfba2585c661cd41475884677e7",
+   "segments": [
+    [
+     "tex_01.bin",
+     36830568,
+     1736704
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 163610672,
+   "length": 2162688,
+   "origSha": "6dd1a8deb2b5bafdef9f979a3f391f40fa19e6e498810f412734acd316fbdc8d",
+   "newSha": "ad405dfa0f9e3bb77e426c2df37abedc2923a4c9cab295b3013c392087a1b833",
+   "segments": [
+    [
+     "tex_01.bin",
+     38567272,
+     2162688
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 165796378,
+   "length": 37214,
+   "origSha": "d4a32b50d354c1c1d3a74cc32f52585ac1ffab3dbc787e29bec85a4dc0fe603e",
+   "newSha": "a0bd6f69964e968cf45034d4fc27b7bc6dd82952585203a90d6dc58fcdf95b95",
+   "segments": [
+    [
+     "tex_01.bin",
+     40729960,
+     37214
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 165851407,
+   "length": 33359,
+   "origSha": "295d66ee0c56ba208684715d0b67749959268d16345c405db037be0e7d1c5e60",
+   "newSha": "f140793ccbc8ee7af2fa4a3ceafc090dee72a45a91e2a8833de8c26ceb99f14d",
+   "segments": [
+    [
+     "tex_01.bin",
+     40767174,
+     33359
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 165904432,
+   "length": 3047424,
+   "origSha": "3bb70d9c45b9744044dd6e3421558873f8eeaa2ee28315f44bb6d7dd7ae8ce33",
+   "newSha": "bd82fdd7fb4e2dd8a44bc0a53e48603b28c7475254f14099e94ae3a3b2fba490",
+   "segments": [
+    [
+     "tex_01.bin",
+     40800533,
+     3047424
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 171748080,
+   "length": 5734400,
+   "origSha": "10214c9821716f6dcec66b70b259818e3e8e650890a6f83030f1b057413ce637",
+   "newSha": "e6cb138a6cf1366316899d9c33ebcac3f69e95f03512ef7bb57fdbe3a642170b",
+   "segments": [
+    [
+     "tex_01.bin",
+     43847957,
+     3337963
+    ],
+    [
+     "tex_02.bin",
+     0,
+     2396437
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 178462688,
+   "length": 3407872,
+   "origSha": "2c0dc36658e0b9cf1e63edb299eeadc696773855b04848e61cca89fbe88c20d8",
+   "newSha": "372b81ea82fe87931ebea1afb71e44fffd1e1b555dfc5879d87d6e79f02b24ad",
+   "segments": [
+    [
+     "tex_02.bin",
+     2396437,
+     3407872
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 181889218,
+   "length": 24110,
+   "origSha": "bd363d3268e19bd475a7b48c76fb9bf977d41f5f84ed748ab02da0782337a5d6",
+   "newSha": "8c52ee8e96487c7ff607bbd919d0952701efdc195fb07555fbe8b3530b0a7ee5",
+   "segments": [
+    [
+     "tex_02.bin",
+     5804309,
+     24110
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 181927250,
+   "length": 4374,
+   "origSha": "9c1c906ff27b72cfafe472709e82853d51a1bbd2394d1f9660ec4481b0c9095f",
+   "newSha": "ce4d65d75adbe3783240faba88452a15778a4110ce49bde161e5d3edd79da401",
+   "segments": [
+    [
+     "tex_02.bin",
+     5828419,
+     4374
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 181936096,
+   "length": 1966080,
+   "origSha": "bb2655b492652cd0b11dfaef0e675ba2383d659d02a7c397327c38b041407fa5",
+   "newSha": "454805b4a329457945ede524b6b7a7818edf6f315e594ba88fd14b70c70e762d",
+   "segments": [
+    [
+     "tex_02.bin",
+     5832793,
+     1966080
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 183917944,
+   "length": 2295,
+   "origSha": "88c3ed9f6a8b4793903e3583803c3a18258305d085622c87d7cc390ecf70e9d4",
+   "newSha": "db7d3671c274336ef49bf8e9d482724eeea63e044fc7a6e901fd7cbe433a69c8",
+   "segments": [
+    [
+     "tex_02.bin",
+     7798873,
+     2295
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 183925178,
+   "length": 38254,
+   "origSha": "20f55cb5985839d94b4463835097ff8224e8c396d1dd49b81be6ac292e31c889",
+   "newSha": "98aaa1d04c93eee8666ee6dfe63d20c749a66e1d08c43d483181d3b9a1f18b31",
+   "segments": [
+    [
+     "tex_02.bin",
+     7801168,
+     38254
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 183980223,
+   "length": 33359,
+   "origSha": "9f308080622a08dd1739ce21ff59a3ec651c1f6dab105d0b11b77732f131994e",
+   "newSha": "06833da164ab7f51a3330ac24248dda1ea580ef58936be0321a79c08dedc0ab7",
+   "segments": [
+    [
+     "tex_02.bin",
+     7839422,
+     33359
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets0.assets.resS",
+   "offset": 184033248,
+   "length": 1179424,
+   "origSha": "7d45fd90925a607f419dd5c7149c431d5f6e41785f5eb3453a31ed6970278f0f",
+   "newSha": "6e47e943fa69c912d69508de440cab7039181854793537e02a076c7ccdd2c69a",
+   "segments": [
+    [
+     "tex_02.bin",
+     7872781,
+     1179424
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7378482,
+   "length": 1342,
+   "origSha": "d448733c8b1957dbd9f6e38382cecb6005f4e15e8f3e5300f07380125c30fd5c",
+   "newSha": "fc30e663eb79802e82cb5cbe2b41526b2994525e94bb9057c319132b61cf818a",
+   "segments": [
+    [
+     "tex_02.bin",
+     9052205,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7386674,
+   "length": 1342,
+   "origSha": "ff48b12bba5ef5a809ac1e6269744aaeefb81c40e242fea76c0e6ede19d6eb0c",
+   "newSha": "89096461017201e7040779bc6770ff981bcff07b5a693d0a7362a2529e2dc594",
+   "segments": [
+    [
+     "tex_02.bin",
+     9053547,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7394866,
+   "length": 1342,
+   "origSha": "4ed801e9f12e9d1c8e60c856a62e5ed6607b548c1ddb70e2e837d9ff7f661d58",
+   "newSha": "81004e9257ec61ff83806052b6c5c86fcf4add523d9df6d2a0eb68fa18d506ff",
+   "segments": [
+    [
+     "tex_02.bin",
+     9054889,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7403058,
+   "length": 1342,
+   "origSha": "e8182ea077657ae2bf2c691a106f9a321a6ca1f01d6d93fe8c8c1fc63f4d13e1",
+   "newSha": "6f5d5ca4919fb4c1b02bf4422323914095c9e365199348900c426a5dd150b79a",
+   "segments": [
+    [
+     "tex_02.bin",
+     9056231,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7411250,
+   "length": 1342,
+   "origSha": "96a45c8b1049f20f38d25bbded11e97c6d467baf4583f8f5feb01ba8a8dda9e0",
+   "newSha": "c7702fb08435591862943c5dfd76bc6dcadc3c473658c2ecfba7c7e5f7645dbf",
+   "segments": [
+    [
+     "tex_02.bin",
+     9057573,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7419442,
+   "length": 1342,
+   "origSha": "2a641bf47ce95a9a52093788443a72aaf3a23f5fe597b95c5b5e2261a96cf320",
+   "newSha": "332a59ef8ae1d9314ef30d5d5607f9da761f91085df3c8b82f7902f8ef6badbc",
+   "segments": [
+    [
+     "tex_02.bin",
+     9058915,
+     1342
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7427634,
+   "length": 563246,
+   "origSha": "4b4be93b2fab648b43fc41de255c8edfa9ea9622fee5e087a35c521a6a9533e1",
+   "newSha": "b4156f8a9af880f2b5f0608401700e32a73c78d87cb69f964af8fc1be8c75443",
+   "segments": [
+    [
+     "tex_02.bin",
+     9060257,
+     563246
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 7997634,
+   "length": 1438,
+   "origSha": "e03cac8c268dd09084eeb0f90f6c8cc002bc2607d8a837d3f97ec667519674a5",
+   "newSha": "3f580afb43827cb0a28a087488ec99d517eb433fbfe0a54659a3096c2829abf6",
+   "segments": [
+    [
+     "tex_02.bin",
+     9623503,
+     1438
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8005826,
+   "length": 1438,
+   "origSha": "cf2b5cef4425cec576c4067781d24f19c49452d1e3a581417a7ea409685ca85e",
+   "newSha": "e2542c951998c0ef2dd40484cc15691a4d1be81460032ddedde3b06ebed23fd9",
+   "segments": [
+    [
+     "tex_02.bin",
+     9624941,
+     1438
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8014018,
+   "length": 1435,
+   "origSha": "e663b1f69c312bb0689be5418da90b15871312bd2c6f6f4db1b05723fa42523d",
+   "newSha": "78f9126bacd498ab2332802a8bbfd5a124dbbc257262d9b262b15f30a5b15fe8",
+   "segments": [
+    [
+     "tex_02.bin",
+     9626379,
+     1435
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8022219,
+   "length": 1429,
+   "origSha": "fee5c73969f07f80ec681c9ed8a2df48f5383accc5303dca312aa9a519680e37",
+   "newSha": "b0aa928a093dc78186efda6bc479ed58b06dd82977b2228b01a031869508a1a3",
+   "segments": [
+    [
+     "tex_02.bin",
+     9627814,
+     1429
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8030411,
+   "length": 1429,
+   "origSha": "3684314e3075ff785b1134475741fde4b4c5735fe2f07997bdd26ed72bf5ca3a",
+   "newSha": "a7abfd6f81e425cd33ad24b4b62998e8430b30be6b3a78966939a63417632bdc",
+   "segments": [
+    [
+     "tex_02.bin",
+     9629243,
+     1429
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8038603,
+   "length": 1429,
+   "origSha": "dade9f2420bdaf1668d519c6c9f187d3b1983cb914bee14244dca7e62664bcfa",
+   "newSha": "926550dcc1672b4e7b545de5b1a5dfdeb2faff38370c3647435a0d7a90458220",
+   "segments": [
+    [
+     "tex_02.bin",
+     9630672,
+     1429
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8046795,
+   "length": 1429,
+   "origSha": "cfe797c576986024cda0a8790ff3771032249ea4d81bf10a1ec460f27e119ac7",
+   "newSha": "f096efefd37c5fcac20941c80e4dacf675c05df3cde3dcd25417c6ecacd56f5e",
+   "segments": [
+    [
+     "tex_02.bin",
+     9632101,
+     1429
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8054987,
+   "length": 1429,
+   "origSha": "69c33b03e4f0a6c8c0d1dc8be27fe24db202ad0432a8505bd59af5de035daba8",
+   "newSha": "eaeaf8d2e8e8218782d714dab668f86899804294a6c42999264a585588a95bbb",
+   "segments": [
+    [
+     "tex_02.bin",
+     9633530,
+     1429
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets1.assets.resS",
+   "offset": 8063179,
+   "length": 949,
+   "origSha": "17e6b2168d32ea2cd766863040ed0e0ab4e3e3b9bce6ca9f296811673922607c",
+   "newSha": "7bfe124dfc3b9f3aaaf71b062603d722d1e96e08b46ed17514b6b6bd48705b11",
+   "segments": [
+    [
+     "tex_02.bin",
+     9634959,
+     949
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 24986890,
+   "length": 196502,
+   "origSha": "51f32e09c20c28813f615f354d98c04390946b2b842dab10c93580fff4aad1f7",
+   "newSha": "c6e84f56ddb0ed2d71774a421840850b117ec54c9627dab7697baf0ddc0d86c6",
+   "segments": [
+    [
+     "tex_02.bin",
+     9635908,
+     196502
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25221586,
+   "length": 28748,
+   "origSha": "8f9fa57b081b423cdd55bf8e555b251bd95b6bc131e937cc0e72d39167e381b9",
+   "newSha": "491e013aa1cd12bcdb6fea1933b89b6f0712f2ace3cd492a08020525906be54c",
+   "segments": [
+    [
+     "tex_02.bin",
+     9832410,
+     28748
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25335466,
+   "length": 78781,
+   "origSha": "1463c538d5bf4d12725560ace7da308dbe7cfff55e0b1f40c45f97d9c2e8d135",
+   "newSha": "0faa52a206c3961aa3df6a77b5f6582c38cf969aa41a1acf856f6166935a8409",
+   "segments": [
+    [
+     "tex_02.bin",
+     9861158,
+     78781
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25466694,
+   "length": 102633,
+   "origSha": "eda97d3dfff42571b616250ecfa56b64ee05dc8b36f9627a6458939ad7999066",
+   "newSha": "e53e0a27666603e060d2f70318b9f1628f1e36b22d38e66ceb34e932722499c0",
+   "segments": [
+    [
+     "tex_02.bin",
+     9939939,
+     102633
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25589522,
+   "length": 49166,
+   "origSha": "db29921e271064b343e1778e98592e3194a0240a79786718f36061e79ee99aa8",
+   "newSha": "2beb588bdb34bef70d22836545aed68ddb144654f9cf3b7a4fc6b99980615b85",
+   "segments": [
+    [
+     "tex_02.bin",
+     10042572,
+     49166
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25648047,
+   "length": 52881,
+   "origSha": "931656b138ebdc2157686f0c10ced1ba8746c3ea7a50b5ad74fa487c8cfedebd",
+   "newSha": "3ab68220217daf5242c8ab5bf163d0904599d231edd11809529a3deb25ea7c6f",
+   "segments": [
+    [
+     "tex_02.bin",
+     10091738,
+     52881
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25720688,
+   "length": 28725,
+   "origSha": "6ce9bd7420099d27ef9c36824daebff9967a04fe39cdc74f8e949ae1dbf1017c",
+   "newSha": "29c99221af0d3f0468217a1321db5a4b34735eca00dceb3fe1e8a96ac62048fb",
+   "segments": [
+    [
+     "tex_02.bin",
+     10144619,
+     28725
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25783088,
+   "length": 86013,
+   "origSha": "fa776e6f2adf6892e0fbba8d765baf21a5890d2af3559814755a5be2f3d58366",
+   "newSha": "8ab0331dce523e3d42d5dd71868999fee6ba1df9967c385c213afc544fb60c08",
+   "segments": [
+    [
+     "tex_02.bin",
+     10173344,
+     86013
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 25921850,
+   "length": 67581,
+   "origSha": "0dd95b6ca6f90df6a1d9077e4d9b8e71df7091b809227e6757bb9f2625e5b523",
+   "newSha": "c8bd2edea9a22bc4051f39f5b91234c9c5fd62e57a5fbba259a2ead4e2062302",
+   "segments": [
+    [
+     "tex_02.bin",
+     10259357,
+     67581
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 27079140,
+   "length": 699060,
+   "origSha": "c21370f5ab9c3c88daed4738e1489817ffd985cd4a26652ee16601bd5b27a105",
+   "newSha": "26bab172e91893a3ab8aa4fa9a3fb2ffdbad4c71efb4e41363d071eb1e7faf3b",
+   "segments": [
+    [
+     "tex_02.bin",
+     10326938,
+     699060
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 104598430,
+   "length": 82295,
+   "origSha": "7067be49c6d7cb6239e051f2e412d051f16d5fe3f4b2ca5517c34a6341d8c28f",
+   "newSha": "a4f130595e6e7233e03feb19861780e8c2fb61fc26930c197dc42227fa7cf29b",
+   "segments": [
+    [
+     "tex_02.bin",
+     11025998,
+     82295
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 104805631,
+   "length": 435209,
+   "origSha": "4b1aeb0ba37d81c5921930d6d2d042a3e7b94eed4a9449d64ddaba475597df73",
+   "newSha": "49b05e40f38134dd3cc2d7c693711394beaac5162217c5612f4b489230150bca",
+   "segments": [
+    [
+     "tex_02.bin",
+     11108293,
+     435209
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 105264383,
+   "length": 70657,
+   "origSha": "1a02b074a909567846e8949c54b938029be2c5769de74be5c262aca34a5242ff",
+   "newSha": "ed48cfbc6451edb2fca2730a6ad6a2c4aef6fd34f17af940dc6751d4f4c71544",
+   "segments": [
+    [
+     "tex_02.bin",
+     11543502,
+     70657
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 105435744,
+   "length": 316568,
+   "origSha": "ff62a0249e690496a896ea3fd178643ab7a4ddf25af82e8184af5be051cd02c5",
+   "newSha": "1b19a5816465347b487dca92e2c001427eee151cffdc1a94e73ed9521a0c8c4c",
+   "segments": [
+    [
+     "tex_02.bin",
+     11614159,
+     316568
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 105857472,
+   "length": 699064,
+   "origSha": "b0f9c15e0719eddee1ca064b9c43f1aae05fe724ed5aac0c8a332cbcdfd9751a",
+   "newSha": "6e62765d2ec61c00a112d27d43a9ae5e106046f58b9852b3bdec48450225fdc6",
+   "segments": [
+    [
+     "tex_02.bin",
+     11930727,
+     699064
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 234575172,
+   "length": 70306,
+   "origSha": "4ba572ee11d698f43c85fc3101335df18fc3c301323f15f65d58a8107130504b",
+   "newSha": "77f98663bf83a7c31c1a09d1d4f80182ccec1c83b4dea5a4e9824ae9a639e759",
+   "segments": [
+    [
+     "tex_02.bin",
+     12629791,
+     70306
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 234685928,
+   "length": 24912,
+   "origSha": "ff2ffd6e6068c98c40372fb74f25c6057a70c2cb45cc2d285ba4be03d144bcf1",
+   "newSha": "c7110bf7b11e37d4e86ebee62cdeeb5a848102ab77f7239d436b1ec082636050",
+   "segments": [
+    [
+     "tex_02.bin",
+     12700097,
+     24912
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 234778967,
+   "length": 117593,
+   "origSha": "a6971079c22a0c706763e087eb192e579bbe2eafe5c793dca224351d5f5f3d64",
+   "newSha": "415f78e28d0f42ee0814e0a81b9c028b0fe184081a7ffa6611f61e585781a5c3",
+   "segments": [
+    [
+     "tex_02.bin",
+     12725009,
+     117593
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235025538,
+   "length": 24981,
+   "origSha": "fd7153bb44b64cd490c6a054512b80b7614c8c0a19e5c77b1926cbf7df679c44",
+   "newSha": "b898280eef803e77122df46b7a81dde21f5071bc1416a6753cd7e869d93f23c1",
+   "segments": [
+    [
+     "tex_02.bin",
+     12842602,
+     24981
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235067130,
+   "length": 24907,
+   "origSha": "536792cceea947988b5e925919577f7bdece43cb912005f26f5a65b215c59e54",
+   "newSha": "5ee76ba655254c0fb9535e305627d196da579d273fdb4ceed87af93abe11690e",
+   "segments": [
+    [
+     "tex_02.bin",
+     12867583,
+     24907
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235143496,
+   "length": 25031,
+   "origSha": "ee11857aaeafacd873367b1afa65257f707152e74b5bf1d14b050be2f7fd8720",
+   "newSha": "dc853f8a1b34c29e8f8da3b9e1a0e46cc040d798ce56d176c176032b1db9c8fb",
+   "segments": [
+    [
+     "tex_02.bin",
+     12892490,
+     25031
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235215528,
+   "length": 24864,
+   "origSha": "8de7cb08b1465f7e54dfda6450d3103513cd8aa885e460d4afb59f3fdffaea62",
+   "newSha": "4ae7716ea29d798231a64feeb430247c95b6acaa5b62663ca089059d497bdece",
+   "segments": [
+    [
+     "tex_02.bin",
+     12917521,
+     24864
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235504600,
+   "length": 29903,
+   "origSha": "39233e120d5db3af654d152be82048fd18d523426dbb92aff3bad94aaca1db6c",
+   "newSha": "3053f78c82d193913d213a543f56867af092c158023e5ae232f547a61adeff2b",
+   "segments": [
+    [
+     "tex_02.bin",
+     12942385,
+     29903
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 235563360,
+   "length": 43624,
+   "origSha": "fa05f0d534842ffdbb0201b289f1376e169ef8f3b4e2e667607b2dbd0f3bdbf3",
+   "newSha": "7df131e6f7b96b3f91106b239eeeb2b1af0e9fddb23e5b056af0ba52ffc0cb2a",
+   "segments": [
+    [
+     "tex_02.bin",
+     12972288,
+     43624
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets.resS",
+   "offset": 236015298,
+   "length": 699062,
+   "origSha": "561bb85c42b549f9e6460ec756a6b94647beff3b19d088345e4df79f06966908",
+   "newSha": "55780c24423953c1128a2a0624b7211de26ec8569fb5f139ae21f3b68fc8c776",
+   "segments": [
+    [
+     "tex_02.bin",
+     13015912,
+     699062
+    ]
+   ]
+  },
+  {
+   "file": "resources.assets",
+   "offset": 8261428,
+   "length": 4276,
+   "origSha": "a835d7df0fdfac1ea67058fdc5324bf3a0481736e996c2c6f518ff476a8e682a",
+   "newSha": "e46900284e744aee089ab396defe9696eeed8f85be25e4f8931c481184211237",
+   "segments": [
+    [
+     "assets_00.bin",
+     0,
+     4276
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368568248,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     4276,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368585184,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     4287,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368592224,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     4298,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368621436,
+   "length": 4023,
+   "origSha": "2213a0da5dceeab6442f8983f10f785e12a844ad47585b7f2373cb28e30eb8ef",
+   "newSha": "a8eaef04f6c140a3c2161a2ea17a905b4daf27a9dc9705e8b8962506d3721c5f",
+   "segments": [
+    [
+     "assets_00.bin",
+     4309,
+     4023
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368632480,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8332,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368638928,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8343,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368643200,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8354,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368652936,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8365,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368683664,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8376,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368698880,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8387,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368709128,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8398,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "sharedassets2.assets",
+   "offset": 368720156,
+   "length": 11,
+   "origSha": "683d2a1a9dfff5bc527ccaa64a1f02a9a48ce55fd8dc2906bcacd4fa4b0f29f1",
+   "newSha": "6e3a0ed010d5ac90197542da05eb5e53810ed17155d4edb51481151888efbfbd",
+   "segments": [
+    [
+     "assets_00.bin",
+     8409,
+     11
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1093321360,
+   "length": 41943040,
+   "origSha": "a1a39909f4b069fe1c32a20d4b6fc989df11fb17d6d2f17daa83f3bc40ebbb47",
+   "newSha": "fb866c4115ef9d07850e6b0849204b3c7af4c028e3df13c0f3d8f1ef303f6301",
+   "segments": [
+    [
+     "video_00.bin",
+     0,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1135264400,
+   "length": 10084815,
+   "origSha": "8b569586c8edbde95351ad602745b58a4b38b310613191ff8b3a0bfb19231368",
+   "newSha": "b5c0cbe5e4d6521493cbca82f9a651e9d08fd691c883ad460e9620a375ddde25",
+   "segments": [
+    [
+     "video_00.bin",
+     41943040,
+     5242880
+    ],
+    [
+     "video_01.bin",
+     0,
+     4841935
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 780610608,
+   "length": 41943040,
+   "origSha": "72edf2a7199bc4fa0a83bcb91992b49dd33337e25c7d0cc1a15777beb01fe9b3",
+   "newSha": "61f93fa390748995f9ac4bf57b9dfcc122f44807420e11d1daa1bc32b36d2b86",
+   "segments": [
+    [
+     "video_01.bin",
+     4841935,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 822553648,
+   "length": 26872641,
+   "origSha": "2d64168c6a36815720fc970f6c3254c32bb5ff49200668e177d87fff24940416",
+   "newSha": "70151405ccd5312dfdf399114842b476c3604708e5b2a9fbfe8ad402b94f3787",
+   "segments": [
+    [
+     "video_01.bin",
+     46784975,
+     400945
+    ],
+    [
+     "video_02.bin",
+     0,
+     26471696
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 126894880,
+   "length": 41943040,
+   "origSha": "abe1a5449d459ca2ed9a19adc80351608832fe9c050f2864ff86835ba5c87f5e",
+   "newSha": "0abe62b0e8d411ec138e78d124e062f9fac9c292522dc9f019a58ecabc345248",
+   "segments": [
+    [
+     "video_02.bin",
+     26471696,
+     20714224
+    ],
+    [
+     "video_03.bin",
+     0,
+     21228816
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 168837920,
+   "length": 16024917,
+   "origSha": "462b093fcf5fb77a35b976ee1a5dea2d4e2a3c79812d7193175c6ae5306d4023",
+   "newSha": "c4755ce672310752005d6ba713404f45f4a36c86ce5c2e590c35f4a0b516f1dc",
+   "segments": [
+    [
+     "video_03.bin",
+     21228816,
+     16024917
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 21632,
+   "length": 41943040,
+   "origSha": "2e1ae13dc41eac90277369da918ba81141a604c5eb3272d0111fff1e769fcd48",
+   "newSha": "da638bbe80cf65e3c23c999986f41ebb37a21d3dffc113b0eaeeaf6333d925f4",
+   "segments": [
+    [
+     "video_03.bin",
+     37253733,
+     9932187
+    ],
+    [
+     "video_04.bin",
+     0,
+     32010853
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 41964672,
+   "length": 25835086,
+   "origSha": "b573ea3d8d6c8648d884c5ec4f78e77b7614afd5de136aed2de974688f91b7a6",
+   "newSha": "2e9a2389249aa82c4360faf09da5dab9316109103aa424daa6317f48821f7944",
+   "segments": [
+    [
+     "video_04.bin",
+     32010853,
+     15175067
+    ],
+    [
+     "video_05.bin",
+     0,
+     10660019
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 935454256,
+   "length": 41943040,
+   "origSha": "718583727506b8cf106fb0360a53aab67999faf49464c3ae64aeda3fc95c74c3",
+   "newSha": "5600ff4b71599adc04f1e03bb9efe2b208185311934b68360f464c9417c35a7c",
+   "segments": [
+    [
+     "video_05.bin",
+     10660019,
+     36525901
+    ],
+    [
+     "video_06.bin",
+     0,
+     5417139
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 977397296,
+   "length": 33642372,
+   "origSha": "038610ed66fbcb25d0ae0d3e6a85068a6e2cacf412cb674f89c5ca6817c69584",
+   "newSha": "f48c006f0a18aa891b0d69da03e0bda4f79ade40e06fac24d41f81149256b4d1",
+   "segments": [
+    [
+     "video_06.bin",
+     5417139,
+     33642372
+    ]
+   ]
+  },
+  {
+   "file": "level2",
+   "mode": "file",
+   "origSize": 114638416,
+   "origSha": "1587d8d23abc134fab1730f5966156945aba68f5cfac962c66461da6908ddf11",
+   "newSize": 114639344,
+   "newSha": "0720818c9bc3ac558a907a510ebe323b1a35d2dc844c04c100bcfa5673b53e72",
+   "segments": [
+    [
+     "level2_00.bin",
+     0,
+     47185920
+    ],
+    [
+     "level2_01.bin",
+     0,
+     47185920
+    ],
+    [
+     "level2_02.bin",
+     0,
+     20267504
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 468626704,
+   "length": 41943040,
+   "origSha": "e3e1dee1fca37964ac8591eafab3a8d1dedd5ea0820987f4bbf4659bb9233d9d",
+   "newSha": "ff23d745888efa52c243e81191fe769b6547c575c95768989e5e56f65ed31611",
+   "segments": [
+    [
+     "vid_alzara5_00.bin",
+     0,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 510569744,
+   "length": 15090182,
+   "origSha": "8116aef51dad6ef4af4483618972c6a19a85b3d43091141fda46d99e3d1d1691",
+   "newSha": "91dc2200bb5f1a45926ae08cda3948175394971b198f4c5eb1374eede549ee11",
+   "segments": [
+    [
+     "vid_alzara5_00.bin",
+     41943040,
+     5242880
+    ],
+    [
+     "vid_alzara5_01.bin",
+     0,
+     9847302
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 347431168,
+   "length": 41943040,
+   "origSha": "33cf050f2179538b42bfb081880a452bdf9f6e45d2718ffe85a34678c77b1c18",
+   "newSha": "0a07dacaa66b72786e5b9d8dc0cd8cd678bca51242d333a150475708aa54fa85",
+   "segments": [
+    [
+     "vid_alzara6_00.bin",
+     0,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 389374208,
+   "length": 41943040,
+   "origSha": "61d588ccdd9eb8dc10cbff6ec3465000ed64e9fae5418d535b606793daac02d1",
+   "newSha": "4925be693143842ce068aedfd1209b8e646307f3d462c188f854c81ad8778381",
+   "segments": [
+    [
+     "vid_alzara6_00.bin",
+     41943040,
+     5242880
+    ],
+    [
+     "vid_alzara6_01.bin",
+     0,
+     36700160
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 431317248,
+   "length": 33539707,
+   "origSha": "f17ca16136a8b201b471d57613c0d994c1e2cd0fd683416ca1fe7478d150086c",
+   "newSha": "61a67263400f17df9524611535746fb9d4bca4804a099de26690b5f991199e60",
+   "segments": [
+    [
+     "vid_alzara6_01.bin",
+     36700160,
+     10485760
+    ],
+    [
+     "vid_alzara6_02.bin",
+     0,
+     23053947
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 531832128,
+   "length": 41943040,
+   "origSha": "bb85686240c6448f26d382018d5e4729749303957419454fbcb978725149b363",
+   "newSha": "7a7e8a6937d1728b801fb50ff659cb8afd038a1c4df49cc538fa441563b1534b",
+   "segments": [
+    [
+     "vid_reclamation_00.bin",
+     0,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 573775168,
+   "length": 19465815,
+   "origSha": "033eeb465e35677c7a621910c8faa43dbb157ec2cab309ee0011933aef96b951",
+   "newSha": "fa21802075aa9e0fbb824f0452e33bb98e46e92ea34893030255617b084f9aef",
+   "segments": [
+    [
+     "vid_reclamation_00.bin",
+     41943040,
+     5242880
+    ],
+    [
+     "vid_reclamation_01.bin",
+     0,
+     14222935
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1230337984,
+   "length": 41943040,
+   "origSha": "0fa1146d38655de894ff9265f2e4f31cae72a8ce8b6610d5e2f3ae829758d849",
+   "newSha": "998fcbfcfbda44b2c896529e8f352bbdd678c2d29ca0a55741ea347c7f214afb",
+   "segments": [
+    [
+     "vid_thetrueending_00.bin",
+     0,
+     41943040
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1272281024,
+   "length": 41943040,
+   "origSha": "c726d6a5a7b64d9a6b42826f888bba85873879ca7ced4e367be8abd698d2e107",
+   "newSha": "6206b7258e702c871fd8fa52484731c3ae798603104255c2ea28561f3337ed8d",
+   "segments": [
+    [
+     "vid_thetrueending_00.bin",
+     41943040,
+     5242880
+    ],
+    [
+     "vid_thetrueending_01.bin",
+     0,
+     36700160
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1314224064,
+   "length": 41943040,
+   "origSha": "2da0d57489473bc6e6ac3abe5c3cbb4d8acca77ff5f1eb3e02338c0f90df99fd",
+   "newSha": "719d63a36c002a2811de09c14695d935ea7a3b1976bb72c4f37dd1ecd42896f0",
+   "segments": [
+    [
+     "vid_thetrueending_01.bin",
+     36700160,
+     10485760
+    ],
+    [
+     "vid_thetrueending_02.bin",
+     0,
+     31457280
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1356167104,
+   "length": 41943040,
+   "origSha": "334f64a03d0297c662ee693713ac277afa9e0a748599fb45a4fcab04e62deb7a",
+   "newSha": "c8665524bdb3b8820ebb7757fc89a48337bb15a4592c437f3277e3dfcd8ce205",
+   "segments": [
+    [
+     "vid_thetrueending_02.bin",
+     31457280,
+     15728640
+    ],
+    [
+     "vid_thetrueending_03.bin",
+     0,
+     26214400
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1398110144,
+   "length": 41943040,
+   "origSha": "d6631a2886ad92b92bca2e5d0cc52719b74c5e702b2d2b92deccb036088a38b0",
+   "newSha": "63a87b312fb82ed1a28564b8b7fe78c8a7b1153eaa08c6dd38a5e0a8d2eb2144",
+   "segments": [
+    [
+     "vid_thetrueending_03.bin",
+     26214400,
+     20971520
+    ],
+    [
+     "vid_thetrueending_04.bin",
+     0,
+     20971520
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1440053184,
+   "length": 41943040,
+   "origSha": "abcf91eac71d54aefaf8d76b7b8e4ba9681477e1fd29c2669fa8fde9cb3b5420",
+   "newSha": "e40e647f818b41ae7154c132cd1195e7073fe4580fa8b674614b1329809a7d42",
+   "segments": [
+    [
+     "vid_thetrueending_04.bin",
+     20971520,
+     26214400
+    ],
+    [
+     "vid_thetrueending_05.bin",
+     0,
+     15728640
+    ]
+   ]
+  },
+  {
+   "file": "resources.resource",
+   "offset": 1481996224,
+   "length": 16259871,
+   "origSha": "c2c731f4d9aef6e920901588fdfdea484a9412725685e3642f1a10d4b878e534",
+   "newSha": "6ab14dc101f15e52b4d6d4a008a1282a65b534e2f7b88e0c2a582a926dfbcd8f",
+   "segments": [
+    [
+     "vid_thetrueending_05.bin",
+     15728640,
+     16259871
+    ]
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "name": "tex_00.bin",
+   "sha": "13e95d694014646bbe0a3e854a9e5eb74dae24b16761d8fb03b77ede77ca48f9",
+   "size": 47185920
+  },
+  {
+   "name": "tex_01.bin",
+   "sha": "6ddf9ca1d1139a9897ba6e5ff4843b2513ab8a397dba59d27ea2a53480f8c428",
+   "size": 47185920
+  },
+  {
+   "name": "tex_02.bin",
+   "sha": "ffd2558e7ee1cc6e4ba9d53f641891a630f107afd46d15227b0ff17a3e015076",
+   "size": 13714974
+  },
+  {
+   "name": "assets_00.bin",
+   "sha": "c4febfd9f63081d6a792a642add98403c0c11a9674e2a98bbf1f57e1ab4449a7",
+   "size": 8420
+  },
+  {
+   "name": "video_00.bin",
+   "sha": "ba8e3124a7c8bd82cdf84ed6664625ba907c541acaf2c187318feb61d3460b09",
+   "size": 47185920
+  },
+  {
+   "name": "video_01.bin",
+   "sha": "b22296409c76079c9ecbffaadcc979bed725e236235f57942433e1052b3821eb",
+   "size": 47185920
+  },
+  {
+   "name": "video_02.bin",
+   "sha": "697f0bc006cce2e05ce8f0691db086dfe7d9e337d5694afb07112d02e9fe216f",
+   "size": 47185920
+  },
+  {
+   "name": "video_03.bin",
+   "sha": "d65ca58380f97410baa2ca5d883b317ff1b213b3f06836d979198a397aa02637",
+   "size": 47185920
+  },
+  {
+   "name": "video_04.bin",
+   "sha": "0b8aed325d286456128ff59498316e259a414b28e2f245477d3fcb782821a169",
+   "size": 47185920
+  },
+  {
+   "name": "video_05.bin",
+   "sha": "198ce2740385f155480a41e603eedecfad32eecec9f607ca0f002a1570f97eac",
+   "size": 47185920
+  },
+  {
+   "name": "video_06.bin",
+   "sha": "83f861931e52de421ea2b5ce876d9e4d9646ab548d43ce85f8ccf6bbe8d746fd",
+   "size": 39059511
+  },
+  {
+   "name": "level2_00.bin",
+   "sha": "13d123fa877af89ec73230fc1df2993e60033611afb15b3b64b47152ebab458a",
+   "size": 47185920
+  },
+  {
+   "name": "level2_01.bin",
+   "sha": "c035e175d6019c639249608b4cf99fc2ce0e4905eb7b33890d7b99e1479bc8b0",
+   "size": 47185920
+  },
+  {
+   "name": "level2_02.bin",
+   "sha": "96cb0ec3aaa680b5f3d4f2f53c81c18fa877d56b08589e272395874c54c1bda0",
+   "size": 20267504
+  },
+  {
+   "name": "vid_alzara5_00.bin",
+   "sha": "fa447dcecbba57991ef07f0ebdab0d0e8b524fa187a50a553cc559e59c851c4c",
+   "size": 47185920
+  },
+  {
+   "name": "vid_alzara5_01.bin",
+   "sha": "347207fbc2805a2ae22b41aad25bd6b695667a5fafaba675736aaddffdb9ca49",
+   "size": 9847302
+  },
+  {
+   "name": "vid_alzara6_00.bin",
+   "sha": "000f845e59913d50c7e8492df3a8eaf1bde5af17dc1dc31b196f55c7b0ae498b",
+   "size": 47185920
+  },
+  {
+   "name": "vid_alzara6_01.bin",
+   "sha": "540ca86ec0c57c770ffcb6723c5c752f50bc3a35c4959e415c0d87f5dc855df0",
+   "size": 47185920
+  },
+  {
+   "name": "vid_alzara6_02.bin",
+   "sha": "54169441b5e32d9d2e2a9cd2583a0131db2d80eae21dc2aeff238c2083060a8d",
+   "size": 23053947
+  },
+  {
+   "name": "vid_reclamation_00.bin",
+   "sha": "b53acc00682fe7f7575f2df9d3e80cc8c3a494d8b6137946816abe470c867e75",
+   "size": 47185920
+  },
+  {
+   "name": "vid_reclamation_01.bin",
+   "sha": "d7d1e3b1ff576e9145ca4110c4492e0387d0c19eed2dd1fb371f17bed2d6305d",
+   "size": 14222935
+  },
+  {
+   "name": "vid_thetrueending_00.bin",
+   "sha": "d2a882e359cbf36d5c65f375c85456e875ea194e90a4a02380f1afef6aa5ed90",
+   "size": 47185920
+  },
+  {
+   "name": "vid_thetrueending_01.bin",
+   "sha": "a03dcba51b777f92b6dfe9cc06f0913c6defafdd9e58a357a81312a945ec8a5f",
+   "size": 47185920
+  },
+  {
+   "name": "vid_thetrueending_02.bin",
+   "sha": "41350099ccb3f075ba2459ebb17f34694fce59abf5cf8ad561e361fadf309023",
+   "size": 47185920
+  },
+  {
+   "name": "vid_thetrueending_03.bin",
+   "sha": "4efaaf46060aaf548a5c60fcef89791f0addbd413c95e2c434f366891fce0b23",
+   "size": 47185920
+  },
+  {
+   "name": "vid_thetrueending_04.bin",
+   "sha": "84ee2242c7f85737c6a65e43268c0d6e372655e4a5694826d27f2c5e59c439b9",
+   "size": 47185920
+  },
+  {
+   "name": "vid_thetrueending_05.bin",
+   "sha": "1d2a0b6e4c60d0a444b25233fbb3c12b6d5e563fe758dec5703ad2f15a804978",
+   "size": 31988511
+  }
+ ]
+}
