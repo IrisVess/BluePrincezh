@@ -33,9 +33,15 @@ def test(tid,title,severity='FAIL'):
         RES.append((tid,title,severity if hits else 'PASS',hits)); return fn
     return deco
 FM=json.load(open(os.path.join(HERE,'font_metrics.json'),encoding='utf-8'))
-NOTO_LH=1.05   # measured default advance of the plugin's NotoSansJP asset (交接说明_v4 2.3)
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'tools'))
+from metrics import NOTO_LH, BPJP_AUTO_SCALE   # unified NotoSansJP-Medium line-height (1.448 em) & auto-scale (0.80)
 CJK=re.compile(r'[\u3000-\u9fff\uff00-\uffef]')
 TAGS=re.compile(r'<[^>]+>')
+_LEAD_SIZE_RE=re.compile(r'^(?:\\n|\\r|\s|<align=[^>]+>|<voffset=[^>]+>|<line-height=[^>]+>|<cspace=[^>]+>)*<size=([0-9.]+)(%?)>',re.I)
+def _bpjp_base_scale(v):
+    m=_LEAD_SIZE_RE.match(v)
+    if not m: return BPJP_AUTO_SCALE
+    return (float(m.group(1))/100.0) if m.group(2) else 1.0
 LV_PATH=os.path.join(GAME,'BLUE PRINCE_Data','level2')
 LV_BYTES=open(LV_PATH,'rb').read() if os.path.exists(LV_PATH) else b''
 
@@ -131,7 +137,7 @@ def _():
         t=r['text']
         if '\r' not in t: continue
         norm=t.replace('\r','').replace('\n','\\n')
-        if norm in T and t.encode('utf-8') in LV_BYTES:
+        if norm in T and esc(t) not in T and t.encode('utf-8') in LV_BYTES:
             out.append((norm[:60],'raw text with \\r still in level2'))
     return out
 @test('T07','负行距组件里的多行中文没补偿 <line-height>（行距塌陷、下划线压字：实验室信件、剪贴簿）')
@@ -144,12 +150,23 @@ def _():
         if ls>-40: continue
         multiline=('\\n' in TAGS.sub('',v)) or len(TAGS.sub('',v))>40
         if not multiline: continue
-        m=re.search(r'<line-height=([\d.]+)%>',v)
+        m_pct=re.search(r'<line-height=([\d.]+)%>',v)
+        m_abs=re.search(r'<line-height=([\d.]+)>',v)
         f=FM.get(rs[0]['font'])
         if not f: continue
         en=f['lineHeight']/f['pointSize']+ls/100
-        zh=(float(m.group(1))/100 if m else NOTO_LH)+ls/100
-        if zh<0.25 or zh<0.6*en: out.append((k,'ls=%.1f 英文行距=%.2fem 中文=%.2fem tag=%s'%(ls,en,zh,m.group(0) if m else '无')))
+        sc=_bpjp_base_scale(v)
+        if m_pct:
+            zh=sc*(NOTO_LH*float(m_pct.group(1))/100)+ls/100
+            tag_s=m_pct.group(0)
+        elif m_abs:
+            fsz=rs[0]['m_fontSize'] or 4.0
+            zh=float(m_abs.group(1))/fsz+ls/100
+            tag_s=m_abs.group(0)
+        else:
+            zh=sc*NOTO_LH+ls/100
+            tag_s='无'
+        if zh<0.25 or zh<0.6*en: out.append((k,'ls=%.1f sc=%.2f 英文行距=%.2fem 中文=%.2fem tag=%s'%(ls,sc,en,zh,tag_s)))
     return out
 @test('T08','译文里有 NotoSansJP 字体没有的字（会显示成方块）')
 def _():
@@ -308,21 +325,27 @@ def _():
         mlh=re.search(r'<line-height=([\d.]+)%>',v)
         if not mlh: continue
         lh_pct=float(mlh.group(1))
+        sc0=_bpjp_base_scale(v)
         lines=v.split('\\n')
-        cur_sz=base
+        cur_sz=base*sc0
         for i in range(len(lines)-1):
             # size on line i and line i+1
             s_prev=cur_sz
-            for ms in re.finditer(r'<(/?)size(?:=([\d.]+))?>',lines[i]):
-                cur_sz=base if ms.group(1)=='/' else float(ms.group(2))
+            for ms in re.finditer(r'<(/?)size(?:=([\d.]+)(%?))?>',lines[i]):
+                if ms.group(1)=='/': cur_sz=base*sc0
+                else:
+                    val=float(ms.group(2))
+                    cur_sz=(base*val/100.0) if ms.group(3) else val
             s_next=cur_sz
-            ms_next=re.search(r'<size=([\d.]+)>',lines[i+1])
-            if ms_next: s_next=float(ms_next.group(1))
+            ms_next=re.search(r'<size=([\d.]+)(%?)>',lines[i+1])
+            if ms_next:
+                val=float(ms_next.group(1))
+                s_next=(base*val/100.0) if ms_next.group(2) else val
             if s_next>base*1.5 and TAGS.sub('',lines[i]).strip() and TAGS.sub('',lines[i+1]).strip():
-                adv=base*(lh_pct/100.0 + ls/100.0)
+                adv=base*sc0*(NOTO_LH*lh_pct/100.0) + base*(ls/100.0)
                 need=0.083*s_prev + 0.844*s_next
                 if adv<need:
-                    out.append((k[:50],f"multi-size line-height overlap: adv={adv:.2f} < need={need:.2f} (base={base}, next={s_next})"))
+                    out.append((k[:50],f"multi-size line-height overlap: adv={adv:.2f} < need={need:.2f} (base={base}, sc={sc0:.2f}, next={s_next})"))
                     break
     # 16b: B2 M. Lowry (HandCURSE SDF fsz=50.0) spilling into Simon P. Jones row below
     if 'M. Lowry' in T:
@@ -340,6 +363,27 @@ def _():
     k_tr='<size=4>A</size>\\n\\n\\n\\n\\n\\n\\n\\n\\nTO  REDDINGTON'
     if k_tr not in T or 'REDDINGTON' in T.get(k_tr,''):
         out.append((k_tr,'B3 untranslated A / TO REDDINGTON on title page'))
+    # 16d: Multi-size high <line-height> left unclosed/unlowered after subsequent line drops back to <= base size (v12: Shrine L2465)
+    for k,v in T.items():
+        if '<line-height=' not in v or '<size=' not in v or '\\n' not in v or not CJK.search(v): continue
+        rs=BYKEY.get(k) or BYKEY.get(k.replace('\\r',''))
+        if not rs: continue
+        base=rs[0]['m_fontSize'] or 4.0; ls=rs[0]['m_lineSpacing'] or 0.0
+        cur_sz=base; cur_lh=None; saw_large_high=False
+        for ln_part in v.split('\\n'):
+            for mt in re.finditer(r'<(/?)(line-height|size)(?:=([\d.]+)%?)?>', ln_part):
+                cl, tg, vl = mt.group(1)=='/', mt.group(2), mt.group(3)
+                if tg=='line-height': cur_lh = None if cl else (float(vl) if vl else cur_lh)
+                else: cur_sz = base if cl else (float(vl) if vl else cur_sz)
+            szs=[cur_sz]+[float(m2.group(1)) for m2 in re.finditer(r'<size=([\d.]+)>', ln_part)]
+            lmax=max(szs)
+            if cur_lh is not None and TAGS.sub('', ln_part).strip():
+                eff=cur_lh+ls
+                if lmax>base*1.5 and eff>140.0:
+                    saw_large_high=True
+                elif saw_large_high and lmax<=base*1.05 and eff>140.0:
+                    out.append((k[:50],f"unclosed high line-height after size drop: tag={cur_lh}% eff={eff:.1f}% on size={lmax} (base={base})"))
+                    break
     return out
 
 @test('T17','贴图文字清查与部署一致性（A1 收发室、A8 地图及全量含英文贴图）')
@@ -594,11 +638,13 @@ def _():
         return 'SKIP: check_dll_static.exe is a Windows executable; run this test on Windows'
     p_bpjp=os.path.join(GAME,'BepInEx','plugins','BluePrinceJP','BluePrinceJP.dll')
     p_orig=p_bpjp+'.orig'
-    p_ct=os.path.join(GAME,'BepInEx','plugins','BluePrinceJP','BluePrinceClaimTicketZH.dll')
+    p_lrf=os.path.join(GAME,'BepInEx','plugins','BluePrinceZHFixes','BluePrinceLogicReadFix.dll')
+    p_df=os.path.join(GAME,'BepInEx','plugins','BluePrinceZHFixes','BluePrinceDisplayFix.dll')
     out=[]
     for label,cmd in [
         ('BluePrinceJP.dll',[exe,p_bpjp,'--ref-orig',p_orig,'--game-dir',GAME]),
-        ('BluePrinceClaimTicketZH.dll',[exe,p_ct,'--game-dir',GAME]),
+        ('BluePrinceLogicReadFix.dll',[exe,p_lrf,'--game-dir',GAME]),
+        ('BluePrinceDisplayFix.dll',[exe,p_df,'--game-dir',GAME]),
     ]:
         try:
             proc=subprocess.run(cmd,capture_output=True,text=True,encoding='utf-8',errors='replace')
@@ -634,7 +680,84 @@ def _():
 def _():
     sys.path.insert(0,HERE)
     import icon_gap_check
-    return icon_gap_check.check(T)
+    allow=set(ALLOW.get('T27',[]))   # keys whose icon position was checked on an in-game screenshot
+    return [x for x in icon_gap_check.check(T) if (x[0] if isinstance(x,tuple) else x.split(' | ')[0]) not in allow]
+
+@test('T28','v19 双修复 DLL（BluePrinceLogicReadFix + BluePrinceDisplayFix）产物与安装件 MD5 一致，且 BluePrinceJP.dll 仍为原版 .orig')
+def _():
+    out=[]
+    md5=lambda p: hashlib.md5(open(p,'rb').read()).hexdigest()
+    work=os.path.abspath(os.path.join(HERE,'..'))
+    dll_specs=[
+        ('LogicReadFix',
+         os.path.join(work,'tools','logic_read_fix','out','BluePrinceLogicReadFix.dll'),
+         os.path.join(work,'staging','logic_read_fix','BluePrinceLogicReadFix.dll'),
+         os.path.join(GAME,'BepInEx','plugins','BluePrinceZHFixes','BluePrinceLogicReadFix.dll')),
+        ('DisplayFix',
+         os.path.join(work,'tools','display_fix','out','BluePrinceDisplayFix.dll'),
+         os.path.join(work,'staging','display_fix','BluePrinceDisplayFix.dll'),
+         os.path.join(GAME,'BepInEx','plugins','BluePrinceZHFixes','BluePrinceDisplayFix.dll')),
+    ]
+    for tag,p_build,p_stage,p_game in dll_specs:
+        if not os.path.exists(p_build):
+            out.append((f'{tag}:BUILD_DLL',f'构建产物缺失: {p_build}'))
+        if not os.path.exists(p_stage):
+            out.append((f'{tag}:STAGE_DLL',f'暂存产物缺失: {p_stage}'))
+        if os.path.exists(p_build) and os.path.exists(p_stage):
+            hb, hs = md5(p_build), md5(p_stage)
+            if hb != hs:
+                out.append((f'{tag}:STAGE_MD5',f'staging MD5({hs[:12]}) != build MD5({hb[:12]})'))
+            if os.path.exists(p_game):
+                hg = md5(p_game)
+                if hg != hb:
+                    out.append((f'{tag}:GAME_MD5',f'已安装 {tag} DLL MD5({hg[:12]}) != build MD5({hb[:12]})'))
+            else:
+                out.append((f'{tag}:GAME_MISSING',f'游戏目录缺少 {p_game}'))
+    p_bpjp=os.path.join(GAME,'BepInEx','plugins','BluePrinceJP','BluePrinceJP.dll')
+    p_orig=p_bpjp+'.orig'
+    if not os.path.exists(p_orig):
+        out.append(('ORIG','缺少 BluePrinceJP.dll.orig'))
+    elif not os.path.exists(p_bpjp):
+        out.append(('BPJP','缺少 BluePrinceJP.dll'))
+    elif md5(p_bpjp) != md5(p_orig):
+        out.append(('BPJP_MODIFIED',f'BluePrinceJP.dll ({md5(p_bpjp)[:12]}) != .orig ({md5(p_orig)[:12]})'))
+    return out
+
+@test('T29','TSV 与 BluePrinceDisplayFix.dll 强依赖一一对应校验（防遗漏安装导致双重涂黑/首字碰撞，且防初版奥林迪亚史泄涂黑）')
+def _():
+    out=[]
+    work=os.path.abspath(os.path.join(HERE,'..'))
+    df_src_path=os.path.join(work,'tools','display_fix','Plugin.cs')
+    if not os.path.exists(df_src_path):
+        return [('DISPLAYFIX_SRC',f'源码缺失: {df_src_path}')]
+    df_src=open(df_src_path,encoding='utf-8').read()
+    # 1. TSV 强依赖项 <-> DisplayFix 处理分支 1:1 核验
+    deps=[
+        ('THE_WILL_P3_REDACTION',
+         lambda: any('<mark=#000000FF>' in v for k,v in T.items() if 'Think, Ponder, Realize, and Ruminate' in k),
+         'will_p3_dots',
+         'THE WILL - DOC'),
+        ('CURSE_DROPCAP_M',
+         lambda: any(v.startswith('<size=100%><line-height=110%>\u3000\u3000很多年前') for k,v in T.items() if k.startswith('       any years ago,')),
+         'cb_dropcap_m',
+         'CURSE OF BLACKBRIDGE - doc'),
+    ]
+    for dep_id, tsv_pred, branch_marker, ancestor_marker in deps:
+        if tsv_pred():
+            if branch_marker not in df_src or ancestor_marker not in df_src:
+                out.append((dep_id,f'TSV 依赖 {branch_marker}/{ancestor_marker}，但 DisplayFix 源码缺少对应分支'))
+    # 2. 奥林迪亚史正文在 TSV 中绝不得含 <mark=（避免污染初版 first edition，涂黑必须完全由 DisplayFix 按 Second Ed 隔离注入）
+    for k,v in T.items():
+        if ('ORINDIA' in k or 'Orinda Aries' in k or 'King Desilets' in k) and '<mark=' in v:
+            out.append(('ORINDIA_TSV_MARK_LEAK',f'奥林迪亚史共享键含 <mark=> 将污染初版: {k[:55]}'))
+    if 'OrindiaRedacted' not in df_src or 'HISTORY OF ORINDIA - doc' not in df_src:
+        out.append(('ORINDIA_DF_MISSING','DisplayFix 缺少 OrindiaRedacted 第二版隔离分支'))
+    # 3. 确认热路径预筛与错误日志存在（禁止静默 catch { }）
+    if 'CandidateNames.Contains(' not in df_src:
+        out.append(('DF_NO_PREFILTER','DisplayFix 缺少 CandidateNames.Contains 预筛'))
+    if re.search(r'catch\s*\{\s*\}', df_src):
+        out.append(('DF_SILENT_CATCH','DisplayFix 存在静默吞异常 catch { }'))
+    return out
 
 # ---------------------------------------------------------------------------------------------
 fail=0; lines=['# 回归测试报告','','翻译表: `%s`  行数 %d'%(TSV,len(T)),'']

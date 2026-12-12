@@ -42,9 +42,23 @@ try {
         [void]$state.Add($s)
     }
 
-    # 3. 文字汉化：BepInEx + 插件 + 中文翻译表 + 字体，逐个文件复制到游戏目录
-    Write-Host "[3/5] 安装文字汉化（BepInEx、插件、翻译表、字体）..."
+    # 3. 文字汉化：BepInEx (be.793) + 原版 BluePrinceJP + 三个修复插件 + 中文翻译表 + 字体，逐个文件复制到游戏目录
+    #    修复插件职责：
+    #    - BluePrinceToggleFix.dll    ：按左 Ctrl 切换中英时清理残留旧提示
+    #    - BluePrinceLogicReadFix.dll ：修复 12 处游戏逻辑读取中文 UI 文本导致的术语表/蓝图/解谜异常
+    #    - BluePrinceDisplayFix.dll   ：【必装】展示层修正 + 2 项与翻译表强依赖（《黑桥的诅咒》隐藏首字下沉、第二版《奥林迪亚史》按版次隔离涂黑）
+    Write-Host "[3/5] 安装文字汉化（BepInEx be.793、原版 BluePrinceJP、修复插件、翻译表、字体）..."
     $gf = (Resolve-Path (Join-Path $Root "game_files")).Path
+    $fixesDir = Join-Path $gf "BepInEx\plugins\BluePrinceZHFixes"
+    if (Test-Path $fixesDir) {
+        foreach ($reqDll in @("BluePrinceLogicReadFix.dll", "BluePrinceDisplayFix.dll")) {
+            if (-not (Test-Path (Join-Path $fixesDir $reqDll))) {
+                Write-Host "缺少必装修复插件 $reqDll（DisplayFix 与翻译表存在强依赖，不可省略），请重新下载完整包。" -ForegroundColor Red
+                exit 1
+            }
+        }
+        Write-Host "      修复插件：LogicReadFix（逻辑读文本）+ DisplayFix（必装展示修正）+ ToggleFix（Ctrl 切换）"
+    }
     $n = 0
     foreach ($f in (Get-ChildItem -Path $gf -Recurse -File -Force)) {
         $rel = $f.FullName.Substring($gf.Length).TrimStart("\")

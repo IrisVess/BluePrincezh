@@ -56,55 +56,6 @@
    "new_size": 67778126,
    "new_md5": "1078e79734413eeefcfeec9d0b213b8a",
    "deployed": "2026-12-06"
-  },
-  "ALZARA 5": {
-   "resource": "resources.resource",
-   "offset": 468626704,
-   "assets": "resources.assets",
-   "size_field_pos": 8263092,
-   "orig_size": 63205410,
-   "orig_md5": "70cbe8ac9150a18c7c128701d93de240",
-   "new_file": "video_work/v6/ALZARA_5/ALZARA_5_zh.m4v",
-   "new_size": 57033222,
-   "new_md5": "53aa45af42282cad2d6ac43544d9d6d9",
-   "deployed": "2026-12-07"
-  },
-  "ALZARA 6": {
-   "resource": "resources.resource",
-   "offset": 347431168,
-   "assets": "resources.assets",
-   "size_field_pos": 8262916,
-   "orig_size": 121195521,
-   "orig_md5": "84ca21695f4c0c176a71989f68d7703a",
-   "new_file": "video_work/v6/ALZARA_6/ALZARA_6_zh.m4v",
-   "new_size": 117425787,
-   "new_md5": "56cba73805519bdfcfa3b0c489f76fb3",
-   "deployed": "2026-12-07"
-  },
-  "RECLAMATION": {
-   "resource": "resources.resource",
-   "offset": 531832128,
-   "assets": "resources.assets",
-   "size_field_pos": 8263276,
-   "orig_size": 67807568,
-   "orig_md5": "8606ac1bc525b3c1380de916ec9e9444",
-   "new_file": "video_work/v6/RECLAMATION/RECLAMATION_zh.m4v",
-   "new_size": 61408855,
-   "new_md5": "e543b9eaa901e0944690c3e5c3cb3226",
-   "deployed": "2026-12-07"
-  },
-  "THE-TRUE-ENDING": {
-   "resource": "resources.resource",
-   "offset": 1230337984,
-   "assets": "resources.assets",
-   "size_field_pos": 8265700,
-   "orig_size": 305829471,
-   "orig_md5": "c980466ad7c12c0d2337a2379851511e",
-   "new_file": "video_work/v6/THE-TRUE-ENDING/THE-TRUE-ENDING_zh.m4v",
-   "new_size": 267918111,
-   "new_md5": "8ac5f124bcf4c3450f3418f3698e406e",
-   "deployed": "2026-12-07"
   }
- },
- "_note_v61": "2026-12-07: ALZARA 5/6, RECLAMATION, THE-TRUE-ENDING written by video_work/v6/write_video.py; resources.assets backup = resources.assets.v61bak"
+ }
 }
