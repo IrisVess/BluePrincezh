@@ -490,6 +490,154 @@ def render_familytree(rgb):
     pil = draw_ink_text(pil, '霍利山庄\n家  谱', (1000, 1373), FONT_SERIF_MED, 34, color=ink, line_spacing=3)
     return np.asarray(pil)
 
+def decode_rgb565(buf, w, h):
+    """Decode Unity bottom-up RGB565 (fmt=7) buffer into top-down uint8 RGB."""
+    arr = np.frombuffer(buf, dtype='<u2').reshape((h, w))
+    r = (((arr >> 11) & 0x1F) * 255 + 15) // 31
+    g = (((arr >> 5) & 0x3F) * 255 + 31) // 63
+    b = ((arr & 0x1F) * 255 + 15) // 31
+    return np.stack([r, g, b], axis=-1).astype(np.uint8)[::-1].copy()
+
+def encode_rgb565(rgb_topdown):
+    """Encode top-down uint8 RGB into Unity bottom-up RGB565 (fmt=7) bytes."""
+    arr = rgb_topdown[::-1].astype(np.uint16)
+    r = (arr[..., 0] >> 3) & 0x1F
+    g = (arr[..., 1] >> 2) & 0x3F
+    b = (arr[..., 2] >> 3) & 0x1F
+    return ((r << 11) | (g << 5) | b).astype('<u2').tobytes()
+
+def draw_pill_label(img_pil, text, center_xy, font_path, size,
+                    text_col=(28, 24, 20), bg_col=(246, 242, 232, 215),
+                    border_col=(80, 72, 62, 200), pad_xy=(10, 5), angle=0.0):
+    """Draw a subtle parchment/chalk pill annotation that preserves ALL underlying English puzzle letters."""
+    S = 2
+    font = ImageFont.truetype(font_path, int(round(size * S)))
+    tmp = Image.new('RGBA', (10, 10), (0, 0, 0, 0))
+    dt = ImageDraw.Draw(tmp)
+    lines = text.split('\n')
+    bbs = [dt.textbbox((0, 0), ln, font=font) for ln in lines]
+    max_w = max(b[2] - b[0] for b in bbs)
+    lh = [b[3] - b[1] for b in bbs]
+    sp = int(4 * S)
+    th = sum(lh) + sp * (len(lines) - 1)
+    px, py = int(pad_xy[0] * S), int(pad_xy[1] * S)
+    bw, bh = max_w + px * 2, th + py * 2
+    box = Image.new('RGBA', (bw + 4, bh + 4), (0, 0, 0, 0))
+    db = ImageDraw.Draw(box)
+    db.rounded_rectangle((2, 2, bw + 1, bh + 1), radius=int(6 * S), fill=bg_col, outline=border_col, width=max(1, S))
+    y = 2 + py
+    for ln, b, h_ in zip(lines, bbs, lh):
+        w_ = b[2] - b[0]
+        x = 2 + (bw - w_) // 2
+        db.text((x - b[0], y - b[1]), ln, font=font, fill=text_col + (255,))
+        y += h_ + sp
+    if abs(angle) > 0.1:
+        box = box.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True)
+    rw, rh = max(1, box.width // S), max(1, box.height // S)
+    box = box.resize((rw, rh), Image.Resampling.LANCZOS)
+    cx, cy = int(round(center_xy[0])), int(round(center_xy[1]))
+    out = img_pil.convert('RGBA')
+    out.alpha_composite(box, (cx - rw // 2, cy - rh // 2))
+    return out.convert('RGB')
+
+def render_anewclue(rgb):
+    """v18 Bilingual puzzle annotations for A NEW CLUE (published book, 4096x4096 DXT1 mips=13).
+    Strictly preserves EVERY English word/letter required for homophone, anagram, and book-cipher puzzles!"""
+    pil = Image.fromarray(rgb)
+
+    # 1. Book-Cipher open spread (bottom-left: 0..1120, 3072..4096)
+    # Blue handwritten note: "Assume page count starts on title pages"
+    pil = draw_ink_text(pil, '注：页码从扉页算起', (248, 3574), FONT_KAI, 16, color=(55, 92, 138), angle=12.0)
+    # Book-Cipher table bilingual right-hand legend (RED/GREEN/VIOLET/BLUE PAGE A/C/B/Z WORD X/A/Y/X)
+    pil = draw_ink_text(pil, '红: A页X词', (638, 3542), FONT_SERIF_MED, 14, color=(138, 36, 36), angle=-12.0)
+    pil = draw_ink_text(pil, '绿: C页A词', (634, 3568), FONT_SERIF_MED, 14, color=(38, 102, 54), angle=-12.0)
+    pil = draw_ink_text(pil, '紫: B页Y词', (630, 3594), FONT_SERIF_MED, 14, color=(102, 48, 128), angle=-12.0)
+    pil = draw_ink_text(pil, '蓝: Z页X词', (626, 3620), FONT_SERIF_MED, 14, color=(38, 72, 136), angle=-12.0)
+    # Top-right slip: "end / JOR KEY / XYZABC"
+    pil = draw_ink_text(pil, '末尾 / 名之钥匙', (960, 3348), FONT_KAI, 15, color=(42, 38, 34), angle=8.0)
+
+    # 2. Chalkboard (1024..2048, 1024..2048) — pale chalk Chinese hints strictly beside/below EN
+    chalk = (232, 236, 214)
+    pil = draw_ink_text(pil, '同音：愉悦 / 玛丽', (1248, 1188), FONT_KAI, 19, color=chalk, angle=-4.0)
+    pil = draw_ink_text(pil, '门 / 步态', (1298, 1254), FONT_KAI, 19, color=chalk, angle=-3.0)
+    pil = draw_ink_text(pil, '右 / 写', (1245, 1378), FONT_KAI, 19, color=chalk, angle=-2.0)
+    pil = draw_ink_text(pil, '词 / 名', (1440, 1412), FONT_KAI, 18, color=chalk, angle=-1.0)
+    pil = draw_ink_text(pil, '死路', (1835, 1348), FONT_KAI, 21, color=chalk, angle=-4.0)
+    pil = draw_ink_text(pil, '抽选六室 → 移位余项 → 恒星', (1302, 1682), FONT_KAI, 19, color=chalk, angle=-1.0)
+
+    # 3. Corkboard close-up (1024..2048, 2048..3072) — crisp pill annotations without covering any EN letters
+    pil = draw_pill_label(pil, '蓝(真)：未成年/次要', (1430, 2600), FONT_SANS_BOLD, 15, text_col=(24, 52, 92), pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '红(假)：是矿工', (1582, 2588), FONT_SANS_BOLD, 15, text_col=(135, 28, 28), pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '红(假)：成年/主要', (1475, 2766), FONT_SANS_BOLD, 15, text_col=(135, 28, 28), pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '嫌疑人是 A. 钥匙', (1492, 2896), FONT_SANS_BOLD, 15, text_col=(30, 28, 24), pad_xy=(6, 3))
+
+    # 4. SUSPECT LIST (3072..4096, 2048..3072) — preserve ALL English names & ages for anagrams!
+    pil = draw_ink_text(pil, '嫌疑人名单（姓名 / 年龄）', (3828, 2328), FONT_SERIF_MED, 24, color=(26, 24, 22), angle=-14.0)
+
+    # 5. Key signs (bilingual subtitle strictly adjacent, English untouched!)
+    pil = draw_pill_label(pil, '8号路线', (104, 582), FONT_SANS_BOLD, 18, pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '往坦纳岔口', (3330, 224), FONT_SANS_BOLD, 20, pad_xy=(8, 4))
+    pil = draw_pill_label(pil, '记录', (2460, 1388), FONT_SANS_BOLD, 17, pad_xy=(5, 2))
+    pil = draw_pill_label(pil, '每个', (3612, 1170), FONT_SANS_BOLD, 20, pad_xy=(8, 4))
+    pil = draw_pill_label(pil, '停', (275, 2246), FONT_SANS_BOLD, 20, text_col=(155, 24, 24), pad_xy=(7, 3))
+
+    return np.asarray(pil)
+
+def render_anewclue0(rgb):
+    """v18 Localization for anewclue0 (4096x4096 RGB565 mips=1):
+    1. Translate BARON BAFFLERS Directions box & subtitle cleanly into Chinese;
+    2. Add crisp bilingual Chinese puzzle hints to A NEW CLUE DRAFT panels preserving all EN letters."""
+    # 1. BARON BAFFLERS Directions dark-gray box (x=3524..4066, y=2942..3486)
+    # Sample exact background gray inside the lower blank portion of the box
+    bg_gray = np.median(rgb[3380:3470, 3580:4000].reshape(-1, 3), axis=0).astype(np.uint8)
+    rgb[2946:3482, 3530:4062] = bg_gray
+    # Also wipe "by Herbert S. Sinclair" (strictly below BAFFLERS baseline y>=2992, x=3118..3504)
+    rgb[2992:3032, 3118:3504] = np.array([255, 255, 255], dtype=np.uint8)
+
+    pil = Image.fromarray(rgb)
+    # Draw BARON BAFFLERS Chinese subtitle & Directions box
+    pil = draw_ink_text(pil, '男爵难题 · 赫伯特·S·辛克莱 著', (3302, 3013), FONT_SERIF_MED, 21, color=(20, 20, 20))
+    pil = draw_ink_text(pil, '规 则 说 明', (3796, 2998), FONT_SANS_BOLD, 38, color=(248, 248, 246))
+    rules_txt = (
+        '每条线索同时提示两个\n'
+        '不同的英文单词：下方\n'
+        '空格中的词（长词），\n'
+        '以及藏在长词里面的另\n'
+        '一个更短的词（短词）。\n'
+        '\n'
+        '短词中的每一个字母，\n'
+        '都会出现在下一条线索\n'
+        '的长词之中。'
+    )
+    pil = draw_ink_text(pil, rules_txt, (3796, 3238), FONT_SANS_BOLD, 25, color=(242, 242, 240), line_spacing=11, align='left')
+
+    # 2. A NEW CLUE DRAFT Chalkboard (1024..2048, 1024..2048) — dark ink on white paper
+    ink = (36, 40, 46)
+    pil = draw_ink_text(pil, '同音：愉悦 / 玛丽', (1296, 1266), FONT_KAI, 19, color=ink)
+    pil = draw_ink_text(pil, '门 / 步态', (1245, 1415), FONT_KAI, 18, color=ink)
+    pil = draw_ink_text(pil, '右 / 写', (1245, 1543), FONT_KAI, 18, color=ink)
+    pil = draw_ink_text(pil, '词 / 名', (1416, 1574), FONT_KAI, 18, color=ink)
+    pil = draw_ink_text(pil, '死路', (1745, 1432), FONT_KAI, 20, color=ink)
+    pil = draw_ink_text(pil, '见于诗中', (1852, 1732), FONT_KAI, 17, color=ink)
+    pil = draw_ink_text(pil, '抽选六室→\n移位余项→恒星', (1222, 1784), FONT_KAI, 17, color=ink, line_spacing=2)
+
+    # 3. A NEW CLUE DRAFT Corkboard close-up (1024..2048, 2048..3072)
+    pil = draw_ink_text(pil, '8号站台', (1202, 2956), FONT_KAI, 15, color=ink)
+    pil = draw_ink_text(pil, '（未成年/次要）', (1396, 2890), FONT_KAI, 18, color=ink, angle=-3.0)
+    pil = draw_ink_text(pil, '（是矿工）', (1642, 2888), FONT_KAI, 17, color=ink, angle=-8.0)
+    pil = draw_ink_text(pil, '（成年/主要）', (1502, 2972), FONT_KAI, 18, color=ink, angle=-5.0)
+    pil = draw_ink_text(pil, '（A---- 钥匙）', (1456, 3006), FONT_KAI, 14, color=ink, angle=14.0)
+
+    # 4. A NEW CLUE DRAFT key signs (bilingual adjacent labels, English untouched!)
+    pil = draw_pill_label(pil, '8号站台', (270, 588), FONT_SANS_BOLD, 18, pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '靠左行驶', (2925, 922), FONT_SANS_BOLD, 18, pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '往坦纳岔口', (3336, 212), FONT_SANS_BOLD, 20, pad_xy=(8, 4))
+    pil = draw_pill_label(pil, '记录', (2446, 1390), FONT_SANS_BOLD, 18, pad_xy=(6, 3))
+    pil = draw_pill_label(pil, '每个', (3584, 1236), FONT_SANS_BOLD, 20, pad_xy=(8, 4))
+    pil = draw_pill_label(pil, '停', (320, 2328), FONT_SANS_BOLD, 20, pad_xy=(7, 3))
+
+    return np.asarray(pil)
+
 # ---------------- Main Pipeline ----------------
 
 def load_v4_refs(inv_doc):
@@ -611,6 +759,23 @@ def main():
                 b_s = np.asarray(Image.fromarray(orig_img).resize((1024, 1024), Image.Resampling.LANCZOS))
                 a_s = np.asarray(Image.fromarray(chk_img).resize((1024, 1024), Image.Resampling.LANCZOS))
                 Image.fromarray(np.hstack([b_s, a_s])).save(os.path.join(PREV_DIR, f'{name}_compare.png'))
+            elif name == 'anewclue':
+                for tag, (y0, y1, x0, x1) in [
+                    ('bookcipher', (3150, 3720, 120, 1060)),
+                    ('chalkboard', (1080, 1700, 1100, 1920)),
+                    ('corkboard',  (2520, 2940, 1300, 1720)),
+                    ('suspects',   (2260, 2820, 3150, 4040)),
+                ]:
+                    Image.fromarray(np.hstack([orig_img[y0:y1, x0:x1], chk_img[y0:y1, x0:x1]])).save(
+                        os.path.join(PREV_DIR, f'anewclue_{tag}_compare.png'))
+            elif name == 'anewclue0':
+                for tag, (y0, y1, x0, x1) in [
+                    ('baron_bafflers', (2900, 3550, 2800, 4096)),
+                    ('chalkboard',     (1180, 1840, 1100, 1940)),
+                    ('corkboard',      (2720, 3072, 1100, 1800)),
+                ]:
+                    Image.fromarray(np.hstack([orig_img[y0:y1, x0:x1], chk_img[y0:y1, x0:x1]])).save(
+                        os.path.join(PREV_DIR, f'anewclue0_{tag}_compare.png'))
             elif name == 'archivetile':
                 # Composite RGBA on dark slate for preview visibility
                 bg = np.full((h, w, 3), 45, np.float32)

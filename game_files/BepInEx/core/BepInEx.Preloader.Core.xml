@@ -309,5 +309,34 @@
                 Recreation of MonoMod's PlatformHelper.DeterminePlatform method, but with libc calls instead of creating processes.
             </summary>
         </member>
+        <member name="T:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix">
+            <summary>
+                Lets MonoMod write detours when the game runs as a native arm64 process on Apple Silicon.
+            </summary>
+            <remarks>
+                Unity's code sits in a MAP_JIT region, which refuses <c>mprotect</c> with EACCES and
+                <c>mach_vm_write</c> with KERN_INVALID_ADDRESS. Only <c>pthread_jit_write_protect_np</c> gets in, and
+                managed code cannot call it: it drops execute permission for the calling thread, which is running
+                JIT-compiled code. Doorstop's <c>doorstop_jit_memcpy</c> keeps the toggle and the write in one frame.
+            </remarks>
+        </member>
+        <member name="P:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.Exception">
+            <summary>Why the fix could not install. Logged once the preloader has a logger.</summary>
+        </member>
+        <member name="P:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.Applies">
+            <summary>Whether this process is 64-bit arm64 macOS.</summary>
+        </member>
+        <member name="M:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.Apply">
+            <summary>Installs the platform. Call before any <see cref="T:MonoMod.RuntimeDetour.DetourHelper" /> read.</summary>
+        </member>
+        <member name="T:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.AppleSiliconNativePlatform">
+            <summary>Replaces the write operations only; the inner platform still encodes.</summary>
+        </member>
+        <member name="F:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.AppleSiliconNativePlatform.RtldDefault">
+            <summary>RTLD_DEFAULT: every loaded image.</summary>
+        </member>
+        <member name="F:BepInEx.Preloader.RuntimeFixes.AppleSiliconDetourFix.AppleSiliconNativePlatform.DetourSizes">
+            <summary>Mirrors private DetourNativeARMPlatform.DetourSizes (MonoMod 22.7.31.1).</summary>
+        </member>
     </members>
 </doc>

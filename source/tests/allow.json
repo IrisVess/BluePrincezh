@@ -63,5 +63,23 @@
   "SEMENT": "Split word-fragment sign (BA + SEMENT) in basement puzzle",
   "I\\n\\nI\\nO\\nO": "Binary/Roman symbol indicator"
  },
- "_note": "只放人工核对过、确认无害的条目；每条写明理由见 T12_reasons 与 README"
+ "_note": "只放人工核对过、确认无害的条目；每条写明理由见 T12_reasons 与 README",
+ "T27": [
+  "<size=2>Effects -  About half the    the following day. </size>\\n<size=1> </size>\\nI also discovered a stray die had found its way into my pocket. Which was hardly shocking, given Hartleys history."
+ ],
+ "T27_reasons": {
+  "diary servants effects": "v20: icon spans 17.5-20.6 (T27 model); the model under-measures this Chinese line, in game 「一」 sat under the icon (v8_qa/v20/crop_diary.jpg). Text now ends at the icon and 「一半」 starts at 20.8."
+ },
+ "T02": [
+  "He could not stand the sight,\\nOf a canary or a crow.\\nHe could not stand the white,\\nOf a swan in the snow.\\n"
+ ],
+ "T02_reasons": {
+  "He could not stand the sight,\\nOf a canary or a crow.\\nHe could not stand the white,\\nOf a swan in the snow.\\n": "值以 <size=90%> 开头，插件不再缩放；em 位置按实机截图对齐金丝雀/乌鸦图标（12-11）"
+ },
+ "T07": [
+  "<size=1.2>HEWAMDDO</size>\\nFIRST ERAJA"
+ ],
+ "T07_reasons": {
+  "<size=1.2>HEWAMDDO</size>\\nFIRST ERAJA": "首行是 1.2 号小字，英文实机第二行 FIRST ERAJA 画在 HEWAMDDO 上方；模型按 0.41em 算不准。0% 时中文第二行上移约 1em，与英文截图一致（12-11 实测 210% 时下移 45px）"
+ }
 }

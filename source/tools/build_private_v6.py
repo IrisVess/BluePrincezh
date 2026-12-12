@@ -19,6 +19,8 @@ TOOLS = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.dirname(TOOLS)
 MNT = os.path.abspath(os.path.join(WORK, '..', '..'))
 DATA = os.path.join(MNT, 'Blue Prince', 'BLUE PRINCE_Data')
+if not os.path.exists(DATA) and os.path.exists(r'E:\YOUXI\steamapps\common\Blue Prince\BLUE PRINCE_Data'):
+    DATA = r'E:\YOUXI\steamapps\common\Blue Prince\BLUE PRINCE_Data'
 OUT = os.path.join(MNT, '!!!!!', 'BluePrinceZH-private')
 TMP = os.path.join(WORK, 'private_build')
 VIDREG = os.path.join(WORK, 'video_work', 'v6', 'deployed_videos.json')
@@ -191,7 +193,7 @@ def manifest():
         b = open(os.path.join(OUT, 'data', p['name']), 'rb').read()
         assert sha(b) == p['sha'] and len(b) == p['size'], p['name']
     stale = [f for f in os.listdir(os.path.join(OUT, 'data')) if f not in on_disk]
-    m = {'game': 'Blue Prince', 'version': 'v6.1 2026-12-08', 'author': 'Iris',
+    m = {'game': 'Blue Prince', 'version': 'v6.3 2026-12-12', 'author': 'Iris',
          'note': 'private backup of personal image/video localisation',
          'entries': entries, 'parts': parts}
     json.dump(m, open(os.path.join(OUT, 'manifest.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

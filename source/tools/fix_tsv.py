@@ -956,6 +956,14 @@ v6_fixes.apply(globals())
 import v8_fixes
 v8_fixes.apply(globals())
 
+# --- v14 (2026-12-09): unified book & letter full-page typography + flush anti-tear + ruled drafts ---
+import v14_book_layout
+v14_book_layout.apply_v14_book_layout(table, stats)
+
+# --- v20 (2026-12-10, Claude): fixes from the user's v6.2 screenshot review (tools/v20_fixes.py) ---
+import v20_fixes
+v20_fixes.apply_v20(table, stats)
+
 # Write output TSV deterministically
 out_path = sys.argv[1]
 os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)

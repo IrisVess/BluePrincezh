@@ -5925,8 +5925,10 @@
    "h": 4096,
    "fmt": "RGBA32",
    "mips": 1,
-   "status": "intentional_en",
-   "note": "Title art logo (BLUE PRINCE / Loading / Mora Jai Box)"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "2bd6a7adc80f5ce4c097d9844402f4b0",
+   "expected_md5": "97bde02beb2a631e9928b8aba479c31e"
   },
   {
    "name": "monringroom-n",
@@ -17928,8 +17930,10 @@
    "h": 2048,
    "fmt": "DXT1",
    "mips": 12,
-   "status": "intentional_en",
-   "note": "Gift shop decorative posters/boxes (Blue Tents, DIRIGIBLOCKS, EN'JOYA LUNCH! pun)"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "b15496fd00b41329e37a5924340e239e",
+   "expected_md5": "11fafb229a02683b42bce9101c352928"
   },
   {
    "name": "draftingstrategyATLAS",
@@ -17941,8 +17945,10 @@
    "h": 2048,
    "fmt": "DXT1",
    "mips": 12,
-   "status": "intentional_en",
-   "note": "Small 3D illustration prop art (UPGRADE DISK floppy label)"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "0b9dfe708de6b951bd60f1378d8b76f5",
+   "expected_md5": "cc248e6545a10e98eb85aa5cf97aa046"
   },
   {
    "name": "LibraryAtlas",
@@ -17995,8 +18001,10 @@
    "h": 4096,
    "fmt": "DXT1",
    "mips": 13,
-   "status": "intentional_en",
-   "note": "Antique 3rd-Era world map (ETTSPHERE) with Erajan language sea/realm clues"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "5137f0bc1cc6f1a658aa728e6135d5d5",
+   "expected_md5": "f5ea4ff4a00e55311c12773f20947eb0"
   },
   {
    "name": "5letter",
@@ -18036,8 +18044,10 @@
    "h": 1024,
    "fmt": "DXT1",
    "mips": 11,
-   "status": "intentional_en",
-   "note": "In-game retro arcade box art logo (DIRIGIBLOCKS)"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "b270f91acddc8eea771031937ea7ba4c",
+   "expected_md5": "96fa6387ff63835e0223c82fd43c8cc8"
   },
   {
    "name": "anewclue",
@@ -18050,7 +18060,7 @@
    "fmt": "DXT1",
    "mips": 13,
    "status": "intentional_en",
-   "note": "A New Clue illustration containing English homophone/cipher puzzle clues (GATES/GAITS, RIGHT/WRITE, EACH, STOP)"
+   "note": "A New Clue illustration containing English homophone/cipher puzzle clues (GATES/GAITS, RIGHT/WRITE, EACH, STOP) - kept original EN per user decision"
   },
   {
    "name": "LETTERSatlas",
@@ -18075,8 +18085,10 @@
    "h": 4096,
    "fmt": "7",
    "mips": 1,
-   "status": "intentional_en",
-   "note": "A New Clue alternate illustration containing English puzzle clues"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "a173397562f84b43a9e870e372c053be",
+   "expected_md5": "8d95c187ef891b96d698a03d8cc1b9ec"
   },
   {
    "name": "Content6",
@@ -18101,8 +18113,10 @@
    "h": 2048,
    "fmt": "DXT5",
    "mips": 1,
-   "status": "intentional_en",
-   "note": "Antique in-world postage stamps (Verra, Nuance, Arch Aries, Mora Jai, Eraja, Fenn Aries) - lore/sigil art"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "af01f3e6d86b3fec7e81f3cff0cd32b9",
+   "expected_md5": "3ab53fe016ddb097e9bd4baccc7a85c1"
   },
   {
    "name": "Content2",
@@ -18168,8 +18182,10 @@
    "h": 4096,
    "fmt": "DXT1",
    "mips": 13,
-   "status": "intentional_en",
-   "note": "Antique 3rd-Era world map (ORRSPHERE) with Erajan language sea/realm clues"
+   "status": "localized_v5",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）",
+   "bak_md5": "db9461ca7be22b97e45144bbe560a5eb",
+   "expected_md5": "7b400d7d25517f8ec20a5cce1b828e14"
   },
   {
    "name": "6letter",
@@ -18224,6 +18240,66 @@
    "bak_md5": "d969bf2eb693b14551852dd5930d4874",
    "expected_md5": "c7ac63afae165f878e1881886b764b7f",
    "note": "Localized in v4 texture pass"
+  },
+  {
+   "name": "archives_photos",
+   "asset": "sharedassets2.assets",
+   "ress": "sharedassets2.assets.resS",
+   "offset": 108215456,
+   "size": 2796216,
+   "w": 2048,
+   "h": 2048,
+   "fmt": "DXT1",
+   "mips": 12,
+   "status": "localized_v5",
+   "bak_md5": "07690299b97649e426edb4ab6e419fa7",
+   "expected_md5": "dc37b1a02af5169f9edccef7d230744b",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）"
+  },
+  {
+   "name": "documentatlas",
+   "asset": "sharedassets2.assets",
+   "ress": "sharedassets2.assets.resS",
+   "offset": 152273056,
+   "size": 4194304,
+   "w": 2048,
+   "h": 2048,
+   "fmt": "BC7",
+   "mips": 1,
+   "status": "localized_v5",
+   "bak_md5": "8a5246da9b9e425b967b35be3e349701",
+   "expected_md5": "bd3a3951b6a6be7674d9416bb4774025",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）"
+  },
+  {
+   "name": "more_photos",
+   "asset": "sharedassets2.assets",
+   "ress": "sharedassets2.assets.resS",
+   "offset": 262152880,
+   "size": 2796216,
+   "w": 2048,
+   "h": 2048,
+   "fmt": "DXT1",
+   "mips": 12,
+   "status": "localized_v5",
+   "bak_md5": "47d8de82fb3214dc0f87b68452d224a3",
+   "expected_md5": "14ce70b1254cded4b8ab3a43c845616a",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）"
+  },
+  {
+   "name": "utility_closet_preview",
+   "asset": "sharedassets1.assets",
+   "ress": "sharedassets1.assets.resS",
+   "offset": 14239744,
+   "size": 174776,
+   "w": 512,
+   "h": 512,
+   "fmt": "DXT1",
+   "mips": 10,
+   "status": "localized_v5",
+   "bak_md5": "d618e70ef8352e91525544e20899b17a",
+   "expected_md5": "74311b350dd2932f446dabd19d4d4a30",
+   "note": "Gemini 汉化贴回（tools/gemini_textures.py，12-11）"
   }
  ]
 }
