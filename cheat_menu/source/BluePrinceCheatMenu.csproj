@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 编译：dotnet build -c Release -p:GameDir="你的 Blue Prince 目录"（需先装好 BepInEx 并运行过一次游戏） -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>BluePrinceCheatMenu</AssemblyName>
+    <RootNamespace>BluePrinceCheatMenu</RootNamespace>
+    <Authors>IrisVess</Authors>
+    <Company>IrisVess</Company>
+    <Product>BluePrinceCheatMenu</Product>
+    <Version>1.0.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Blue Prince</GameDir>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <NoWarn>CS1701;CS1702</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)/dotnet/System.Runtime.dll;$(GameDir)/dotnet/System.Private.CoreLib.dll;$(GameDir)/dotnet/System.Collections.dll;$(GameDir)/dotnet/netstandard.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/core/0Harmony.dll;$(GameDir)/BepInEx/core/BepInEx.Core.dll;$(GameDir)/BepInEx/core/BepInEx.Unity.IL2CPP.dll;$(GameDir)/BepInEx/core/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/interop/Il2Cppmscorlib.dll;$(GameDir)/BepInEx/interop/UnityEngine.CoreModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.IMGUIModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.TextRenderingModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.PhysicsModule.dll;$(GameDir)/BepInEx/interop/Assembly-CSharp.dll;$(GameDir)/BepInEx/interop/PlayMaker.dll" Private="false" />
+  </ItemGroup>
+</Project>
